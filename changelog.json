@@ -1,8 +1,214 @@
 {
-  "generated_utc": "2026-11-16T17:52:42+00:00",
-  "count": 149,
-  "latest": "2026-11-16",
+  "generated_utc": "2026-12-19T17:53:13+00:00",
+  "count": 153,
+  "latest": "2026-12-19",
   "events": [
+    {
+      "id": "2a10e9c99c",
+      "sha": "2a10e9c99ce33701ef65960e12131c2a5a189daa",
+      "date": "2026-12-19",
+      "iso": "2026-12-19T17:52:54+00:00",
+      "subject": "Add Utah's SB 73 and the UK circumvention duty to the VPN tracker",
+      "author": "Claude",
+      "total": 2,
+      "added": [
+        {
+          "platform": "VPNs",
+          "country": "United Kingdom",
+          "type": "bill: Under-16 social media regulations: duty to stop age-check circumvention, including by VPN",
+          "since": "Draft regulations laid 8 December 2026 — planned start 26 May 2027"
+        },
+        {
+          "platform": "VPNs",
+          "country": "United States of America — Utah",
+          "type": "bill: SB 73 Online Age Verification Amendments: VPN 'actual location' provision",
+          "since": "Enacted — VPN provision preliminarily enjoined September 2026; adult-site age checks enforced from 2 November 2026"
+        }
+      ],
+      "removed": [],
+      "changed": [],
+      "renamed": []
+    },
+    {
+      "id": "657fb51046",
+      "sha": "657fb5104610cda5348aeca0c838109c7948cac0",
+      "date": "2026-12-19",
+      "iso": "2026-12-19T17:52:32+00:00",
+      "subject": "Add Italy, UK, France, Norway and Azerbaijan age laws; update Denmark and the EU",
+      "author": "Claude",
+      "total": 9,
+      "added": [
+        {
+          "platform": "Age verification",
+          "country": "Azerbaijan",
+          "type": "Under-16 ban on social media registration",
+          "since": "2027-08-05"
+        },
+        {
+          "platform": "Age verification",
+          "country": "European Union",
+          "type": "EU KIDS Act (proposed regulation) and EU age-verification app",
+          "since": "Proposed by the Commission 17 September 2026 — awaiting Parliament and Council"
+        },
+        {
+          "platform": "Age verification",
+          "country": "France",
+          "type": "Second under-15 social media bill, targeting addictive features",
+          "since": "Presented to the Council of Ministers 17 December 2026 — National Assembly from the week of 18 January 2027; target start 1 April 2027"
+        },
+        {
+          "platform": "Age verification",
+          "country": "Italy",
+          "type": "Under-13 social media ban with parent-linked accounts at 13–14",
+          "since": "Passed by parliament 16 December 2026 — age-check rules from AGCOM due within nine months"
+        },
+        {
+          "platform": "Age verification",
+          "country": "Norway",
+          "type": "Under-16 age limit for social media, with some games and messaging services",
+          "since": "Bill submitted 18 December 2026 — target start 1 July 2027"
+        },
+        {
+          "platform": "Age verification",
+          "country": "United Kingdom of Great Britain and Northern Ireland",
+          "type": "Under-16 social media account ban (regulations laid December 2026)",
+          "since": "Regulations laid in Parliament 8 December 2026 — planned start 26 May 2027"
+        }
+      ],
+      "removed": [
+        {
+          "platform": "Age verification",
+          "country": "European Union",
+          "type": "EU age-verification blueprint and Jutland Declaration",
+          "since": "Commission tools + member-state political commitment"
+        }
+      ],
+      "changed": [
+        {
+          "platform": "Age verification",
+          "country": "Australia",
+          "type": "Under-16 social media ban",
+          "since": "2025-12-10",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Age verification",
+          "country": "Denmark",
+          "type": "Under-15 social media ban with age tools",
+          "since": "Draft bill consulted on September–October 2026 — due in parliament early 2027; set to start 1 July 2027",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "Political agreement — legislation progressing"
+        }
+      ],
+      "renamed": []
+    },
+    {
+      "id": "7ef4f0b0c2",
+      "sha": "7ef4f0b0c293d5e5a7b63239de777ea0b8c8b6f5",
+      "date": "2026-12-19",
+      "iso": "2026-12-19T17:51:22+00:00",
+      "subject": "Correct Malaysia's fine to RM10 million and note the 1 January 2027 date",
+      "author": "Claude",
+      "total": 7,
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "platform": "Age verification",
+          "country": "Malaysia",
+          "type": "Under-16 social media rule",
+          "since": "2026-06-01",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Facebook",
+          "country": "Malaysia",
+          "type": "age",
+          "since": "01/06/2026",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Instagram",
+          "country": "Malaysia",
+          "type": "age",
+          "since": "01/06/2026",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Threads",
+          "country": "Malaysia",
+          "type": "age",
+          "since": "01/06/2026",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "TikTok",
+          "country": "Malaysia",
+          "type": "age",
+          "since": "01/06/2026",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "X",
+          "country": "Malaysia",
+          "type": "age",
+          "since": "01/06/2026",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "YouTube",
+          "country": "Malaysia",
+          "type": "age",
+          "since": "01/06/2026",
+          "fields": [
+            "notes"
+          ]
+        }
+      ],
+      "renamed": []
+    },
+    {
+      "id": "e65c2e459d",
+      "sha": "e65c2e459db7f197a5fdd38389591d6139daa255",
+      "date": "2026-12-19",
+      "iso": "2026-12-19T17:51:06+00:00",
+      "subject": "Extend Iraq's Telegram ban: blocked until further notice",
+      "author": "Claude",
+      "total": 1,
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "platform": "Telegram",
+          "country": "Iraq",
+          "type": "complete",
+          "since": "16/11/2026",
+          "fields": [
+            "notes",
+            "source"
+          ]
+        }
+      ],
+      "renamed": []
+    },
     {
       "id": "8ec4838d51",
       "sha": "8ec4838d51859bd1d47d75c95fc9924fd43627bb",

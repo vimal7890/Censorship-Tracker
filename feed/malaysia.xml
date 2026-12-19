@@ -5,8 +5,15 @@
     <link>https://censorship.my/country/malaysia/</link>
     <description>Every addition, removal and revision to the tracked restrictions in Malaysia, straight from the dataset's history.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 15 Aug 2026 18:51:44 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 17:51:22 +0000</lastBuildDate>
     <atom:link href="https://censorship.my/feed/malaysia.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Correct Malaysia's fine to RM10 million and note the 1 January 2027 date</title>
+      <link>https://censorship.my/changes#7ef4f0b0c2</link>
+      <guid isPermaLink="false">7ef4f0b0c293d5e5a7b63239de777ea0b8c8b6f5</guid>
+      <pubDate>Sat, 19 Dec 2026 17:51:22 +0000</pubDate>
+      <description>&lt;p&gt;7 changed.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Revised&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Age verification — Malaysia (Under-16 social media rule): notes&lt;/li&gt;&lt;li&gt;Facebook — Malaysia (age): notes&lt;/li&gt;&lt;li&gt;Instagram — Malaysia (age): notes&lt;/li&gt;&lt;li&gt;Threads — Malaysia (age): notes&lt;/li&gt;&lt;li&gt;TikTok — Malaysia (age): notes&lt;/li&gt;&lt;li&gt;X — Malaysia (age): notes&lt;/li&gt;&lt;li&gt;YouTube — Malaysia (age): notes&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Rename X formerly Twitter platform to X</title>
       <link>https://censorship.my/changes#319f7eabe2</link>

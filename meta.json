@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-11-16T17:52:42+00:00",
-  "data_updated": "2026-11-16",
+  "generated_utc": "2026-12-19T17:52:57+00:00",
+  "data_updated": "2026-12-19",
   "dataset_updated": {
-    "censorship_data.csv": "2026-11-16",
-    "vpn_data.json": "2026-08-15",
-    "age_verification_data.json": "2026-11-16"
+    "censorship_data.csv": "2026-12-19",
+    "vpn_data.json": "2026-12-19",
+    "age_verification_data.json": "2026-12-19"
   },
   "sources_checked": "2026-08-23",
   "sources_count": 171,
@@ -31,11 +31,11 @@
   },
   "vpn": {
     "restrictions": 12,
-    "legislative_efforts": 1,
+    "legislative_efforts": 3,
     "rejected_efforts": 1
   },
   "age_verification": {
-    "timeline": 9,
-    "legislative_efforts": 41
+    "timeline": 10,
+    "legislative_efforts": 45
   }
 }

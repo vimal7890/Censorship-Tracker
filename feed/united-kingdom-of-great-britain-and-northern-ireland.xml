@@ -5,8 +5,22 @@
     <link>https://censorship.my/country/united-kingdom-of-great-britain-and-northern-ireland/</link>
     <description>Every addition, removal and revision to the tracked restrictions in United Kingdom of Great Britain and Northern Ireland, straight from the dataset's history.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 15 Aug 2026 18:51:44 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 17:52:54 +0000</lastBuildDate>
     <atom:link href="https://censorship.my/feed/united-kingdom-of-great-britain-and-northern-ireland.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Add Utah's SB 73 and the UK circumvention duty to the VPN tracker</title>
+      <link>https://censorship.my/changes#2a10e9c99c</link>
+      <guid isPermaLink="false">2a10e9c99ce33701ef65960e12131c2a5a189daa</guid>
+      <pubDate>Sat, 19 Dec 2026 17:52:54 +0000</pubDate>
+      <description>&lt;p&gt;1 added.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Added&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;VPNs — United Kingdom (bill: Under-16 social media regulations: duty to stop age-check circumvention, including by VPN)&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Add Italy, UK, France, Norway and Azerbaijan age laws; update Denmark and the EU</title>
+      <link>https://censorship.my/changes#657fb51046</link>
+      <guid isPermaLink="false">657fb5104610cda5348aeca0c838109c7948cac0</guid>
+      <pubDate>Sat, 19 Dec 2026 17:52:32 +0000</pubDate>
+      <description>&lt;p&gt;1 added.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Added&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Age verification — United Kingdom of Great Britain and Northern Ireland (Under-16 social media account ban (regulations laid December 2026))&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Rename X formerly Twitter platform to X</title>
       <link>https://censorship.my/changes#319f7eabe2</link>
