@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-16T17:52:32+00:00",
+  "generated_utc": "2026-12-19T17:51:00+00:00",
   "count": 179,
   "by_kind": {
     "primary": 33,
@@ -241,6 +241,15 @@
       "title": "GitHub and Trade Controls - GitHub Docs",
       "snapshot": "https://web.archive.org/web/20260822011843/https://docs.github.com/en/site-policy/other-site-policies/github-and-trade-controls",
       "snapshot_date": "2026-08-22"
+    },
+    "https://en.964media.com/57364/": {
+      "url": "https://en.964media.com/57364/",
+      "domain": "en.964media.com",
+      "publisher": "964media",
+      "kind": "reporting",
+      "date": "",
+      "archived": false,
+      "title": ""
     },
     "https://en.royanews.tv/news/63626/Government-source-clarifies-TikTok-ban-in-Jordan": {
       "url": "https://en.royanews.tv/news/63626/Government-source-clarifies-TikTok-ban-in-Jordan",
@@ -864,15 +873,6 @@
       "title": "Ukraine introduces a new sanctions package against Russian IT and sports industries - Global Sanctions and Export Controls Blog",
       "snapshot": "https://web.archive.org/web/20240718231911/https://sanctionsnews.bakermckenzie.com/ukraine-introduces-a-new-sanctions-package-against-russian-it-and-sports-industries/",
       "snapshot_date": "2024-07-18"
-    },
-    "https://shafaq.com/en/society/Iraq-bans-Telegram-over-security-concerns": {
-      "url": "https://shafaq.com/en/society/Iraq-bans-Telegram-over-security-concerns",
-      "domain": "shafaq.com",
-      "publisher": "Shafaq News",
-      "kind": "reporting",
-      "date": "",
-      "archived": false,
-      "title": ""
     },
     "https://support.apple.com/HT212614": {
       "url": "https://support.apple.com/HT212614",

@@ -136,6 +136,7 @@ REGISTRY: dict[str, tuple[str, str]] = {
     "dw.com": ("DW", "reporting"),
     "dailysabah.com": ("Daily Sabah", "reporting"),
     "shafaq.com": ("Shafaq News", "reporting"),
+    "en.964media.com": ("964media", "reporting"),
     "arabnews.com": ("Arab News", "reporting"),
     "malaymail.com": ("Malay Mail", "reporting"),
     "themoscowtimes.com": ("The Moscow Times", "reporting"),
