@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-19T17:52:17+00:00",
-  "count": 184,
+  "generated_utc": "2026-12-19T17:52:44+00:00",
+  "count": 186,
   "by_kind": {
     "primary": 35,
     "measurement": 7,
-    "research": 50,
-    "reporting": 86,
+    "research": 51,
+    "reporting": 87,
     "reference": 6
   },
   "kind_labels": {
@@ -122,6 +122,15 @@
       "title": "Asia Chats: LINE and KakaoTalk Disruptions in China - The Citizen Lab",
       "snapshot": "https://web.archive.org/web/20260822233439/https://citizenlab.ca/research/line-kakaotalk-disruptions-china/",
       "snapshot_date": "2026-08-22"
+    },
+    "https://cms.law/en/gbr/legal-updates/under-16s-to-be-banned-from-social-media-from-may-2027": {
+      "url": "https://cms.law/en/gbr/legal-updates/under-16s-to-be-banned-from-social-media-from-may-2027",
+      "domain": "cms.law",
+      "publisher": "CMS",
+      "kind": "research",
+      "date": "",
+      "archived": false,
+      "title": ""
     },
     "https://coconuts.co/jakarta/news/indonesias-it-ministry-may-lift-bans-on-reddit-vimeo-if-they-register-as-pses/": {
       "url": "https://coconuts.co/jakarta/news/indonesias-it-ministry-may-lift-bans-on-reddit-vimeo-if-they-register-as-pses/",
@@ -1245,6 +1254,15 @@
       "title": "Gabon institutes social media age verification for under-16s | Biometric Update",
       "snapshot": "https://web.archive.org/web/20260608215415/https://www.biometricupdate.com/202604/gabon-institutes-social-media-age-verification-for-under-16s",
       "snapshot_date": "2026-06-08"
+    },
+    "https://www.biometricupdate.com/202611/utah-separates-adult-site-age-checks-from-blocked-vpn-provision": {
+      "url": "https://www.biometricupdate.com/202611/utah-separates-adult-site-age-checks-from-blocked-vpn-provision",
+      "domain": "biometricupdate.com",
+      "publisher": "Biometric Update",
+      "kind": "reporting",
+      "date": "",
+      "archived": false,
+      "title": ""
     },
     "https://www.bleepingcomputer.com/news/security/uk-to-require-id-or-face-scan-before-you-can-make-social-media-accounts/": {
       "url": "https://www.bleepingcomputer.com/news/security/uk-to-require-id-or-face-scan-before-you-can-make-social-media-accounts/",

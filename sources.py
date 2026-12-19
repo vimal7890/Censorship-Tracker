@@ -106,6 +106,7 @@ REGISTRY: dict[str, tuple[str, str]] = {
     "leave-russia.org": ("Leave Russia (KSE Institute)", "research"),
     "loeb.com": ("Loeb & Loeb", "research"),
     "plesner.com": ("Plesner", "research"),
+    "cms.law": ("CMS", "research"),
     "troutmanprivacy.com": ("Troutman Pepper privacy blog", "research"),
     "sanctionsnews.bakermckenzie.com": ("Baker McKenzie sanctions news", "research"),
     "scotusblog.com": ("SCOTUSblog", "research"),
