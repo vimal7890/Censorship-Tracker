@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-19T17:51:00+00:00",
-  "count": 179,
+  "generated_utc": "2026-12-19T17:52:17+00:00",
+  "count": 184,
   "by_kind": {
-    "primary": 33,
+    "primary": 35,
     "measurement": 7,
     "research": 50,
-    "reporting": 83,
+    "reporting": 86,
     "reference": 6
   },
   "kind_labels": {
@@ -23,6 +23,15 @@
     "reference": "Encyclopedic. Used only for countries whose internet is restricted by default."
   },
   "sources": {
+    "https://1news.az/en/news/20261218105514957-Rules-on-children-s-use-of-social-media-are-being-tightened-worldwide-what-is-envisaged-in-Azerbaijan": {
+      "url": "https://1news.az/en/news/20261218105514957-Rules-on-children-s-use-of-social-media-are-being-tightened-worldwide-what-is-envisaged-in-Azerbaijan",
+      "domain": "1news.az",
+      "publisher": "1news.az",
+      "kind": "reporting",
+      "date": "",
+      "archived": false,
+      "title": ""
+    },
     "https://about.fb.com/news/2023/06/changes-to-news-availability-on-our-platforms-in-canada/": {
       "url": "https://about.fb.com/news/2023/06/changes-to-news-availability-on-our-platforms-in-canada/",
       "domain": "about.fb.com",
@@ -42,17 +51,6 @@
       "date": "",
       "archived": false,
       "title": "Protecting Children Online | New York Attorney General"
-    },
-    "https://apnews.com/article/denmark-social-media-ban-australia-1e96a3df3276cc2033a6f04effb89f51": {
-      "url": "https://apnews.com/article/denmark-social-media-ban-australia-1e96a3df3276cc2033a6f04effb89f51",
-      "domain": "apnews.com",
-      "publisher": "Associated Press",
-      "kind": "reporting",
-      "date": "",
-      "archived": false,
-      "title": "Denmark plans to severely restrict social media use for young people | AP News",
-      "snapshot": "https://web.archive.org/web/20260724074723/https://apnews.com/article/denmark-social-media-ban-australia-1e96a3df3276cc2033a6f04effb89f51",
-      "snapshot_date": "2026-07-24"
     },
     "https://arkansasadvocate.com/2025/12/16/federal-court-again-blocks-arkansas-social-media-restrictions/": {
       "url": "https://arkansasadvocate.com/2025/12/16/federal-court-again-blocks-arkansas-social-media-restrictions/",
@@ -135,6 +133,15 @@
       "title": "Indonesia’s IT Ministry may lift bans on Reddit, Vimeo… if they register as PSEs | Coconuts",
       "snapshot": "https://web.archive.org/web/20260416172912/https://coconuts.co/jakarta/news/indonesias-it-ministry-may-lift-bans-on-reddit-vimeo-if-they-register-as-pses/",
       "snapshot_date": "2026-04-16"
+    },
+    "https://commission.europa.eu/news-and-media/news/eu-kids-act-helping-children-navigate-safer-online-world-2026-09-17_en": {
+      "url": "https://commission.europa.eu/news-and-media/news/eu-kids-act-helping-children-navigate-safer-online-world-2026-09-17_en",
+      "domain": "commission.europa.eu",
+      "publisher": "European Commission",
+      "kind": "primary",
+      "date": "2026-09-17",
+      "archived": false,
+      "title": ""
     },
     "https://courthousenews.com/sixth-circuit-revives-ohios-parental-consent-law-for-kids-social-media/": {
       "url": "https://courthousenews.com/sixth-circuit-revives-ohios-parental-consent-law-for-kids-social-media/",
@@ -629,6 +636,15 @@
       "snapshot": "https://web.archive.org/web/20260119062916/https://kun.uz/en/news/2025/10/31/banned-but-paying-taxes-tiktok-listed-among-uzbekistans-major-e-service-taxpayers",
       "snapshot_date": "2026-01-19"
     },
+    "https://lcp.fr/actualites/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-ce-que-contient-le-texte-presente": {
+      "url": "https://lcp.fr/actualites/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-ce-que-contient-le-texte-presente",
+      "domain": "lcp.fr",
+      "publisher": "LCP – Assemblée nationale",
+      "kind": "reporting",
+      "date": "",
+      "archived": false,
+      "title": ""
+    },
     "https://le.utah.gov/~2025/bills/static/SB0142.html": {
       "url": "https://le.utah.gov/~2025/bills/static/SB0142.html",
       "domain": "le.utah.gov",
@@ -799,6 +815,15 @@
       "snapshot": "https://web.archive.org/web/20260731220150/https://ooni.org/post/2023-russia-a-year-after-the-conflict/",
       "snapshot_date": "2026-07-31"
     },
+    "https://plesner.com/en/news/new-draft-bill-social-media-age-limits-denmark": {
+      "url": "https://plesner.com/en/news/new-draft-bill-social-media-age-limits-denmark",
+      "domain": "plesner.com",
+      "publisher": "Plesner",
+      "kind": "research",
+      "date": "",
+      "archived": false,
+      "title": ""
+    },
     "https://proprivacy.com/guides/are-vpns-legal": {
       "url": "https://proprivacy.com/guides/are-vpns-legal",
       "domain": "proprivacy.com",
@@ -948,6 +973,15 @@
       "title": "Threads app hits Top 5 on Apple’s China App Store despite ban | TechCrunch",
       "snapshot": "https://web.archive.org/web/20260815172402/https://techcrunch.com/2023/07/06/threads-surges-to-top-5-on-apples-china-app-store-despite-ban/",
       "snapshot_date": "2026-08-15"
+    },
+    "https://therecord.media/italy-social-media-ban-children": {
+      "url": "https://therecord.media/italy-social-media-ban-children",
+      "domain": "therecord.media",
+      "publisher": "The Record",
+      "kind": "reporting",
+      "date": "",
+      "archived": false,
+      "title": ""
     },
     "https://therecord.media/russia-bans-viber-terrorism-trafficking": {
       "url": "https://therecord.media/russia-bans-viber-terrorism-trafficking",
@@ -1340,6 +1374,15 @@
       "archived": false,
       "title": "House Bill 3 (2024) - The Florida Senate"
     },
+    "https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027": {
+      "url": "https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027",
+      "domain": "gov.uk",
+      "publisher": "UK Government",
+      "kind": "primary",
+      "date": "",
+      "archived": false,
+      "title": ""
+    },
     "https://www.gov.uk/government/publications/iran-country-policy-and-information-notes/country-policy-and-information-note-social-media-surveillance-and-sur-place-activities-iran-april-2025-accessible": {
       "url": "https://www.gov.uk/government/publications/iran-country-policy-and-information-notes/country-policy-and-information-note-social-media-surveillance-and-sur-place-activities-iran-april-2025-accessible",
       "domain": "gov.uk",
@@ -1384,15 +1427,6 @@
       "date": "",
       "archived": false,
       "title": "World Report 2024: North Korea | Human Rights Watch"
-    },
-    "https://www.interface-eu.org/publications/social-media-age-gating-eu": {
-      "url": "https://www.interface-eu.org/publications/social-media-age-gating-eu",
-      "domain": "interface-eu.org",
-      "publisher": "interface (Stiftung Neue Verantwortung)",
-      "kind": "research",
-      "date": "",
-      "archived": false,
-      "title": "Social Media Age Gating in the EU"
     },
     "https://www.journalismpakistan.com/al-jazeera-website-becomes-inaccessible-in-pakistan": {
       "url": "https://www.journalismpakistan.com/al-jazeera-website-becomes-inaccessible-in-pakistan",
@@ -1690,6 +1724,15 @@
       "date": "",
       "archived": false,
       "title": "Client Challenge"
+    },
+    "https://www.thelocal.no/20261219/norway-aims-to-introduce-16-year-age-limit-for-social-media-next-year": {
+      "url": "https://www.thelocal.no/20261219/norway-aims-to-introduce-16-year-age-limit-for-social-media-next-year",
+      "domain": "thelocal.no",
+      "publisher": "The Local Norway",
+      "kind": "reporting",
+      "date": "2026-12-19",
+      "archived": false,
+      "title": ""
     },
     "https://www.themoscowtimes.com/2022/03/21/russian-court-bans-instagram-facebook-as-extremist-a77017": {
       "url": "https://www.themoscowtimes.com/2022/03/21/russian-court-bans-instagram-facebook-as-extremist-a77017",
