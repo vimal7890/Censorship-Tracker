@@ -86,6 +86,19 @@ def git(*args: str) -> str:
     return res.stdout if res.returncode == 0 else ""
 
 
+def normalise_iso(stamp: str) -> str:
+    """git's strict ISO commit date, with UTC always spelled +00:00.
+
+    git 2.45 started printing a UTC commit date as ...Z where older versions
+    print ...+00:00. It is the same instant, but the string is stored in
+    changelog.json, so the file's bytes depended on which git built it — and
+    `build.py --check` failed on any machine whose git disagreed with the one
+    that last committed the changelog. Only commits made in UTC are affected,
+    which is why it stayed hidden until some were.
+    """
+    return stamp[:-1] + "+00:00" if stamp.endswith("Z") else stamp
+
+
 def commits() -> list[dict]:
     """Every commit that touched any dataset file, oldest first."""
     out = git("log", "--reverse", "--format=%H%x1f%cI%x1f%an%x1f%s", "--", *DATASET_FILES)
@@ -93,7 +106,8 @@ def commits() -> list[dict]:
     for line in out.splitlines():
         parts = line.split("\x1f")
         if len(parts) == 4:
-            entries.append({"sha": parts[0], "iso": parts[1], "author": parts[2], "subject": parts[3]})
+            entries.append({"sha": parts[0], "iso": normalise_iso(parts[1]),
+                            "author": parts[2], "subject": parts[3]})
     return entries
 
 

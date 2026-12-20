@@ -21,6 +21,10 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+
+import build_changelog  # noqa: E402
+
 CHANGELOG = ROOT / "changelog.json"
 FEED = ROOT / "feed.xml"
 KINDS = ("added", "removed", "changed", "renamed")
@@ -59,6 +63,18 @@ def main() -> int:
                     assert row["was"] != row[row["renamed"]], (
                         f"{where}: rename claims {row['was']!r} became itself")
         assert total == event["total"], f"{where}: total {event['total']} but {total} rows"
+
+    # A commit's timestamp must come out the same whichever git built the
+    # file: newer gits print a UTC date as ...Z, older ones as ...+00:00, and
+    # storing whichever one git happened to print made the build check fail
+    # on every machine with the other version.
+    assert build_changelog.normalise_iso("2026-12-19T17:52:54Z") == "2026-12-19T17:52:54+00:00"
+    assert build_changelog.normalise_iso("2026-12-19T17:52:54+00:00") == "2026-12-19T17:52:54+00:00"
+    assert build_changelog.normalise_iso("2026-08-23T13:14:49+01:00") == "2026-08-23T13:14:49+01:00"
+    for event in events:
+        assert not event["iso"].endswith("Z"), (
+            f"{event['id']}: timestamp {event['iso']!r} was stored as git printed it "
+            "(run: python3 build_changelog.py)")
 
     # Newest first — a changelog in the wrong order is worse than none.
     dates = [e["date"] for e in events]
