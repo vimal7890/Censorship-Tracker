@@ -186,6 +186,10 @@ CHALLENGE_TITLES = {
     # with a 200 to requests it does not like. It replaced the real title of
     # Brazil's Law 15,211 on one run.
     "acesso temporariamente interrompido",
+    # A web host's notice that the site's account was suspended: the page
+    # is gone, but the host answers for it. One citation carried this as its
+    # headline for months before the URL finally started returning 404.
+    "account suspended",
 }
 
 # Bot-protection vendors brand their interstitials ("Attention Required! |
