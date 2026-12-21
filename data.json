@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-21T01:05:23+00:00",
+  "generated_utc": "2026-12-21T02:04:07+00:00",
   "title": "Global Censorship Tracker",
   "site": "https://censorship.my",
   "repository": "https://github.com/vimal7890/Censorship-Tracker",
@@ -4840,8 +4840,8 @@
       "since": "2024",
       "since_iso": "2024-01-01",
       "type": "partial",
-      "notes": "Twitch is not formally blocked, but faces heavy state fines and has itself capped Russian users at 720p and ended monetisation, with reports it may exit the market.",
-      "source": "https://leave-russia.org/twitch",
+      "notes": "Russia's regulator Roskomnadzor told TASS in June 2025 that fines against Twitch had reached 69.7 million rubles, for failing to remove prohibited content and to meet the obligations Russian law places on social network owners; Twitch had itself deleted around 1,700 pages of content the regulator counts as illegal. Izvestia reported the same month that Twitch had capped streams for viewers in Russia at 720p and restricted monetisation, and that it might leave the market.",
+      "source": "https://tass.com/economy/1980911",
       "status": "reported",
       "evidence": "dedicated"
     },
