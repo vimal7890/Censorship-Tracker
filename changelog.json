@@ -1,8 +1,42 @@
 {
-  "generated_utc": "2026-12-21T01:05:25+00:00",
-  "count": 154,
+  "generated_utc": "2026-12-21T02:04:08+00:00",
+  "count": 155,
   "latest": "2026-12-21",
   "events": [
+    {
+      "id": "afecc7fa6c",
+      "sha": "afecc7fa6c653369404fc04c3b3ad76533bbc5ab",
+      "date": "2026-12-21",
+      "iso": "2026-12-21T02:03:54+00:00",
+      "subject": "Replace two dead sources: Twitch in Russia and West Virginia's HB 4412",
+      "author": "Claude",
+      "total": 2,
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "platform": "Twitch",
+          "country": "Russia",
+          "type": "partial",
+          "since": "2024",
+          "fields": [
+            "notes",
+            "source"
+          ]
+        },
+        {
+          "platform": "Age verification",
+          "country": "United States of America",
+          "type": "HB 4412 adult-site age verification",
+          "since": "Implemented — in effect since 12 June 2026",
+          "fields": [
+            "notes",
+            "source"
+          ]
+        }
+      ],
+      "renamed": []
+    },
     {
       "id": "e8c3afc90d",
       "sha": "e8c3afc90d07233ba961da140818ab65b2a99ac4",

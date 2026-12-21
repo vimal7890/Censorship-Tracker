@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-19T17:52:44+00:00",
+  "generated_utc": "2026-12-21T02:03:39+00:00",
   "count": 186,
   "by_kind": {
-    "primary": 35,
+    "primary": 36,
     "measurement": 7,
-    "research": 51,
+    "research": 50,
     "reporting": 87,
     "reference": 6
   },
@@ -30,7 +30,9 @@
       "kind": "reporting",
       "date": "",
       "archived": false,
-      "title": ""
+      "title": "Rules on children's use of social media are being tightened worldwide: what is envisaged in Azerbaijan? | 1news.az",
+      "snapshot": "https://web.archive.org/web/20261221011103/https://1news.az/en/news/20261218105514957-Rules-on-children-s-use-of-social-media-are-being-tightened-worldwide-what-is-envisaged-in-Azerbaijan",
+      "snapshot_date": "2026-12-21"
     },
     "https://about.fb.com/news/2023/06/changes-to-news-availability-on-our-platforms-in-canada/": {
       "url": "https://about.fb.com/news/2023/06/changes-to-news-availability-on-our-platforms-in-canada/",
@@ -59,7 +61,9 @@
       "kind": "reporting",
       "date": "2025-12-16",
       "archived": false,
-      "title": ""
+      "title": "Federal court again blocks Arkansas social media restrictions | Arkansas Advocate",
+      "snapshot": "https://web.archive.org/web/20261216155510/https://arkansasadvocate.com/2025/12/16/federal-court-again-blocks-arkansas-social-media-restrictions/",
+      "snapshot_date": "2026-12-16"
     },
     "https://avpassociation.com/us-state-age-verification-laws-for-adult-content/": {
       "url": "https://avpassociation.com/us-state-age-verification-laws-for-adult-content/",
@@ -130,7 +134,7 @@
       "kind": "research",
       "date": "",
       "archived": false,
-      "title": ""
+      "title": "Under 16s to be banned from social media from May 2027"
     },
     "https://coconuts.co/jakarta/news/indonesias-it-ministry-may-lift-bans-on-reddit-vimeo-if-they-register-as-pses/": {
       "url": "https://coconuts.co/jakarta/news/indonesias-it-ministry-may-lift-bans-on-reddit-vimeo-if-they-register-as-pses/",
@@ -150,7 +154,9 @@
       "kind": "primary",
       "date": "2026-09-17",
       "archived": false,
-      "title": ""
+      "title": "EU KIDS Act: helping children navigate a safer online world - European Commission",
+      "snapshot": "https://web.archive.org/web/20261218173513/https://commission.europa.eu/news-and-media/news/eu-kids-act-helping-children-navigate-safer-online-world-2026-09-17_en",
+      "snapshot_date": "2026-12-18"
     },
     "https://courthousenews.com/sixth-circuit-revives-ohios-parental-consent-law-for-kids-social-media/": {
       "url": "https://courthousenews.com/sixth-circuit-revives-ohios-parental-consent-law-for-kids-social-media/",
@@ -265,7 +271,9 @@
       "kind": "reporting",
       "date": "",
       "archived": false,
-      "title": ""
+      "title": "Iraq keeps Telegram blocked until further notice as 30-day deadline passes",
+      "snapshot": "https://web.archive.org/web/20261221011338/https://en.964media.com/57364/",
+      "snapshot_date": "2026-12-21"
     },
     "https://en.royanews.tv/news/63626/Government-source-clarifies-TikTok-ban-in-Jordan": {
       "url": "https://en.royanews.tv/news/63626/Government-source-clarifies-TikTok-ban-in-Jordan",
@@ -274,7 +282,9 @@
       "kind": "reporting",
       "date": "",
       "archived": false,
-      "title": "Roya News | Government source clarifies TikTok ban in Jordan"
+      "title": "Roya News | Government source clarifies TikTok ban in Jordan",
+      "snapshot": "https://web.archive.org/web/20261221103948/https://en.royanews.tv/news/63626/Government-source-clarifies-TikTok-ban-in-Jordan",
+      "snapshot_date": "2026-12-21"
     },
     "https://en.wikipedia.org/wiki/Censorship_of_YouTube": {
       "url": "https://en.wikipedia.org/wiki/Censorship_of_YouTube",
@@ -283,7 +293,9 @@
       "kind": "reference",
       "date": "",
       "archived": false,
-      "title": "Censorship of YouTube - Wikipedia"
+      "title": "Censorship of YouTube - Wikipedia",
+      "snapshot": "https://web.archive.org/web/20261218141057/https://en.wikipedia.org/wiki/Censorship_of_YouTube",
+      "snapshot_date": "2026-12-18"
     },
     "https://en.wikipedia.org/wiki/Internet_censorship_in_China": {
       "url": "https://en.wikipedia.org/wiki/Internet_censorship_in_China",
@@ -303,7 +315,9 @@
       "kind": "reference",
       "date": "",
       "archived": false,
-      "title": "Internet censorship in Iran - Wikipedia"
+      "title": "Internet censorship in Iran - Wikipedia",
+      "snapshot": "https://web.archive.org/web/20261209065336/https://en.wikipedia.org/wiki/Internet_censorship_in_Iran",
+      "snapshot_date": "2026-12-09"
     },
     "https://en.wikipedia.org/wiki/Internet_in_Eritrea": {
       "url": "https://en.wikipedia.org/wiki/Internet_in_Eritrea",
@@ -312,7 +326,9 @@
       "kind": "reference",
       "date": "",
       "archived": false,
-      "title": "Telecommunications in Eritrea - Wikipedia"
+      "title": "Telecommunications in Eritrea - Wikipedia",
+      "snapshot": "https://web.archive.org/web/20261112094946/https://en.wikipedia.org/wiki/Internet_in_Eritrea",
+      "snapshot_date": "2026-11-12"
     },
     "https://en.wikipedia.org/wiki/Internet_in_North_Korea": {
       "url": "https://en.wikipedia.org/wiki/Internet_in_North_Korea",
@@ -321,7 +337,9 @@
       "kind": "reference",
       "date": "",
       "archived": false,
-      "title": "Internet in North Korea - Wikipedia"
+      "title": "Internet in North Korea - Wikipedia",
+      "snapshot": "https://web.archive.org/web/20261114101921/https://en.wikipedia.org/wiki/Internet_in_North_Korea",
+      "snapshot_date": "2026-11-14"
     },
     "https://en.wikipedia.org/wiki/Internet_in_Turkmenistan": {
       "url": "https://en.wikipedia.org/wiki/Internet_in_Turkmenistan",
@@ -330,7 +348,9 @@
       "kind": "reference",
       "date": "",
       "archived": false,
-      "title": "Telecommunications in Turkmenistan - Wikipedia"
+      "title": "Telecommunications in Turkmenistan - Wikipedia",
+      "snapshot": "https://web.archive.org/web/20261113122236/https://en.wikipedia.org/wiki/Internet_in_Turkmenistan",
+      "snapshot_date": "2026-11-13"
     },
     "https://en.zona.media/article/2026/04/07/russian_internet_censorship_2026": {
       "url": "https://en.zona.media/article/2026/04/07/russian_internet_censorship_2026",
@@ -348,7 +368,9 @@
       "kind": "primary",
       "date": "",
       "archived": false,
-      "title": "Regulation - 2022/350 - EN - EUR-Lex"
+      "title": "Regulation - 2022/350 - EN - EUR-Lex",
+      "snapshot": "https://web.archive.org/web/20261105095331/https://eur-lex.europa.eu/eli/reg/2022/350/oj",
+      "snapshot_date": "2026-11-05"
     },
     "https://eurasianet.org/turkmenistan-domestic-developments-69": {
       "url": "https://eurasianet.org/turkmenistan-domestic-developments-69",
@@ -357,7 +379,9 @@
       "kind": "reporting",
       "date": "",
       "archived": false,
-      "title": ""
+      "title": "Turkmenistan Domestic Developments | Eurasianet",
+      "snapshot": "https://web.archive.org/web/20260823000418/https://eurasianet.org/turkmenistan-domestic-developments-69",
+      "snapshot_date": "2026-08-23"
     },
     "https://europeanjournalists.org/blog/2021/11/03/belarus-government-must-restore-access-to-deutsche-welle-website/": {
       "url": "https://europeanjournalists.org/blog/2021/11/03/belarus-government-must-restore-access-to-deutsche-welle-website/",
@@ -366,7 +390,9 @@
       "kind": "research",
       "date": "2021-11-03",
       "archived": false,
-      "title": "Belarus: Government must restore access to Deutsche Welle website – European Federation of Journalists"
+      "title": "Belarus: Government must restore access to Deutsche Welle website – European Federation of Journalists",
+      "snapshot": "https://web.archive.org/web/20261003060654/https://europeanjournalists.org/blog/2021/11/03/belarus-government-must-restore-access-to-deutsche-welle-website/",
+      "snapshot_date": "2026-10-03"
     },
     "https://explorer.ooni.org/findings/2025-tanzania-blocked-twitterx-again": {
       "url": "https://explorer.ooni.org/findings/2025-tanzania-blocked-twitterx-again",
@@ -375,7 +401,9 @@
       "kind": "measurement",
       "date": "",
       "archived": false,
-      "title": "Tanzania blocked Twitter/X, again | OONI Explorer"
+      "title": "Tanzania blocked Twitter/X, again | OONI Explorer",
+      "snapshot": "https://web.archive.org/web/20261221011434/https://explorer.ooni.org/findings/2025-tanzania-blocked-twitterx-again",
+      "snapshot_date": "2026-12-21"
     },
     "https://explorer.ooni.org/findings/2026-uganda-blocked-social-media-following-2026-general-election": {
       "url": "https://explorer.ooni.org/findings/2026-uganda-blocked-social-media-following-2026-general-election",
@@ -384,7 +412,9 @@
       "kind": "measurement",
       "date": "",
       "archived": false,
-      "title": "Uganda blocked social media following 2026 general election | OONI Explorer"
+      "title": "Uganda blocked social media following 2026 general election | OONI Explorer",
+      "snapshot": "https://web.archive.org/web/20261217183649/https://explorer.ooni.org/findings/2026-uganda-blocked-social-media-following-2026-general-election",
+      "snapshot_date": "2026-12-17"
     },
     "https://explorer.ooni.org/m/20240406122250.018354_RU_webconnectivity_171d76e7f399ff4f": {
       "url": "https://explorer.ooni.org/m/20240406122250.018354_RU_webconnectivity_171d76e7f399ff4f",
@@ -402,7 +432,9 @@
       "kind": "research",
       "date": "",
       "archived": false,
-      "title": "Belarus: Freedom on the Net 2024 Country Report | Freedom House"
+      "title": "Belarus: Freedom on the Net 2024 Country Report | Freedom House",
+      "snapshot": "https://web.archive.org/web/20261221111141/https://freedomhouse.org/country/belarus/freedom-net/2024",
+      "snapshot_date": "2026-12-21"
     },
     "https://freedomhouse.org/country/china/freedom-net/2022": {
       "url": "https://freedomhouse.org/country/china/freedom-net/2022",
@@ -411,7 +443,9 @@
       "kind": "research",
       "date": "",
       "archived": false,
-      "title": "China: Freedom on the Net 2022 Country Report | Freedom House"
+      "title": "China: Freedom on the Net 2022 Country Report | Freedom House",
+      "snapshot": "https://web.archive.org/web/20261213122416/https://freedomhouse.org/country/china/freedom-net/2022",
+      "snapshot_date": "2026-12-13"
     },
     "https://freedomhouse.org/country/china/freedom-net/2024": {
       "url": "https://freedomhouse.org/country/china/freedom-net/2024",
@@ -420,7 +454,9 @@
       "kind": "research",
       "date": "",
       "archived": false,
-      "title": "China: Freedom on the Net 2024 Country Report | Freedom House"
+      "title": "China: Freedom on the Net 2024 Country Report | Freedom House",
+      "snapshot": "https://web.archive.org/web/20261221111241/https://freedomhouse.org/country/china/freedom-net/2024",
+      "snapshot_date": "2026-12-21"
     },
     "https://freedomhouse.org/country/cuba/freedom-net/2022": {
       "url": "https://freedomhouse.org/country/cuba/freedom-net/2022",
@@ -429,7 +465,9 @@
       "kind": "research",
       "date": "",
       "archived": false,
-      "title": "Cuba: Freedom on the Net 2022 Country Report | Freedom House"
+      "title": "Cuba: Freedom on the Net 2022 Country Report | Freedom House",
+      "snapshot": "https://web.archive.org/web/20261217161541/https://freedomhouse.org/country/cuba/freedom-net/2022",
+      "snapshot_date": "2026-12-17"
     },
     "https://freedomhouse.org/country/egypt/freedom-net/2021": {
       "url": "https://freedomhouse.org/country/egypt/freedom-net/2021",
@@ -438,7 +476,9 @@
       "kind": "research",
       "date": "",
       "archived": false,
-      "title": "Egypt: Freedom on the Net 2021 Country Report | Freedom House"
+      "title": "Egypt: Freedom on the Net 2021 Country Report | Freedom House",
+      "snapshot": "https://web.archive.org/web/20260929154753/https://freedomhouse.org/country/egypt/freedom-net/2021",
+      "snapshot_date": "2026-09-29"
     },
     "https://freedomhouse.org/country/egypt/freedom-net/2023": {
       "url": "https://freedomhouse.org/country/egypt/freedom-net/2023",
@@ -447,7 +487,9 @@
       "kind": "research",
       "date": "",
       "archived": false,
-      "title": "Egypt: Freedom on the Net 2023 Country Report | Freedom House"
+      "title": "Egypt: Freedom on the Net 2023 Country Report | Freedom House",
+      "snapshot": "https://web.archive.org/web/20260927025109/https://freedomhouse.org/country/egypt/freedom-net/2023",
+      "snapshot_date": "2026-09-27"
     },
     "https://freedomhouse.org/country/iran/freedom-net/2024": {
       "url": "https://freedomhouse.org/country/iran/freedom-net/2024",
@@ -456,7 +498,9 @@
       "kind": "research",
       "date": "",
       "archived": false,
-      "title": "Iran: Freedom on the Net 2024 Country Report | Freedom House"
+      "title": "Iran: Freedom on the Net 2024 Country Report | Freedom House",
+      "snapshot": "https://web.archive.org/web/20261217184013/https://freedomhouse.org/country/iran/freedom-net/2024",
+      "snapshot_date": "2026-12-17"
     },
     "https://freedomhouse.org/country/kazakhstan/freedom-net/2016": {
       "url": "https://freedomhouse.org/country/kazakhstan/freedom-net/2016",
@@ -608,7 +652,7 @@
       "kind": "primary",
       "date": "",
       "archived": false,
-      "title": "",
+      "title": "ChatGPT and OpenAI API supported countries and territories | OpenAI Help Center",
       "snapshot": "https://web.archive.org/web/20260815081322/https://help.openai.com/en/articles/7947663-chatgpt-supported-countries",
       "snapshot_date": "2026-08-15"
     },
@@ -652,7 +696,7 @@
       "kind": "reporting",
       "date": "",
       "archived": false,
-      "title": ""
+      "title": "Interdiction des réseaux sociaux aux moins de 15 ans: ce que contient le texte présenté en Conseil des ministres | LCP - Assemblée nationale"
     },
     "https://le.utah.gov/~2025/bills/static/SB0142.html": {
       "url": "https://le.utah.gov/~2025/bills/static/SB0142.html",
@@ -664,17 +708,6 @@
       "title": "SB0142",
       "snapshot": "https://web.archive.org/web/20260820023811/https://le.utah.gov/~2025/bills/static/SB0142.html",
       "snapshot_date": "2026-08-20"
-    },
-    "https://leave-russia.org/twitch": {
-      "url": "https://leave-russia.org/twitch",
-      "domain": "leave-russia.org",
-      "publisher": "Leave Russia (KSE Institute)",
-      "kind": "research",
-      "date": "",
-      "archived": false,
-      "title": "#LeaveRussia: Twitch is Reducing its Business Operations in Russia",
-      "snapshot": "https://web.archive.org/web/20260218154704/https://leave-russia.org/twitch",
-      "snapshot_date": "2026-02-18"
     },
     "https://leg.colorado.gov/bills/SB26-051": {
       "url": "https://leg.colorado.gov/bills/SB26-051",
@@ -698,15 +731,6 @@
       "snapshot": "https://web.archive.org/web/20260707205216/https://lis.virginia.gov/bill-details/20251/SB854",
       "snapshot_date": "2026-07-07"
     },
-    "https://loveingroup.com/us-age-verification-laws-west-virginia-deadline/": {
-      "url": "https://loveingroup.com/us-age-verification-laws-west-virginia-deadline/",
-      "domain": "loveingroup.com",
-      "publisher": "Lovein Group",
-      "kind": "reporting",
-      "date": "",
-      "archived": false,
-      "title": "Account Suspended"
-    },
     "https://manassa.news/en/stories/29786": {
       "url": "https://manassa.news/en/stories/29786",
       "domain": "manassa.news",
@@ -714,7 +738,9 @@
       "kind": "reporting",
       "date": "",
       "archived": false,
-      "title": "Behind the padlock: How Egypt quietly blocked Discord | Al Manassa"
+      "title": "Behind the padlock: How Egypt quietly blocked Discord | Al Manassa",
+      "snapshot": "https://web.archive.org/web/20260916194337/https://manassa.news/en/stories/29786",
+      "snapshot_date": "2026-09-16"
     },
     "https://meduza.io/en/news/2021/09/03/roskomnadzor-blocks-six-vpn-services-including-top-rated-providers": {
       "url": "https://meduza.io/en/news/2021/09/03/roskomnadzor-blocks-six-vpn-services-including-top-rated-providers",
@@ -800,7 +826,9 @@
       "kind": "reporting",
       "date": "",
       "archived": false,
-      "title": ""
+      "title": "Uganda to maintain Facebook ban — ICT minister - The Observer Media Ltd",
+      "snapshot": "https://web.archive.org/web/20260501000532/https://observer.ug/news/uganda-to-maintain-facebook-ban-ict-minister/",
+      "snapshot_date": "2026-05-01"
     },
     "https://on.substack.com/p/our-position-on-the-online-safety": {
       "url": "https://on.substack.com/p/our-position-on-the-online-safety",
@@ -831,7 +859,9 @@
       "kind": "research",
       "date": "",
       "archived": false,
-      "title": ""
+      "title": "New draft bill on social media age limits in Denmark | Plesner",
+      "snapshot": "https://web.archive.org/web/20261206124308/https://plesner.com/en/news/new-draft-bill-social-media-age-limits-denmark",
+      "snapshot_date": "2026-12-06"
     },
     "https://proprivacy.com/guides/are-vpns-legal": {
       "url": "https://proprivacy.com/guides/are-vpns-legal",
@@ -862,7 +892,9 @@
       "kind": "primary",
       "date": "",
       "archived": false,
-      "title": "Is TikTok banned again in Oman? | Proton VPN"
+      "title": "Is TikTok banned again in Oman? | Proton VPN",
+      "snapshot": "https://web.archive.org/web/20261217183302/https://protonvpn.com/blog/is-tiktok-banned-oman",
+      "snapshot_date": "2026-12-17"
     },
     "https://reclaimthenet.org/brazil-regulator-bans-discord-live-video-features": {
       "url": "https://reclaimthenet.org/brazil-regulator-bans-discord-live-video-features",
@@ -894,8 +926,8 @@
       "date": "",
       "archived": false,
       "title": "BBC News Persian can be accessed again online in Iran thanks to RSF mirror site | RSF",
-      "snapshot": "https://web.archive.org/web/20250419060009/https://rsf.org/en/bbc-news-persian-can-be-accessed-again-online-iran-thanks-rsf-mirror-site",
-      "snapshot_date": "2025-04-19"
+      "snapshot": "https://web.archive.org/web/20260922164112/https://rsf.org/en/bbc-news-persian-can-be-accessed-again-online-iran-thanks-rsf-mirror-site",
+      "snapshot_date": "2026-09-22"
     },
     "https://sanctionsnews.bakermckenzie.com/ukraine-introduces-a-new-sanctions-package-against-russian-it-and-sports-industries/": {
       "url": "https://sanctionsnews.bakermckenzie.com/ukraine-introduces-a-new-sanctions-package-against-russian-it-and-sports-industries/",
@@ -928,6 +960,17 @@
       "snapshot": "https://web.archive.org/web/20210301142305/https://support.spotify.com/us/article/full-list-of-territories-where-spotify-is-available/",
       "snapshot_date": "2021-03-01"
     },
+    "https://tass.com/economy/1980911": {
+      "url": "https://tass.com/economy/1980911",
+      "domain": "tass.com",
+      "publisher": "TASS (Russian state media)",
+      "kind": "reporting",
+      "date": "",
+      "archived": false,
+      "title": "Twitch fined almost $900,000 in Russia - Business & Economy - TASS",
+      "snapshot": "https://web.archive.org/web/20250703105442/https://tass.com/economy/1980911",
+      "snapshot_date": "2025-07-03"
+    },
     "https://techcrunch.com/2014/10/30/messaging-app-and-voice-calling-provider-viber-is-now-blocked-in-china/": {
       "url": "https://techcrunch.com/2014/10/30/messaging-app-and-voice-calling-provider-viber-is-now-blocked-in-china/",
       "domain": "techcrunch.com",
@@ -936,8 +979,8 @@
       "date": "2014-10-30",
       "archived": false,
       "title": "Messaging App And Voice Calling Provider Viber Is Now Blocked In China | TechCrunch",
-      "snapshot": "https://web.archive.org/web/20240325114911/https://techcrunch.com/2014/10/30/messaging-app-and-voice-calling-provider-viber-is-now-blocked-in-china/",
-      "snapshot_date": "2024-03-25"
+      "snapshot": "https://web.archive.org/web/20261221104702/https://techcrunch.com/2014/10/30/messaging-app-and-voice-calling-provider-viber-is-now-blocked-in-china/",
+      "snapshot_date": "2026-12-21"
     },
     "https://techcrunch.com/2016/12/26/1431709/": {
       "url": "https://techcrunch.com/2016/12/26/1431709/",
@@ -990,7 +1033,9 @@
       "kind": "reporting",
       "date": "",
       "archived": false,
-      "title": ""
+      "title": "Italy passes social media bill for young teens, joining wave of countries banning access | The Record from Recorded Future News",
+      "snapshot": "https://web.archive.org/web/20261218185626/https://therecord.media/italy-social-media-ban-children",
+      "snapshot_date": "2026-12-18"
     },
     "https://therecord.media/russia-bans-viber-terrorism-trafficking": {
       "url": "https://therecord.media/russia-bans-viber-terrorism-trafficking",
@@ -1022,8 +1067,8 @@
       "date": "",
       "archived": false,
       "title": "Taliban Bans BBC, DW, Voice of America News Broadcasts in Afghanistan",
-      "snapshot": "https://web.archive.org/web/20220328162547/https://variety.com/2022/tv/news/taliban-bans-bbc-dw-voa-afghanistan-news-ban-1235216796/",
-      "snapshot_date": "2022-03-28"
+      "snapshot": "https://web.archive.org/web/20261221012205/https://variety.com/2022/tv/news/taliban-bans-bbc-dw-voa-afghanistan-news-ban-1235216796/",
+      "snapshot_date": "2026-12-21"
     },
     "https://vietnamnet.vn/en/vietnam-to-block-telegram-telecom-firms-must-report-by-june-2-2404153.html": {
       "url": "https://vietnamnet.vn/en/vietnam-to-block-telegram-telecom-firms-must-report-by-june-2-2404153.html",
@@ -1033,8 +1078,8 @@
       "date": "",
       "archived": false,
       "title": "Vietnam to block Telegram: Telecom firms must report by June 2",
-      "snapshot": "https://web.archive.org/web/20251004034849/https://vietnamnet.vn/en/vietnam-to-block-telegram-telecom-firms-must-report-by-june-2-2404153.html",
-      "snapshot_date": "2025-10-04"
+      "snapshot": "https://web.archive.org/web/20261216101454/https://vietnamnet.vn/en/vietnam-to-block-telegram-telecom-firms-must-report-by-june-2-2404153.html",
+      "snapshot_date": "2026-12-16"
     },
     "https://web.archive.org/web/20210204080512/https://www.washingtonpost.com/business/iranian-users-of-signal-messaging-service-say-app-blocked/2021/01/25/262b9a68-5f4b-11eb-a177-7765f29a9524_story.html": {
       "url": "https://web.archive.org/web/20210204080512/https://www.washingtonpost.com/business/iranian-users-of-signal-messaging-service-say-app-blocked/2021/01/25/262b9a68-5f4b-11eb-a177-7765f29a9524_story.html",
@@ -1101,7 +1146,9 @@
       "kind": "reporting",
       "date": "",
       "archived": false,
-      "title": "Vietnam weighs tighter social media rules for children under 16"
+      "title": "Vietnam weighs tighter social media rules for children under 16",
+      "snapshot": "https://web.archive.org/web/20261216184454/https://www.aa.com.tr/en/asia-pacific/vietnam-weighs-tighter-social-media-rules-for-children-under-16/4008112",
+      "snapshot_date": "2026-12-16"
     },
     "https://www.accessnow.org/iran-internet-shutdowns/": {
       "url": "https://www.accessnow.org/iran-internet-shutdowns/",
@@ -1176,7 +1223,9 @@
       "kind": "primary",
       "date": "",
       "archived": false,
-      "title": "Cabinet Resolution Regarding Regulating Children's Access to Social Media Platform - Ministry of Family"
+      "title": "Cabinet Resolution Regarding Regulating Children's Access to Social Media Platform - Ministry of Family",
+      "snapshot": "https://web.archive.org/web/20261215164146/https://www.alusra.gov.ae/en/news/cabinet-children-social-media-access/",
+      "snapshot_date": "2026-12-15"
     },
     "https://www.arabnews.com/node/2631762/middle-east": {
       "url": "https://www.arabnews.com/node/2631762/middle-east",
@@ -1262,7 +1311,9 @@
       "kind": "reporting",
       "date": "",
       "archived": false,
-      "title": ""
+      "title": "Utah separates adult site age checks from blocked VPN provision | Biometric Update",
+      "snapshot": "https://web.archive.org/web/20261124153130/https://www.biometricupdate.com/202611/utah-separates-adult-site-age-checks-from-blocked-vpn-provision",
+      "snapshot_date": "2026-11-24"
     },
     "https://www.bleepingcomputer.com/news/security/uk-to-require-id-or-face-scan-before-you-can-make-social-media-accounts/": {
       "url": "https://www.bleepingcomputer.com/news/security/uk-to-require-id-or-face-scan-before-you-can-make-social-media-accounts/",
@@ -1282,7 +1333,9 @@
       "kind": "research",
       "date": "",
       "archived": false,
-      "title": ""
+      "title": "",
+      "snapshot": "https://web.archive.org/web/20261215205129/https://www.business-humanrights.org/en/latest-news/apples-new-private-relay-feature-wont-be-available-in-china-egypt-and-other-countries/",
+      "snapshot_date": "2026-12-15"
     },
     "https://www.business-standard.com/article/international/myanmar-blocks-wikipedia-in-all-languages-internet-suspended-121022100112_1.html": {
       "url": "https://www.business-standard.com/article/international/myanmar-blocks-wikipedia-in-all-languages-internet-suspended-121022100112_1.html",
@@ -1300,7 +1353,9 @@
       "kind": "reporting",
       "date": "2021-02-11",
       "archived": false,
-      "title": "BBC News banned in China, one week after CGTN’s license withdrawn in the UK | CNN Business"
+      "title": "BBC News banned in China, one week after CGTN’s license withdrawn in the UK | CNN Business",
+      "snapshot": "https://web.archive.org/web/20260319235426/https://www.cnn.com/2021/02/11/media/bbc-news-banned-china/index.html",
+      "snapshot_date": "2026-03-19"
     },
     "https://www.cnn.com/2026/02/12/tech/russia-whatsapp-social-media-clampdown-intl": {
       "url": "https://www.cnn.com/2026/02/12/tech/russia-whatsapp-social-media-clampdown-intl",
@@ -1309,7 +1364,9 @@
       "kind": "reporting",
       "date": "2026-02-12",
       "archived": false,
-      "title": "Russia says it has blocked WhatsApp amid wider clampdown on social media | CNN Business"
+      "title": "Russia says it has blocked WhatsApp amid wider clampdown on social media | CNN Business",
+      "snapshot": "https://web.archive.org/web/20260620060456/https://www.cnn.com/2026/02/12/tech/russia-whatsapp-social-media-clampdown-intl",
+      "snapshot_date": "2026-06-20"
     },
     "https://www.comparitech.com/blog/vpn-privacy/vpn-etisalat/": {
       "url": "https://www.comparitech.com/blog/vpn-privacy/vpn-etisalat/",
@@ -1345,7 +1402,9 @@
       "kind": "reporting",
       "date": "",
       "archived": false,
-      "title": "Sudan to block WhatsApp calls citing security concerns - Dabanga Radio TV Online"
+      "title": "Sudan to block WhatsApp calls citing security concerns - Dabanga Radio TV Online",
+      "snapshot": "https://web.archive.org/web/20261217183146/https://www.dabangasudan.org/en/all-news/article/sudan-to-block-whatsapp-calls-citing-security-concerns",
+      "snapshot_date": "2026-12-17"
     },
     "https://www.dailysabah.com/turkiye/turkiye-sets-nov-1-start-for-child-focused-social-media-ban/news": {
       "url": "https://www.dailysabah.com/turkiye/turkiye-sets-nov-1-start-for-child-focused-social-media-ban/news",
@@ -1363,7 +1422,9 @@
       "kind": "reporting",
       "date": "",
       "archived": false,
-      "title": "Jordan bans Telegram over 'extremism' and 'radicalization'"
+      "title": "Jordan bans Telegram over 'extremism' and 'radicalization'",
+      "snapshot": "https://web.archive.org/web/20261219145227/https://www.dw.com/en/jordan-bans-telegram-app-over-radicalisation-claims/a-79956706",
+      "snapshot_date": "2026-12-19"
     },
     "https://www.eff.org/deeplinks/2022/12/india-requires-internet-services-collect-and-store-vast-amount-customer-data": {
       "url": "https://www.eff.org/deeplinks/2022/12/india-requires-internet-services-collect-and-store-vast-amount-customer-data",
@@ -1372,7 +1433,9 @@
       "kind": "research",
       "date": "2022-12-01",
       "archived": false,
-      "title": "India Requires Internet Services to Collect and Store Vast Amount of Customer Data, Building a Path to Mass Surveillance | Electronic Frontier Foundation"
+      "title": "India Requires Internet Services to Collect and Store Vast Amount of Customer Data, Building a Path to Mass Surveillance | Electronic Frontier Foundation",
+      "snapshot": "https://web.archive.org/web/20261221105111/https://www.eff.org/deeplinks/2022/12/india-requires-internet-services-collect-and-store-vast-amount-customer-data",
+      "snapshot_date": "2026-12-21"
     },
     "https://www.eff.org/deeplinks/2025/08/americans-be-warned-lessons-reddits-chaotic-uk-age-verification-rollout": {
       "url": "https://www.eff.org/deeplinks/2025/08/americans-be-warned-lessons-reddits-chaotic-uk-age-verification-rollout",
@@ -1381,7 +1444,9 @@
       "kind": "research",
       "date": "2025-08-01",
       "archived": false,
-      "title": "Americans, Be Warned: Lessons From Reddit’s Chaotic UK Age Verification Rollout | Electronic Frontier Foundation"
+      "title": "Americans, Be Warned: Lessons From Reddit’s Chaotic UK Age Verification Rollout | Electronic Frontier Foundation",
+      "snapshot": "https://web.archive.org/web/20261218025157/https://www.eff.org/deeplinks/2025/08/americans-be-warned-lessons-reddits-chaotic-uk-age-verification-rollout",
+      "snapshot_date": "2026-12-18"
     },
     "https://www.flsenate.gov/Session/Bill/2024/3": {
       "url": "https://www.flsenate.gov/Session/Bill/2024/3",
@@ -1390,7 +1455,9 @@
       "kind": "primary",
       "date": "",
       "archived": false,
-      "title": "House Bill 3 (2024) - The Florida Senate"
+      "title": "House Bill 3 (2024) - The Florida Senate",
+      "snapshot": "https://web.archive.org/web/20261217180319/https://www.flsenate.gov/Session/Bill/2024/3",
+      "snapshot_date": "2026-12-17"
     },
     "https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027": {
       "url": "https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027",
@@ -1399,7 +1466,9 @@
       "kind": "primary",
       "date": "",
       "archived": false,
-      "title": ""
+      "title": "Childhood first: Government raises social media age to 16 from May 2027 - GOV.UK",
+      "snapshot": "https://web.archive.org/web/20261221041529/https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027",
+      "snapshot_date": "2026-12-21"
     },
     "https://www.gov.uk/government/publications/iran-country-policy-and-information-notes/country-policy-and-information-note-social-media-surveillance-and-sur-place-activities-iran-april-2025-accessible": {
       "url": "https://www.gov.uk/government/publications/iran-country-policy-and-information-notes/country-policy-and-information-note-social-media-surveillance-and-sur-place-activities-iran-april-2025-accessible",
@@ -1408,7 +1477,9 @@
       "kind": "primary",
       "date": "",
       "archived": false,
-      "title": "Country policy and information note: social media, surveillance and sur place activities, Iran, April 2025 (accessible) - GOV.UK"
+      "title": "Country policy and information note: social media, surveillance and sur place activities, Iran, April 2025 (accessible) - GOV.UK",
+      "snapshot": "https://web.archive.org/web/20261219041146/https://www.gov.uk/government/publications/iran-country-policy-and-information-notes/country-policy-and-information-note-social-media-surveillance-and-sur-place-activities-iran-april-2025-accessible",
+      "snapshot_date": "2026-12-19"
     },
     "https://www.hrw.org/news/2017/05/16/ukraine-revoke-ban-dozens-russian-web-companies": {
       "url": "https://www.hrw.org/news/2017/05/16/ukraine-revoke-ban-dozens-russian-web-companies",
@@ -1426,7 +1497,9 @@
       "kind": "research",
       "date": "2020-04-07",
       "archived": false,
-      "title": "COVID-19: Unblock Voice Over IP Platforms in Gulf | Human Rights Watch"
+      "title": "COVID-19: Unblock Voice Over IP Platforms in Gulf | Human Rights Watch",
+      "snapshot": "https://web.archive.org/web/20261016083155/https://www.hrw.org/news/2020/04/07/covid-19-unblock-voice-over-ip-platforms-gulf",
+      "snapshot_date": "2026-10-16"
     },
     "https://www.hrw.org/news/2026/03/12/russia-digital-iron-curtain-falls-on-internet-freedom-protection-day": {
       "url": "https://www.hrw.org/news/2026/03/12/russia-digital-iron-curtain-falls-on-internet-freedom-protection-day",
@@ -1435,7 +1508,9 @@
       "kind": "research",
       "date": "2026-03-12",
       "archived": false,
-      "title": "Russia: Digital Iron Curtain Falls on Internet Freedom Protection Day | Human Rights Watch"
+      "title": "Russia: Digital Iron Curtain Falls on Internet Freedom Protection Day | Human Rights Watch",
+      "snapshot": "https://web.archive.org/web/20261219155400/https://www.hrw.org/news/2026/03/12/russia-digital-iron-curtain-falls-on-internet-freedom-protection-day",
+      "snapshot_date": "2026-12-19"
     },
     "https://www.hrw.org/world-report/2024/country-chapters/north-korea": {
       "url": "https://www.hrw.org/world-report/2024/country-chapters/north-korea",
@@ -1444,7 +1519,9 @@
       "kind": "research",
       "date": "",
       "archived": false,
-      "title": "World Report 2024: North Korea | Human Rights Watch"
+      "title": "World Report 2024: North Korea | Human Rights Watch",
+      "snapshot": "https://web.archive.org/web/20261216094710/https://www.hrw.org/world-report/2024/country-chapters/north-korea",
+      "snapshot_date": "2026-12-16"
     },
     "https://www.journalismpakistan.com/al-jazeera-website-becomes-inaccessible-in-pakistan": {
       "url": "https://www.journalismpakistan.com/al-jazeera-website-becomes-inaccessible-in-pakistan",
@@ -1453,7 +1530,9 @@
       "kind": "reporting",
       "date": "",
       "archived": false,
-      "title": "Al Jazeera website becomes inaccessible in Pakistan | Journalism Pakistan"
+      "title": "Al Jazeera website becomes inaccessible in Pakistan | Journalism Pakistan",
+      "snapshot": "https://web.archive.org/web/20261221105251/https://www.journalismpakistan.com/al-jazeera-website-becomes-inaccessible-in-pakistan",
+      "snapshot_date": "2026-12-21"
     },
     "https://www.legislation.gov.uk/ukpga/2023/50/contents": {
       "url": "https://www.legislation.gov.uk/ukpga/2023/50/contents",
@@ -1471,7 +1550,9 @@
       "kind": "research",
       "date": "2026-06-01",
       "archived": false,
-      "title": "Children’s Online Privacy in 2026: More State App Store, Design Code and Social Media Laws Enacted—Then Delayed | Loeb & Loeb LLP"
+      "title": "Children’s Online Privacy in 2026: More State App Store, Design Code and Social Media Laws Enacted—Then Delayed | Loeb & Loeb LLP",
+      "snapshot": "https://web.archive.org/web/20260904185425/https://www.loeb.com/en/insights/publications/2026/06/childrens-online-privacy-2026-state-app-store-design-code-and-social-media-laws",
+      "snapshot_date": "2026-09-04"
     },
     "https://www.malaymail.com/news/malaysia/2026/06/01/malaysias-under-16-social-media-rule-starts-today-what-parents-need-to-know/221674": {
       "url": "https://www.malaymail.com/news/malaysia/2026/06/01/malaysias-under-16-social-media-rule-starts-today-what-parents-need-to-know/221674",
@@ -1480,7 +1561,9 @@
       "kind": "reporting",
       "date": "2026-06-01",
       "archived": false,
-      "title": "Malaysia’s under-16 social media rule starts today: What parents need to know | Malay Mail"
+      "title": "Malaysia’s under-16 social media rule starts today: What parents need to know | Malay Mail",
+      "snapshot": "https://web.archive.org/web/20260916134346/https://www.malaymail.com/news/malaysia/2026/06/01/malaysias-under-16-social-media-rule-starts-today-what-parents-need-to-know/221674",
+      "snapshot_date": "2026-09-16"
     },
     "https://www.mississippifreepress.org/bluesky-is-back-for-mississippi-adults-but-larger-social-giants-still-havent-implemented-required-age-checks/": {
       "url": "https://www.mississippifreepress.org/bluesky-is-back-for-mississippi-adults-but-larger-social-giants-still-havent-implemented-required-age-checks/",
@@ -1489,7 +1572,9 @@
       "kind": "reporting",
       "date": "",
       "archived": false,
-      "title": "Bluesky Back in Mississippi as Social Giants Lack Age Checks"
+      "title": "Bluesky Back in Mississippi as Social Giants Lack Age Checks",
+      "snapshot": "https://web.archive.org/web/20260218065211/https://www.mississippifreepress.org/bluesky-is-back-for-mississippi-adults-but-larger-social-giants-still-havent-implemented-required-age-checks/",
+      "snapshot_date": "2026-02-18"
     },
     "https://www.neplp.lv/en/restricting-access-websites": {
       "url": "https://www.neplp.lv/en/restricting-access-websites",
@@ -1498,7 +1583,9 @@
       "kind": "primary",
       "date": "",
       "archived": false,
-      "title": "Restricting access to websites | Nacionālā elektronisko plašsaziņas līdzekļu padome"
+      "title": "Restricting access to websites | Nacionālā elektronisko plašsaziņas līdzekļu padome",
+      "snapshot": "https://web.archive.org/web/20260810204608/https://www.neplp.lv/en/restricting-access-websites",
+      "snapshot_date": "2026-08-10"
     },
     "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/russia-related-sanctions-for-online-services": {
       "url": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/russia-related-sanctions-for-online-services",
@@ -1525,7 +1612,9 @@
       "kind": "primary",
       "date": "",
       "archived": false,
-      "title": "Press Release Page | Press Information Bureau"
+      "title": "Press Release Page | Press Information Bureau",
+      "snapshot": "https://web.archive.org/web/20261012080005/https://www.pib.gov.in/PressReleasePage.aspx?PRID=1635206&reg=48&lang=2",
+      "snapshot_date": "2026-10-12"
     },
     "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15211.htm": {
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15211.htm",
@@ -1534,7 +1623,9 @@
       "kind": "primary",
       "date": "",
       "archived": false,
-      "title": "L15211"
+      "title": "L15211",
+      "snapshot": "https://web.archive.org/web/20261220061155/https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm",
+      "snapshot_date": "2026-12-20"
     },
     "https://www.reuters.com/business/media-telecom/netflix-suspends-service-russia-report-2022-03-06/": {
       "url": "https://www.reuters.com/business/media-telecom/netflix-suspends-service-russia-report-2022-03-06/",
@@ -1642,7 +1733,7 @@
       "kind": "research",
       "date": "",
       "archived": false,
-      "title": "Supreme Court allows restrictions on children’s access to social media to remain in place | SCOTUSblog"
+      "title": "Supreme Court allows restrictions on children’s access to social media to remain in place"
     },
     "https://www.scotusblog.com/2026/07/supreme-court-allows-texas-to-enforce-law-requiring-age-verification-and-parental-consent-on-app/": {
       "url": "https://www.scotusblog.com/2026/07/supreme-court-allows-texas-to-enforce-law-requiring-age-verification-and-parental-consent-on-app/",
@@ -1651,7 +1742,7 @@
       "kind": "research",
       "date": "",
       "archived": false,
-      "title": "Supreme Court allows Texas to enforce law requiring age verification and parental consent on apps | SCOTUSblog"
+      "title": "Supreme Court allows Texas to enforce law requiring age verification and parental consent on apps"
     },
     "https://www.scstatehouse.gov/sess126_2025-2026/bills/3431.htm": {
       "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/3431.htm",
@@ -1750,7 +1841,7 @@
       "kind": "reporting",
       "date": "2026-12-19",
       "archived": false,
-      "title": ""
+      "title": "Norway aims to introduce 16-year age limit for social media next year"
     },
     "https://www.themoscowtimes.com/2022/03/21/russian-court-bans-instagram-facebook-as-extremist-a77017": {
       "url": "https://www.themoscowtimes.com/2022/03/21/russian-court-bans-instagram-facebook-as-extremist-a77017",
@@ -1759,7 +1850,7 @@
       "kind": "reporting",
       "date": "2022-03-21",
       "archived": false,
-      "title": "Russia Bans Instagram and Facebook as 'Extremist' - The Moscow Times"
+      "title": "Russia Bans Instagram and Facebook as 'Extremist' — The Moscow Times"
     },
     "https://www.themoscowtimes.com/2023/07/07/russia-blocks-metas-twitter-competitor-app-lawmaker-a81773": {
       "url": "https://www.themoscowtimes.com/2023/07/07/russia-blocks-metas-twitter-competitor-app-lawmaker-a81773",
@@ -1768,7 +1859,7 @@
       "kind": "reporting",
       "date": "2023-07-07",
       "archived": false,
-      "title": "Russia Blocks Meta’s Twitter Competitor App – Lawmaker - The Moscow Times"
+      "title": "Russia Blocks Meta’s Twitter Competitor App – Lawmaker — The Moscow Times"
     },
     "https://www.themoscowtimes.com/2024/08/09/russia-blocks-signal-messenger-for-violating-countrys-legislation-a85983": {
       "url": "https://www.themoscowtimes.com/2024/08/09/russia-blocks-signal-messenger-for-violating-countrys-legislation-a85983",
@@ -1777,7 +1868,7 @@
       "kind": "reporting",
       "date": "2024-08-09",
       "archived": false,
-      "title": "Russia Blocks Signal Messenger For ‘Violating’ Country’s Legislation - The Moscow Times"
+      "title": "Russia Blocks Signal Messenger For ‘Violating’ Country’s Legislation — The Moscow Times"
     },
     "https://www.themoscowtimes.com/2024/10/09/russia-bans-messaging-platform-discord-a86618": {
       "url": "https://www.themoscowtimes.com/2024/10/09/russia-bans-messaging-platform-discord-a86618",
@@ -1786,7 +1877,7 @@
       "kind": "reporting",
       "date": "2024-10-09",
       "archived": false,
-      "title": "Russia Bans Messaging Platform Discord - The Moscow Times"
+      "title": "Russia Bans Messaging Platform Discord — The Moscow Times"
     },
     "https://www.themoscowtimes.com/2025/12/04/roskomnadzor-confirms-its-blocking-snapchat-and-facetime-calls-a91336": {
       "url": "https://www.themoscowtimes.com/2025/12/04/roskomnadzor-confirms-its-blocking-snapchat-and-facetime-calls-a91336",
@@ -1795,7 +1886,7 @@
       "kind": "reporting",
       "date": "2025-12-04",
       "archived": false,
-      "title": "Roskomnadzor Confirms It’s Blocking Snapchat and FaceTime Calls - The Moscow Times"
+      "title": "Roskomnadzor Confirms It’s Blocking Snapchat and FaceTime Calls — The Moscow Times"
     },
     "https://www.tomsguide.com/computing/vpns/here-are-6-sites-requiring-age-verification-will-you-be-affected": {
       "url": "https://www.tomsguide.com/computing/vpns/here-are-6-sites-requiring-age-verification-will-you-be-affected",
@@ -1842,6 +1933,15 @@
       "archived": false,
       "title": "Russian Court Fines Wikipedia for Article About Ukraine War"
     },
+    "https://www.wvlegislature.gov/Bill_Status/bills_history.cfm?INPUT=4412&year=2026&sessiontype=RS": {
+      "url": "https://www.wvlegislature.gov/Bill_Status/bills_history.cfm?INPUT=4412&year=2026&sessiontype=RS",
+      "domain": "wvlegislature.gov",
+      "publisher": "West Virginia Legislature",
+      "kind": "primary",
+      "date": "",
+      "archived": false,
+      "title": "Bill Status - Complete Bill History"
+    },
     "https://www.xinhuanet.com/english/2017-05/07/c_136262175.htm": {
       "url": "https://www.xinhuanet.com/english/2017-05/07/c_136262175.htm",
       "domain": "xinhuanet.com",
@@ -1852,5 +1952,5 @@
       "title": "Russia blocks instant messaging app WeChat - Xinhua | English.news.cn"
     }
   },
-  "titles_captured_utc": "2026-11-16T11:27:18+00:00"
+  "titles_captured_utc": "2026-12-21T11:28:17+00:00"
 }

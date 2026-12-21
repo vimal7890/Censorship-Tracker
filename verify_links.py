@@ -70,7 +70,13 @@ UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
 # time.com/4642916 returns 406 to curl but has a Wayback snapshot from November
 # 2025, so treating it as dead would resurrect exactly the false positives that
 # caused the bad substitutions in the first place.
-ALIVE = {"200", "301", "302", "303", "307", "308", "401", "403", "406", "429"}
+#
+# 202 is here for the same reason. EUR-Lex sits behind AWS WAF, which answers a
+# request it wants to test with "202 Accepted", an empty body and the header
+# `x-amzn-waf-action: challenge`. That is a bot check, not a missing page, and
+# it comes and goes: the same URL returned 200 and then 202 to two runs an hour
+# apart. Counting it dead reported the regulation 27 rows rest on as gone.
+ALIVE = {"200", "202", "301", "302", "303", "307", "308", "401", "403", "406", "429"}
 
 # Codes that mean "ask again", not "this page is gone". Cloudflare answers 52x
 # when it cannot reach the origin, and "000" is curl giving up on a slow DNS
@@ -81,6 +87,13 @@ ALIVE = {"200", "301", "302", "303", "307", "308", "401", "403", "406", "429"}
 # a couple of seconds on a run that already takes a minute.
 TRANSIENT = {"000", "408", "425", "500", "502", "503", "504", "522", "523", "524"}
 RETRIES = 2
+# Those retries are seconds apart, which rides out a blip but not a site that
+# is unreachable for a minute: capitol.texas.gov gave curl nothing three times
+# in five seconds and was serving normally before the same run ended. So a URL
+# that still looks transient gets one more try at the very end of the run (see
+# second_look), after the archive pass has put minutes between the attempts.
+# This is how long to wait first when that pass did not run.
+SECOND_LOOK_PAUSE_SECONDS = 30
 
 # Wikipedia stays banned as a source, with one carve-out. In the countries
 # whose internet is restricted by default there is often no platform-specific
@@ -186,6 +199,10 @@ CHALLENGE_TITLES = {
     # with a 200 to requests it does not like. It replaced the real title of
     # Brazil's Law 15,211 on one run.
     "acesso temporariamente interrompido",
+    # A web host's notice that the site's account was suspended: the page
+    # is gone, but the host answers for it. One citation carried this as its
+    # headline for months before the URL finally started returning 404.
+    "account suspended",
 }
 
 # Bot-protection vendors brand their interstitials ("Attention Required! |
@@ -229,6 +246,18 @@ def fetch(url: str) -> tuple[str, str]:
         if attempt < RETRIES:
             time.sleep(1 + attempt)
     return code, title
+
+
+def second_look(codes: dict[str, str], fetcher=None) -> dict[str, tuple[str, str]]:
+    """Ask once more about every URL whose last answer was transient.
+
+    Returns {url: (code, title)} for just those URLs. A URL that answered with
+    a real status the first time is never asked again, whether that status was
+    200 or 404: a 404 is a finding, and only "the site did not answer" earns a
+    second opinion. Anything still failing afterwards is reported as dead.
+    """
+    fetcher = fetcher or fetch
+    return {url: fetcher(url) for url, code in sorted(codes.items()) if code in TRANSIENT}
 
 
 def fetch_once(url: str) -> tuple[str, str]:
@@ -472,6 +501,17 @@ def main() -> int:
             write_sources({}, snapshots)
         except Exception as exc:  # never let preservation break verification
             print(f"note: snapshotting skipped after an error ({exc})")
+
+    # Second look at anything that only failed to answer; see TRANSIENT above.
+    if any(code in TRANSIENT for code in codes.values()):
+        if no_archive:
+            time.sleep(SECOND_LOOK_PAUSE_SECONDS)
+        again = second_look(codes)
+        answered = {u: r for u, r in again.items() if r[0] in ALIVE}
+        codes.update({u: r[0] for u, r in again.items()})
+        print(f"second look: {len(answered)} of {len(again)} unanswered URL(s) now respond")
+        if answered:
+            write_sources({u: r[1] for u, r in answered.items()})
 
     dead = {u: c for u, c in codes.items() if c not in ALIVE}
     wiki = [u for u in urls if "wikipedia.org" in u and not wiki_allowed(u, where[u])]

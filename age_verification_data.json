@@ -397,8 +397,8 @@
             "country": "United States of America",
             "title": "HB 4412 adult-site age verification",
             "status": "Implemented — in effect since 12 June 2026",
-            "summary": "Requires sites with substantial material harmful to minors to verify age via WV Mobile ID, government ID or transactional data, with $10,000-per-violation penalties. Aylo blocked Pornhub in West Virginia on the effective date, making it the 24th blocked state.",
-            "source": "https://loveingroup.com/us-age-verification-laws-west-virginia-deadline/"
+            "summary": "Requires commercial sites where more than a third of the material is sexual material harmful to minors to verify that users are 18 or over, through digital identification such as the West Virginia Mobile ID, government-issued ID, or a commercially reasonable method using transactional data, and bars them from keeping identifying information once access is granted. Individuals can sue for $10,000 per incident, and a court can assess civil penalties of $10,000 per day of non-compliance in actions brought by the Attorney General. Approved by the governor on 1 April 2026 and effective 12 June 2026.",
+            "source": "https://www.wvlegislature.gov/Bill_Status/bills_history.cfm?INPUT=4412&year=2026&sessiontype=RS"
         },
         {
             "jurisdiction": "United States of America — Wisconsin",

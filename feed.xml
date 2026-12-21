@@ -5,8 +5,15 @@
     <link>https://censorship.my/changes</link>
     <description>Every addition, removal and revision to the tracked index of blocked, restricted and age-gated platforms, straight from the dataset's history.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 01:05:25 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 02:04:08 +0000</lastBuildDate>
     <atom:link href="https://censorship.my/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Replace two dead sources: Twitch in Russia and West Virginia's HB 4412</title>
+      <link>https://censorship.my/changes#afecc7fa6c</link>
+      <guid isPermaLink="false">afecc7fa6c653369404fc04c3b3ad76533bbc5ab</guid>
+      <pubDate>Mon, 21 Dec 2026 02:03:54 +0000</pubDate>
+      <description>&lt;p&gt;2 changed.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Revised&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Twitch — Russia (partial): notes, source&lt;/li&gt;&lt;li&gt;Age verification — United States of America (HB 4412 adult-site age verification): notes, source&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Remove Malaysia's X and Threads age rows</title>
       <link>https://censorship.my/changes#e8c3afc90d</link>

@@ -52,6 +52,7 @@ CHALLENGE = [
     "Too Many Requests",
     "Page not found",
     "Acesso Temporariamente Interrompido",
+    "Account Suspended",
 ]
 
 # Titles that must survive. The last five are the trap: each contains a phrase

@@ -4,10 +4,10 @@
 # somebody remembered to run it by hand.
 #
 # On a fully clean pass the script writes verified.json, and this workflow
-# commits it (plus any freshly captured citation titles and the rebuilt
-# meta.json) so the site's date advances on its own. On any failure nothing
-# is committed — the old date stands, which is the honest state — and an
-# issue lists the dead URLs and the rows that cite them.
+# commits it (plus any freshly captured citation titles and snapshots, and
+# every page rebuilt from them) so the site's date advances on its own. On
+# any failure nothing is committed — the old date stands, which is the
+# honest state — and an issue lists the dead URLs and the rows that cite them.
 name: Verify sources
 
 on:
@@ -41,10 +41,16 @@ jobs:
       - name: Commit the fresh verification date
         if: steps.verify.outputs.exit == '0'
         run: |
-          python3 build_meta.py
+          # A clean pass can add headlines and snapshots to sources.json, and
+          # the country and platform pages bake those in. Rebuilding only
+          # meta.json left the pages stale, so the next build check failed on
+          # files nobody had touched. build.py regenerates everything and
+          # runs the tests; if either fails, nothing is committed.
+          python3 build.py
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add verified.json sources.json meta.json
+          # Tracked files only: verify.log sits in the workspace too.
+          git add -u
           if git diff --cached --quiet; then
             echo "nothing changed"
           else

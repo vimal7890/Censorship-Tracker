@@ -66,6 +66,7 @@ REGISTRY: dict[str, tuple[str, str]] = {
     "ag.ny.gov": ("New York Attorney General", "primary"),
     "oag.ca.gov": ("California Attorney General", "primary"),
     "legislature.idaho.gov": ("Idaho Legislature", "primary"),
+    "wvlegislature.gov": ("West Virginia Legislature", "primary"),
     "esafety.gov.au": ("eSafety Commissioner (Australia)", "primary"),
 
     # -- Platforms' own notices (first-party, so also primary) ---------------
@@ -171,6 +172,7 @@ REGISTRY: dict[str, tuple[str, str]] = {
     "nebraskapublicmedia.org": ("Nebraska Public Media", "reporting"),
     "stlpr.org": ("St. Louis Public Radio", "reporting"),
     "xinhuanet.com": ("Xinhua (Chinese state media)", "reporting"),
+    "tass.com": ("TASS (Russian state media)", "reporting"),
     "observer.ug": ("The Observer (Uganda)", "reporting"),
 
     # -- Encyclopedic --------------------------------------------------------
