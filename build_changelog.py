@@ -273,7 +273,7 @@ def diff(before: dict, after: dict) -> dict:
         if "since" in fields:
             entry["since_was"] = before[key]["since"]
         changed.append(entry)
-    # The key includes type: two rows can differ only by it (X — Malaysia has
+    # The key includes type: two rows can differ only by it (X — Türkiye has
     # both a partial and an age row), and a (country, platform) sort leaves
     # their order to set-iteration luck, which flips run to run and makes the
     # build check see phantom changes.
