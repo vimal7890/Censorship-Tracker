@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-19T17:52:44+00:00",
+  "generated_utc": "2026-12-21T02:03:39+00:00",
   "count": 186,
   "by_kind": {
-    "primary": 35,
+    "primary": 36,
     "measurement": 7,
-    "research": 51,
+    "research": 50,
     "reporting": 87,
     "reference": 6
   },
@@ -665,17 +665,6 @@
       "snapshot": "https://web.archive.org/web/20260820023811/https://le.utah.gov/~2025/bills/static/SB0142.html",
       "snapshot_date": "2026-08-20"
     },
-    "https://leave-russia.org/twitch": {
-      "url": "https://leave-russia.org/twitch",
-      "domain": "leave-russia.org",
-      "publisher": "Leave Russia (KSE Institute)",
-      "kind": "research",
-      "date": "",
-      "archived": false,
-      "title": "#LeaveRussia: Twitch is Reducing its Business Operations in Russia",
-      "snapshot": "https://web.archive.org/web/20260218154704/https://leave-russia.org/twitch",
-      "snapshot_date": "2026-02-18"
-    },
     "https://leg.colorado.gov/bills/SB26-051": {
       "url": "https://leg.colorado.gov/bills/SB26-051",
       "domain": "leg.colorado.gov",
@@ -697,15 +686,6 @@
       "title": "SB854 - 2025 Regular Session | LIS",
       "snapshot": "https://web.archive.org/web/20260707205216/https://lis.virginia.gov/bill-details/20251/SB854",
       "snapshot_date": "2026-07-07"
-    },
-    "https://loveingroup.com/us-age-verification-laws-west-virginia-deadline/": {
-      "url": "https://loveingroup.com/us-age-verification-laws-west-virginia-deadline/",
-      "domain": "loveingroup.com",
-      "publisher": "Lovein Group",
-      "kind": "reporting",
-      "date": "",
-      "archived": false,
-      "title": "Account Suspended"
     },
     "https://manassa.news/en/stories/29786": {
       "url": "https://manassa.news/en/stories/29786",
@@ -927,6 +907,15 @@
       "title": "Where is Spotify available? - Spotify",
       "snapshot": "https://web.archive.org/web/20210301142305/https://support.spotify.com/us/article/full-list-of-territories-where-spotify-is-available/",
       "snapshot_date": "2021-03-01"
+    },
+    "https://tass.com/economy/1980911": {
+      "url": "https://tass.com/economy/1980911",
+      "domain": "tass.com",
+      "publisher": "TASS (Russian state media)",
+      "kind": "reporting",
+      "date": "",
+      "archived": false,
+      "title": ""
     },
     "https://techcrunch.com/2014/10/30/messaging-app-and-voice-calling-provider-viber-is-now-blocked-in-china/": {
       "url": "https://techcrunch.com/2014/10/30/messaging-app-and-voice-calling-provider-viber-is-now-blocked-in-china/",
@@ -1841,6 +1830,15 @@
       "date": "",
       "archived": false,
       "title": "Russian Court Fines Wikipedia for Article About Ukraine War"
+    },
+    "https://www.wvlegislature.gov/Bill_Status/bills_history.cfm?INPUT=4412&year=2026&sessiontype=RS": {
+      "url": "https://www.wvlegislature.gov/Bill_Status/bills_history.cfm?INPUT=4412&year=2026&sessiontype=RS",
+      "domain": "wvlegislature.gov",
+      "publisher": "West Virginia Legislature",
+      "kind": "primary",
+      "date": "",
+      "archived": false,
+      "title": ""
     },
     "https://www.xinhuanet.com/english/2017-05/07/c_136262175.htm": {
       "url": "https://www.xinhuanet.com/english/2017-05/07/c_136262175.htm",
