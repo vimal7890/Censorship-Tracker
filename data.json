@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-19T17:52:56+00:00",
+  "generated_utc": "2026-12-21T01:05:23+00:00",
   "title": "Global Censorship Tracker",
   "site": "https://censorship.my",
   "repository": "https://github.com/vimal7890/Censorship-Tracker",
@@ -20,7 +20,7 @@
     "status": "Derived: scheduled | enforced | in_force | reported.",
     "evidence": "Derived: dedicated | country-default | uncorroborated."
   },
-  "count": 456,
+  "count": 454,
   "entries": [
     {
       "platform": "Al Jazeera",
@@ -4236,19 +4236,6 @@
     },
     {
       "platform": "Threads",
-      "country": "Malaysia",
-      "iso": "MY",
-      "subnational": false,
-      "since": "01/06/2026",
-      "since_iso": "2026-06-01",
-      "type": "age",
-      "notes": "Malaysia's under-16 social media rule took effect on 1 June 2026 under the Child Protection Code, with a grace period for platforms to complete age checks. Platforms must verify users' ages and stop under-16s registering accounts, or face penalties of up to RM10 million. Communications Minister Fahmi Fadzil said on 19 December 2026 that under-16s would be barred from opening accounts from 1 January 2027.",
-      "source": "https://www.malaymail.com/news/malaysia/2026/06/01/malaysias-under-16-social-media-rule-starts-today-what-parents-need-to-know/221674",
-      "status": "reported",
-      "evidence": "dedicated"
-    },
-    {
-      "platform": "Threads",
       "country": "North Korea",
       "iso": "KP",
       "subnational": false,
@@ -5518,19 +5505,6 @@
       "type": "complete",
       "notes": "",
       "source": "https://freedomhouse.org/country/iran/freedom-net/2024",
-      "status": "reported",
-      "evidence": "dedicated"
-    },
-    {
-      "platform": "X",
-      "country": "Malaysia",
-      "iso": "MY",
-      "subnational": false,
-      "since": "01/06/2026",
-      "since_iso": "2026-06-01",
-      "type": "age",
-      "notes": "Malaysia's under-16 social media rule took effect on 1 June 2026 under the Child Protection Code, with a grace period for platforms to complete age checks. Platforms must verify users' ages and stop under-16s registering accounts, or face penalties of up to RM10 million. Communications Minister Fahmi Fadzil said on 19 December 2026 that under-16s would be barred from opening accounts from 1 January 2027.",
-      "source": "https://www.malaymail.com/news/malaysia/2026/06/01/malaysias-under-16-social-media-rule-starts-today-what-parents-need-to-know/221674",
       "status": "reported",
       "evidence": "dedicated"
     },
