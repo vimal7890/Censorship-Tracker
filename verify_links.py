@@ -182,6 +182,10 @@ CHALLENGE_TITLES = {
     "error",
     "site unavailable",
     "service unavailable",
+    # planalto.gov.br's block page ("access temporarily interrupted"), served
+    # with a 200 to requests it does not like. It replaced the real title of
+    # Brazil's Law 15,211 on one run.
+    "acesso temporariamente interrompido",
 }
 
 # Bot-protection vendors brand their interstitials ("Attention Required! |

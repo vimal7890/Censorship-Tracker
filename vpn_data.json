@@ -93,6 +93,22 @@
             "status": "Policy discussion — no EU-wide VPN ban enacted",
             "summary": "As member states and the Commission push privacy-preserving age checks for social platforms, some officials have floated measures against tools that bypass age gates (including VPNs). No pan-EU criminal ban is in force; proposals remain contested.",
             "source": "https://freedomhouse.org/report/freedom-net"
+        },
+        {
+            "jurisdiction": "United States of America — Utah",
+            "level": "subnational",
+            "title": "SB 73 Online Age Verification Amendments: VPN 'actual location' provision",
+            "status": "Enacted — VPN provision preliminarily enjoined September 2026; adult-site age checks enforced from 2 November 2026",
+            "summary": "SB 73 includes a provision, Utah Code 78B-3-1002(3), on the actual location of users who conceal their whereabouts with a VPN, which Aylo challenged in federal court. In September 2026 US District Judge David Barlow preliminarily enjoined it, finding it effectively required websites to determine users' physical locations with unattainable precision, including when they use VPNs or other location-masking tools. The injunction does not reach the rest of the law: Utah's Department of Commerce began enforcing the duty on adult sites to verify that users are 18 or over on 2 November 2026.",
+            "source": "https://www.biometricupdate.com/202611/utah-separates-adult-site-age-checks-from-blocked-vpn-provision"
+        },
+        {
+            "jurisdiction": "United Kingdom",
+            "level": "national",
+            "title": "Under-16 social media regulations: duty to stop age-check circumvention, including by VPN",
+            "status": "Draft regulations laid 8 December 2026 — planned start 26 May 2027",
+            "summary": "Draft secondary legislation laid before Parliament on 8 December 2026 to bar under-16s from social media accounts would also require services to take 'all reasonable steps' to ensure under-16s cannot circumvent the methods used to verify or estimate their age, for example by using a VPN, and to review regularly how effective those methods are. The duty is placed on the services themselves.",
+            "source": "https://cms.law/en/gbr/legal-updates/under-16s-to-be-banned-from-social-media-from-may-2027"
         }
     ],
     "rejected_efforts": [

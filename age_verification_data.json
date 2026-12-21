@@ -19,7 +19,7 @@
             "implementation_date": "2025-12-10",
             "implementation_label": "10 December 2025",
             "threshold": "Under 16 barred from covered social accounts",
-            "summary": "Nationwide ban requiring covered platforms to prevent under-16s from holding accounts. Took effect 10 December 2025; later fine-doubling proposals followed evidence of bypasses. Separate eSafety age-assurance codes for adult content took effect 9 March 2026, prompting Pornhub to geo-block Australia.",
+            "summary": "Nationwide ban requiring covered platforms to prevent under-16s from holding accounts. Took effect 10 December 2025; later fine-doubling proposals followed evidence of bypasses. Separate eSafety age-assurance codes for adult content took effect 9 March 2026, prompting Pornhub to geo-block Australia. In December 2026 eSafety issued its first infringement notice under the ban, the maximum A$364,000, against TikTok for allegedly failing to hand over documents for its compliance investigation (ABC News).",
             "source": "https://web.archive.org/web/20260702020444/https://www.esafety.gov.au/about-us/industry-regulation/social-media-age-restrictions"
         },
         {
@@ -52,7 +52,7 @@
             "implementation_date": "2026-06-01",
             "implementation_label": "1 June 2026",
             "threshold": "Under 16; platforms must verify age or face fines",
-            "summary": "Under-16 social media ban took effect 1 June 2026. Platforms must verify ages and remove under-16 accounts or face fines of up to RM1 million.",
+            "summary": "The Child Protection Code under the Online Safety Act 2025 took effect on 1 June 2026, with a grace period for platforms to complete age checks. Licensed social media platforms with at least eight million users in Malaysia must verify ages and stop under-16s registering accounts, or face penalties of up to RM10 million. Communications Minister Fahmi Fadzil said on 19 December 2026 that under-16s would be barred from opening accounts from 1 January 2027.",
             "source": "https://www.malaymail.com/news/malaysia/2026/06/01/malaysias-under-16-social-media-rule-starts-today-what-parents-need-to-know/221674"
         },
         {
@@ -98,6 +98,17 @@
             "threshold": "Under 15 barred; digital ID / AI age checks",
             "summary": "Minimum age 15 for personal social accounts; robust verification including digital identity and AI-supported methods (no self-declaration). Phase one names X, Facebook, Instagram, Snapchat and TikTok. 12-month transition to June 2027.",
             "source": "https://www.alusra.gov.ae/en/news/cabinet-children-social-media-access/"
+        },
+        {
+            "country": "Azerbaijan",
+            "law": "Under-16 ban on social media registration",
+            "passed_label": "30 June 2026",
+            "status": "scheduled",
+            "implementation_date": "2027-08-05",
+            "implementation_label": "5 August 2027",
+            "threshold": "Under 16 barred from registering; guardian consent at 16–17",
+            "summary": "Amendments approved by the Milli Majlis on 30 June 2026, and later endorsed by the president, ban children under 16 from registering on social media; 16- and 17-year-olds may create accounts only with the consent of parents or other legal representatives. The changes amend the Code of Administrative Offences and the laws on information and on protecting children from harmful information, and take effect 12 months after official publication, on 5 August 2027.",
+            "source": "https://1news.az/en/news/20261218105514957-Rules-on-children-s-use-of-social-media-are-being-tightened-worldwide-what-is-envisaged-in-Azerbaijan"
         }
     ],
     "legislative_efforts": [
@@ -439,18 +450,18 @@
             "level": "national",
             "country": "Denmark",
             "title": "Under-15 social media ban with age tools",
-            "status": "Political agreement — legislation progressing",
-            "summary": "Cross-party support for barring under-15s from social media, paired with digital evidence / age-verification tooling. Targeted towards mid-2026 lawmaking.",
-            "source": "https://apnews.com/article/denmark-social-media-ban-australia-1e96a3df3276cc2033a6f04effb89f51"
+            "status": "Draft bill consulted on September–October 2026 — due in parliament early 2027; set to start 1 July 2027",
+            "summary": "A draft bill setting a national age limit of 15 for certain social media and video-sharing services went out for public consultation on 7 September 2026, implementing the cross-party agreement of 7 November 2025. The exception once discussed for 13- and 14-year-olds with parental consent has been dropped, so the limit is absolute, and it covers existing accounts as well as new sign-ups. It applies to the logged-in parts of social networks and video-sharing platforms that the European Commission has designated as very large online platforms. Because the Digital Services Act fully harmonises platform obligations, the prohibition is placed on children rather than platforms and carries no penalties for children or parents; the intent is that providers must run effective age verification to meet their duties under DSA Article 28. Consultation closed on 5 October 2026; the bill is expected in parliament in early 2027 and is set to enter into force on 1 July 2027.",
+            "source": "https://plesner.com/en/news/new-draft-bill-social-media-age-limits-denmark"
         },
         {
             "jurisdiction": "European Union",
             "level": "supranational",
             "country": "European Union",
-            "title": "EU age-verification blueprint and Jutland Declaration",
-            "status": "Commission tools + member-state political commitment",
-            "summary": "Commission age-verification app pilots and political push for privacy-preserving age checks and a digital legal age across platforms; many member states considering national under-15/16 limits in parallel.",
-            "source": "https://www.interface-eu.org/publications/social-media-age-gating-eu"
+            "title": "EU KIDS Act (proposed regulation) and EU age-verification app",
+            "status": "Proposed by the Commission 17 September 2026 — awaiting Parliament and Council",
+            "summary": "The Commission proposed the EU KIDS Act on 17 September 2026 to phase in social media by age across the EU: no access under 13, a parent-managed 'mini account' with limited features and a one-hour daily cap from 13 to under 15, and a self-managed account from 15. Social media and video-sharing platforms would have to verify age whenever a new account is opened, and online services and app stores would have to check ages with privacy-preserving tools such as the EU age verification app, which keeps no identity documents or biometric data. The proposal also covers online games and AI companions and chatbots. The European Parliament and the Council still have to negotiate and agree the final text before it becomes law.",
+            "source": "https://commission.europa.eu/news-and-media/news/eu-kids-act-helping-children-navigate-safer-online-world-2026-09-17_en"
         },
         {
             "jurisdiction": "Portugal",
@@ -469,6 +480,42 @@
             "status": "Draft — in consultation, not yet adopted",
             "summary": "Draft amendments to Vietnam's internet governance rules would verify every social media and gaming account against a legally authenticated phone number or personal identification number, and require under-16 accounts to be registered and supervised by a parent or guardian. Platforms would have to identify child users by technical means and serve age-appropriate content; under-16s would be barred from posting, commenting or reacting, and game operators would cap them at 60 minutes a day per publisher. Discussed at a Ministry of Culture, Sports and Tourism consultation workshop on 24 July 2026; not finalised and open to revision before adoption.",
             "source": "https://www.aa.com.tr/en/asia-pacific/vietnam-weighs-tighter-social-media-rules-for-children-under-16/4008112"
+        },
+        {
+            "jurisdiction": "Italy",
+            "level": "national",
+            "country": "Italy",
+            "title": "Under-13 social media ban with parent-linked accounts at 13–14",
+            "status": "Passed by parliament 16 December 2026 — age-check rules from AGCOM due within nine months",
+            "summary": "Italian lawmakers passed a bill on 16 December 2026 that stops children under 13 from holding social media accounts and lets 13- and 14-year-olds use social media only through an account linked to a parent's. The language was added to a broader package backed by Prime Minister Giorgia Meloni's government. Social media companies must verify users' ages under guidance the communications regulator is due to issue within nine months.",
+            "source": "https://therecord.media/italy-social-media-ban-children"
+        },
+        {
+            "jurisdiction": "United Kingdom",
+            "level": "national",
+            "country": "United Kingdom of Great Britain and Northern Ireland",
+            "title": "Under-16 social media account ban (regulations laid December 2026)",
+            "status": "Regulations laid in Parliament 8 December 2026 — planned start 26 May 2027",
+            "summary": "Regulations laid in Parliament on 8 December 2026 would raise the age for social media accounts to 16 from 26 May 2027, with services in scope required to use highly effective age checks. The government expects YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Threads, Twitch, Discord and Pinterest to be covered; Ofcom is to publish the list of large services in scope by 7 May 2027. The test is functional: platforms where users view other users' content and that have an infinite feed, or persuasive features such as displayed likes, time-limited content or recommender algorithms alongside a prominent ability to interact. Educational and health platforms, music streaming and messaging apps stay open to under-16s. Ofcom can fine companies up to £18 million or 10% of qualifying worldwide revenue. Further regulations on stranger contact, livestreaming and overnight curfews for 16- and 17-year-olds are due in May 2027.",
+            "source": "https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027"
+        },
+        {
+            "jurisdiction": "France",
+            "level": "national",
+            "country": "France",
+            "title": "Second under-15 social media bill, targeting addictive features",
+            "status": "Presented to the Council of Ministers 17 December 2026 — National Assembly from the week of 18 January 2027; target start 1 April 2027",
+            "summary": "After the Constitutional Council struck down the under-15 ban parliament adopted in July 2026 as too general and a disproportionate interference with freedom of expression, the government presented a new bill on 17 December 2026. Rather than a general ban it covers any platform with at least one feature deemed addictive for young people, such as infinite scroll; TikTok, Instagram, X and Facebook are named as in scope, while online encyclopedias and educational platforms are to be excluded. Under-13s would be barred outright and 13- and 14-year-olds would need parental permission. The European Commission and the regulator Arcom would police compliance, with fines of up to 6% of global turnover. The National Assembly is due to examine it from the week of 18 January 2027, with the aim of entry into force on 1 April 2027; the EU 'Kids Act' is meant to replace it in time.",
+            "source": "https://lcp.fr/actualites/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-ce-que-contient-le-texte-presente"
+        },
+        {
+            "jurisdiction": "Norway",
+            "level": "national",
+            "country": "Norway",
+            "title": "Under-16 age limit for social media, with some games and messaging services",
+            "status": "Bill submitted 18 December 2026 — target start 1 July 2027",
+            "summary": "The government announced on 18 December 2026 that it was submitting a bill banning under-16s from social media, and from video games and digital messaging services deemed harmful. The age limit would apply until 1 January of the year a child turns 16, and the government aims for the law to enter into force on 1 July 2027. Platforms would have to put age-verification systems in place, and ministers said they expect effective solutions from day one.",
+            "source": "https://www.thelocal.no/20261219/norway-aims-to-introduce-16-year-age-limit-for-social-media-next-year"
         }
     ]
 }
