@@ -47,6 +47,8 @@ INDONESIA_HIGH_RISK_NAMED = {
     "X",
     "Bigo Live",
     "Roblox",
+    # added by the September 2026 high-risk list
+    "Pinterest",
 }
 
 BRAZIL_SOURCE_NEEDLE = "planalto.gov.br"
@@ -58,6 +60,7 @@ NEWS_OR_GOV_HOSTS = (
     "apnews.com",
     "gov.br",
     "go.id",
+    "antaranews.com",
     "esafety.gov.au",
 )
 
@@ -115,6 +118,9 @@ def main() -> int:
         assert "16 or under" in r["more_info"].lower()
 
     for r in indo_age:
+        if r["platform"] == "Pinterest":
+            assert "antaranews.com" in r["source"] and r["since"] == "September 2026", r
+            continue
         assert INDONESIA_SOURCE_NEEDLE in r["source"], r
         assert "28/03/2026" in r["since"] or "March 2026" in r["since"]
 

@@ -23,10 +23,10 @@
         },
         {
             "country": "Iraq",
-            "severity": "complete",
-            "since": "2014+",
-            "summary": "Iraq imposed a blanket ban on VPN use during the fight against ISIS; the prohibition has largely remained in force with periodic enforcement against providers and users of unauthorised tunnels.",
-            "source": "https://www.article19.org/resources/iraq-blanket-ban-access-internet-violation-freedom-expression/"
+            "severity": "restricted",
+            "since": "2014",
+            "summary": "Iraq banned VPNs in 2014 during the war against ISIS. Freedom House reported in 2022 that they remained technically illegal but that the ban was not strongly enforced, and VPNs are widely used. Whether the ban is still formally in force is unconfirmed; a draft regulator rule with vague wording, not adopted as of June 2024, could also restrict them.",
+            "source": "https://freedomhouse.org/country/iraq/freedom-net/2022"
         },
         {
             "country": "People's Republic of China",
@@ -222,8 +222,9 @@
                 "code": "IQ",
                 "name": "Iraq",
                 "default": "available",
-                "note": "VPNs are widely used and no current per-provider blocking is documented. Freedom House reported in 2024 that a draft regulator rule with vague wording could ban them; it had not been adopted as of June 2024.",
+                "note": "VPNs are widely used and no current per-provider blocking is documented. A 2014 ban was described by Freedom House in 2022 as weakly enforced; its current legal status is unconfirmed.",
                 "sources": [
+                    "https://freedomhouse.org/country/iraq/freedom-net/2022",
                     "https://freedomhouse.org/country/iraq/freedom-net/2024"
                 ]
             },
@@ -327,12 +328,12 @@
         "summary": "Apple's dual-hop privacy feature (iCloud Private Relay) is disabled or unavailable across several jurisdictions due to local regulatory restrictions, internet monitoring laws, or non-availability of iCloud+ services.",
         "sources": [
             {
-                "title": "Business & Human Rights Resource Centre (Reuters)",
-                "url": "https://www.business-humanrights.org/en/latest-news/apples-new-private-relay-feature-wont-be-available-in-china-egypt-and-other-countries/"
+                "title": "Apple — iOS feature availability (iCloud: Private Relay)",
+                "url": "https://www.apple.com/ios/feature-availability/"
             },
             {
-                "title": "Apple Support — iCloud Private Relay overview",
-                "url": "https://support.apple.com/HT212614"
+                "title": "MacRumors — Private Relay disabled in Russia; Apple's 2021 list",
+                "url": "https://www.macrumors.com/2021/09/17/icloud-private-relay-disabled-russia/"
             }
         ],
         "regions": [
@@ -341,32 +342,37 @@
                 "countries": [
                     {
                         "name": "Belarus",
-                        "reason": "Disabled by Apple due to local regulatory restrictions on encryption and bypass tools.",
+                        "reason": "Named by Apple in 2021 as unavailable for regulatory reasons; still not on Apple's list.",
                         "icloud_plus_available": true
                     },
                     {
                         "name": "Kazakhstan",
-                        "reason": "Disabled by Apple due to local internet regulatory requirements.",
+                        "reason": "Named by Apple in 2021 as unavailable for regulatory reasons; still not on Apple's list.",
                         "icloud_plus_available": true
                     },
                     {
                         "name": "Monaco",
-                        "reason": "Unavailable due to regional infrastructure and non-supported area status.",
+                        "reason": "Not on Apple's list of countries and regions where Private Relay is available.",
+                        "icloud_plus_available": true
+                    },
+                    {
+                        "name": "Russia",
+                        "reason": "Disabled in September 2021; Apple has not published a reason.",
                         "icloud_plus_available": true
                     },
                     {
                         "name": "San Marino",
-                        "reason": "Unavailable due to regional carrier and network routing constraints.",
+                        "reason": "Not on Apple's list of countries and regions where Private Relay is available.",
                         "icloud_plus_available": true
                     },
                     {
                         "name": "Turkmenistan",
-                        "reason": "Disabled by Apple due to strict state bans on circumvention tools and regulatory rules.",
+                        "reason": "Named by Apple in 2021 as unavailable for regulatory reasons; still not on Apple's list.",
                         "icloud_plus_available": true
                     },
                     {
                         "name": "Vatican City",
-                        "reason": "Unavailable due to regional carrier and network routing limitations.",
+                        "reason": "Not on Apple's list of countries and regions where Private Relay is available.",
                         "icloud_plus_available": true
                     }
                 ]
@@ -376,7 +382,7 @@
                 "countries": [
                     {
                         "name": "Egypt",
-                        "reason": "Disabled by Apple at launch due to regulatory compliance demands.",
+                        "reason": "Named by Apple in 2021 as unavailable for regulatory reasons; still not on Apple's list.",
                         "icloud_plus_available": true
                     },
                     {
@@ -387,12 +393,12 @@
                     },
                     {
                         "name": "Palestine",
-                        "reason": "Unavailable due to regional telecommunications and infrastructure constraints.",
+                        "reason": "Not on Apple's list of countries and regions where Private Relay is available.",
                         "icloud_plus_available": true
                     },
                     {
                         "name": "Saudi Arabia",
-                        "reason": "Disabled by Apple to comply with national internet regulatory requirements.",
+                        "reason": "Named by Apple in 2021 as unavailable for regulatory reasons; still not on Apple's list.",
                         "icloud_plus_available": true
                     },
                     {
@@ -408,17 +414,17 @@
                 "countries": [
                     {
                         "name": "Comoros",
-                        "reason": "Unavailable due to regional service coverage limits.",
+                        "reason": "Not on Apple's list of countries and regions where Private Relay is available.",
                         "icloud_plus_available": true
                     },
                     {
                         "name": "Djibouti",
-                        "reason": "Unavailable due to network and regulatory constraints.",
+                        "reason": "Not on Apple's list of countries and regions where Private Relay is available.",
                         "icloud_plus_available": true
                     },
                     {
                         "name": "Equatorial Guinea",
-                        "reason": "Unavailable due to telecommunications restrictions.",
+                        "reason": "Not on Apple's list of countries and regions where Private Relay is available.",
                         "icloud_plus_available": true
                     },
                     {
@@ -428,33 +434,28 @@
                         "note": "iCloud+ (paid subscription) is not available in Eritrea."
                     },
                     {
-                        "name": "São Tomé and Príncipe",
-                        "reason": "Unavailable due to service coverage limitations.",
-                        "icloud_plus_available": true
-                    },
-                    {
                         "name": "Somalia",
-                        "reason": "Unavailable due to network infrastructure limitations.",
+                        "reason": "Not on Apple's list of countries and regions where Private Relay is available.",
                         "icloud_plus_available": true
                     },
                     {
                         "name": "South Africa",
-                        "reason": "Disabled by Apple at launch due to regulatory constraints.",
+                        "reason": "Named by Apple in 2021 as unavailable for regulatory reasons; still not on Apple's list.",
                         "icloud_plus_available": true
                     },
                     {
                         "name": "South Sudan",
-                        "reason": "Unavailable due to regional telecom limitations.",
+                        "reason": "Not on Apple's list of countries and regions where Private Relay is available.",
                         "icloud_plus_available": true
                     },
                     {
                         "name": "Sudan",
-                        "reason": "Unavailable due to infrastructure and sanctions/regulatory constraints.",
+                        "reason": "Not on Apple's list of countries and regions where Private Relay is available.",
                         "icloud_plus_available": true
                     },
                     {
                         "name": "Uganda",
-                        "reason": "Disabled by Apple due to local internet regulation laws.",
+                        "reason": "Named by Apple in 2021 as unavailable for regulatory reasons; still not on Apple's list.",
                         "icloud_plus_available": true
                     }
                 ]
@@ -464,22 +465,22 @@
                 "countries": [
                     {
                         "name": "People's Republic of China",
-                        "reason": "Disabled by Apple due to Great Firewall regulations and strict state surveillance laws.",
+                        "reason": "Named by Apple in 2021 as unavailable for regulatory reasons; still not on Apple's list.",
                         "icloud_plus_available": true
                     },
                     {
                         "name": "East Timor (Timor-Leste)",
-                        "reason": "Unavailable due to regional service coverage limits.",
+                        "reason": "Not on Apple's list of countries and regions where Private Relay is available.",
                         "icloud_plus_available": true
                     },
                     {
                         "name": "Kiribati",
-                        "reason": "Unavailable due to Pacific island service coverage limits.",
+                        "reason": "Not on Apple's list of countries and regions where Private Relay is available.",
                         "icloud_plus_available": true
                     },
                     {
                         "name": "Niue",
-                        "reason": "Unavailable due to regional service coverage constraints.",
+                        "reason": "Not on Apple's list of countries and regions where Private Relay is available.",
                         "icloud_plus_available": true
                     },
                     {
@@ -490,17 +491,17 @@
                     },
                     {
                         "name": "Philippines",
-                        "reason": "Disabled by Apple due to local regulatory requirements.",
+                        "reason": "Named by Apple in 2021 as unavailable for regulatory reasons; still not on Apple's list.",
                         "icloud_plus_available": true
                     },
                     {
                         "name": "Tokelau",
-                        "reason": "Unavailable due to regional service limitations.",
+                        "reason": "Not on Apple's list of countries and regions where Private Relay is available.",
                         "icloud_plus_available": true
                     },
                     {
                         "name": "Tuvalu",
-                        "reason": "Unavailable due to Pacific island service coverage limits.",
+                        "reason": "Not on Apple's list of countries and regions where Private Relay is available.",
                         "icloud_plus_available": true
                     }
                 ]
@@ -508,11 +509,6 @@
             {
                 "region": "Americas & Caribbean",
                 "countries": [
-                    {
-                        "name": "Colombia",
-                        "reason": "Disabled by Apple due to local regulatory constraints.",
-                        "icloud_plus_available": true
-                    },
                     {
                         "name": "Cuba",
                         "reason": "Unavailable due to US sanctions and regional restrictions.",

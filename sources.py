@@ -186,6 +186,16 @@ REGISTRY: dict[str, tuple[str, str]] = {
     "russianlife.com": ("Russian Life", "reporting"),
 
     # -- December 2026 audit --
+    "advox.globalvoices.org": ("Global Voices Advox", "research"),
+    "antaranews.com": ("ANTARA", "reporting"),
+    "apple.com": ("Apple", "primary"),
+    "caselaw.findlaw.com": ("FindLaw case law", "primary"),
+    "dawn.com": ("Dawn", "reporting"),
+    "en.belsat.eu": ("Belsat", "reporting"),
+    "heise.de": ("heise online", "reporting"),
+    "macrumors.com": ("MacRumors", "reporting"),
+    "techtimes.com": ("Tech Times", "reporting"),
+    "ultrairaq.ultrasawt.com": ("Ultra Iraq", "reporting"),
     "cecc.gov": ("US Congressional-Executive Commission on China", "primary"),
     "discord.com": ("Discord", "primary"),
     "journal-officiel.ga": ("Journal Officiel (Gabon)", "primary"),

@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-23T18:04:16+00:00",
-  "count": 224,
+  "generated_utc": "2026-12-23T18:14:48+00:00",
+  "count": 230,
   "by_kind": {
-    "primary": 36,
-    "measurement": 21,
-    "research": 50,
-    "reporting": 111,
+    "primary": 38,
+    "measurement": 23,
+    "research": 47,
+    "reporting": 116,
     "reference": 6
   },
   "kind_labels": {
@@ -53,6 +53,15 @@
       "title": "Changes to News Availability on Our Platforms in Canada",
       "snapshot": "https://web.archive.org/web/20260720150049/https://about.fb.com/news/2023/06/changes-to-news-availability-on-our-platforms-in-canada/",
       "snapshot_date": "2026-07-20"
+    },
+    "https://advox.globalvoices.org/2017/09/22/saudi-arabia-eases-restrictions-on-messaging-apps-but-whatsapp-and-viber-are-still-blocked/": {
+      "url": "https://advox.globalvoices.org/2017/09/22/saudi-arabia-eases-restrictions-on-messaging-apps-but-whatsapp-and-viber-are-still-blocked/",
+      "domain": "advox.globalvoices.org",
+      "publisher": "Global Voices Advox",
+      "kind": "research",
+      "date": "2017-09-22",
+      "archived": false,
+      "title": ""
     },
     "https://ag.ny.gov/press-release/2026/attorney-general-james-and-governor-hochul-release-final-safe-kids-act-rules": {
       "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-and-governor-hochul-release-final-safe-kids-act-rules",
@@ -117,6 +126,15 @@
       "domain": "capitolnewsillinois.com",
       "publisher": "Capitol News Illinois",
       "kind": "reporting",
+      "date": "",
+      "archived": false,
+      "title": ""
+    },
+    "https://caselaw.findlaw.com/court/us-6th-circuit/359266.html": {
+      "url": "https://caselaw.findlaw.com/court/us-6th-circuit/359266.html",
+      "domain": "caselaw.findlaw.com",
+      "publisher": "FindLaw case law",
+      "kind": "primary",
       "date": "",
       "archived": false,
       "title": ""
@@ -290,6 +308,15 @@
       "title": "Iraq keeps Telegram blocked until further notice as 30-day deadline passes",
       "snapshot": "https://web.archive.org/web/20261221011338/https://en.964media.com/57364/",
       "snapshot_date": "2026-12-21"
+    },
+    "https://en.belsat.eu/92373396/belarus-declares-bbc-website-extremist-blacklists-entire-domain": {
+      "url": "https://en.belsat.eu/92373396/belarus-declares-bbc-website-extremist-blacklists-entire-domain",
+      "domain": "en.belsat.eu",
+      "publisher": "Belsat",
+      "kind": "reporting",
+      "date": "",
+      "archived": false,
+      "title": ""
     },
     "https://en.greatfire.org/aljazeera.net/english": {
       "url": "https://en.greatfire.org/aljazeera.net/english",
@@ -567,17 +594,6 @@
       "snapshot": "https://web.archive.org/web/20261221111241/https://freedomhouse.org/country/china/freedom-net/2024",
       "snapshot_date": "2026-12-21"
     },
-    "https://freedomhouse.org/country/egypt/freedom-net/2021": {
-      "url": "https://freedomhouse.org/country/egypt/freedom-net/2021",
-      "domain": "freedomhouse.org",
-      "publisher": "Freedom House",
-      "kind": "research",
-      "date": "",
-      "archived": false,
-      "title": "Egypt: Freedom on the Net 2021 Country Report | Freedom House",
-      "snapshot": "https://web.archive.org/web/20260929154753/https://freedomhouse.org/country/egypt/freedom-net/2021",
-      "snapshot_date": "2026-09-29"
-    },
     "https://freedomhouse.org/country/egypt/freedom-net/2025": {
       "url": "https://freedomhouse.org/country/egypt/freedom-net/2025",
       "domain": "freedomhouse.org",
@@ -598,6 +614,15 @@
       "snapshot": "https://web.archive.org/web/20261217184013/https://freedomhouse.org/country/iran/freedom-net/2024",
       "snapshot_date": "2026-12-17"
     },
+    "https://freedomhouse.org/country/iraq/freedom-net/2022": {
+      "url": "https://freedomhouse.org/country/iraq/freedom-net/2022",
+      "domain": "freedomhouse.org",
+      "publisher": "Freedom House",
+      "kind": "research",
+      "date": "",
+      "archived": false,
+      "title": ""
+    },
     "https://freedomhouse.org/country/iraq/freedom-net/2024": {
       "url": "https://freedomhouse.org/country/iraq/freedom-net/2024",
       "domain": "freedomhouse.org",
@@ -606,17 +631,6 @@
       "date": "",
       "archived": false,
       "title": ""
-    },
-    "https://freedomhouse.org/country/kazakhstan/freedom-net/2016": {
-      "url": "https://freedomhouse.org/country/kazakhstan/freedom-net/2016",
-      "domain": "freedomhouse.org",
-      "publisher": "Freedom House",
-      "kind": "research",
-      "date": "",
-      "archived": false,
-      "title": "Kazakhstan: Freedom on the Net 2016 Country Report | Freedom House",
-      "snapshot": "https://web.archive.org/web/20260822234631/https://freedomhouse.org/country/kazakhstan/freedom-net/2016",
-      "snapshot_date": "2026-08-22"
     },
     "https://freedomhouse.org/country/myanmar/freedom-net/2021": {
       "url": "https://freedomhouse.org/country/myanmar/freedom-net/2021",
@@ -629,19 +643,17 @@
       "snapshot": "https://web.archive.org/web/20260822234729/https://freedomhouse.org/country/myanmar/freedom-net/2021",
       "snapshot_date": "2026-08-22"
     },
-    "https://freedomhouse.org/country/myanmar/freedom-net/2024": {
-      "url": "https://freedomhouse.org/country/myanmar/freedom-net/2024",
+    "https://freedomhouse.org/country/myanmar/freedom-net/2025": {
+      "url": "https://freedomhouse.org/country/myanmar/freedom-net/2025",
       "domain": "freedomhouse.org",
       "publisher": "Freedom House",
       "kind": "research",
       "date": "",
       "archived": false,
-      "title": "Myanmar: Freedom on the Net 2024 Country Report | Freedom House",
-      "snapshot": "https://web.archive.org/web/20260822234814/https://freedomhouse.org/country/myanmar/freedom-net/2024",
-      "snapshot_date": "2026-08-22"
+      "title": ""
     },
-    "https://freedomhouse.org/country/myanmar/freedom-net/2025": {
-      "url": "https://freedomhouse.org/country/myanmar/freedom-net/2025",
+    "https://freedomhouse.org/country/saudi-arabia/freedom-net/2024": {
+      "url": "https://freedomhouse.org/country/saudi-arabia/freedom-net/2024",
       "domain": "freedomhouse.org",
       "publisher": "Freedom House",
       "kind": "research",
@@ -900,17 +912,6 @@
       "archived": false,
       "title": ""
     },
-    "https://netchoice.org/netchoice-v-skrmetti-tennessee/": {
-      "url": "https://netchoice.org/netchoice-v-skrmetti-tennessee/",
-      "domain": "netchoice.org",
-      "publisher": "NetChoice",
-      "kind": "research",
-      "date": "",
-      "archived": false,
-      "title": "NetChoice v. Skrmetti (Tennessee) - NetChoice",
-      "snapshot": "https://web.archive.org/web/20260527135834/https://netchoice.org/netchoice-v-skrmetti-tennessee/",
-      "snapshot_date": "2026-05-27"
-    },
     "https://newsroom.spotify.com/2022-03-02/spotifys-statement-in-response-to-the-war-in-ukraine/": {
       "url": "https://newsroom.spotify.com/2022-03-02/spotifys-statement-in-response-to-the-war-in-ukraine/",
       "domain": "newsroom.spotify.com",
@@ -942,6 +943,15 @@
       "snapshot": "https://web.archive.org/web/20260607012906/https://on.substack.com/p/our-position-on-the-online-safety",
       "snapshot_date": "2026-06-07"
     },
+    "https://ooni.org/post/2021-no-access-lgbtiq-website-censorship-six-countries": {
+      "url": "https://ooni.org/post/2021-no-access-lgbtiq-website-censorship-six-countries",
+      "domain": "ooni.org",
+      "publisher": "OONI",
+      "kind": "measurement",
+      "date": "",
+      "archived": false,
+      "title": ""
+    },
     "https://ooni.org/post/2023-jordan-blocks-grindr/": {
       "url": "https://ooni.org/post/2023-jordan-blocks-grindr/",
       "domain": "ooni.org",
@@ -961,6 +971,15 @@
       "title": "How Internet censorship changed in Russia during the 1st year of military conflict in Ukraine | OONI",
       "snapshot": "https://web.archive.org/web/20260731220150/https://ooni.org/post/2023-russia-a-year-after-the-conflict/",
       "snapshot_date": "2026-07-31"
+    },
+    "https://ooni.org/post/2025-media-censorship-in-india-and-pakistan/": {
+      "url": "https://ooni.org/post/2025-media-censorship-in-india-and-pakistan/",
+      "domain": "ooni.org",
+      "publisher": "OONI",
+      "kind": "measurement",
+      "date": "",
+      "archived": false,
+      "title": ""
     },
     "https://phys.org/news/2015-03-reuters-websites-blocked-china.amp": {
       "url": "https://phys.org/news/2015-03-reuters-websites-blocked-china.amp",
@@ -1134,15 +1153,6 @@
       "snapshot": "https://web.archive.org/web/20240718231911/https://sanctionsnews.bakermckenzie.com/ukraine-introduces-a-new-sanctions-package-against-russian-it-and-sports-industries/",
       "snapshot_date": "2024-07-18"
     },
-    "https://support.apple.com/HT212614": {
-      "url": "https://support.apple.com/HT212614",
-      "domain": "support.apple.com",
-      "publisher": "Apple support",
-      "kind": "primary",
-      "date": "",
-      "archived": false,
-      "title": "About iCloud Private Relay - Apple Support"
-    },
     "https://support.spotify.com/us/article/full-list-of-territories-where-spotify-is-available/": {
       "url": "https://support.spotify.com/us/article/full-list-of-territories-where-spotify-is-available/",
       "domain": "support.spotify.com",
@@ -1191,17 +1201,6 @@
       "date": "2016-06-01",
       "archived": false,
       "title": ""
-    },
-    "https://techcrunch.com/2016/12/26/1431709/": {
-      "url": "https://techcrunch.com/2016/12/26/1431709/",
-      "domain": "techcrunch.com",
-      "publisher": "TechCrunch",
-      "kind": "reporting",
-      "date": "2016-12-26",
-      "archived": false,
-      "title": "No Signal: Egypt blocks the encrypted messaging app as it continues its cyber crackdown | TechCrunch",
-      "snapshot": "https://web.archive.org/web/20260321093006/https://techcrunch.com/2016/12/26/1431709/",
-      "snapshot_date": "2026-03-21"
     },
     "https://techcrunch.com/2017/03/16/china-blocks-pinterest/": {
       "url": "https://techcrunch.com/2017/03/16/china-blocks-pinterest/",
@@ -1296,6 +1295,15 @@
       "snapshot": "https://web.archive.org/web/20261221111814/https://time.com/4642916/china-vpn-internet-great-firewall-censorship/",
       "snapshot_date": "2026-12-21"
     },
+    "https://ultrairaq.ultrasawt.com/%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D8%B3%D9%86%D8%AF-%D9%8A%D8%B9%D9%84%D9%86-%D8%AD%D8%B8%D8%B1-%D8%B1%D9%88%D8%A8%D9%84%D9%88%D9%83%D8%B3-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%85%D8%A4%D9%82%D8%AA%D9%8B%D8%A7/%D9%81%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1": {
+      "url": "https://ultrairaq.ultrasawt.com/%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D8%B3%D9%86%D8%AF-%D9%8A%D8%B9%D9%84%D9%86-%D8%AD%D8%B8%D8%B1-%D8%B1%D9%88%D8%A8%D9%84%D9%88%D9%83%D8%B3-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%85%D8%A4%D9%82%D8%AA%D9%8B%D8%A7/%D9%81%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1",
+      "domain": "ultrairaq.ultrasawt.com",
+      "publisher": "Ultra Iraq",
+      "kind": "reporting",
+      "date": "",
+      "archived": false,
+      "title": ""
+    },
     "https://variety.com/2022/tv/news/taliban-bans-bbc-dw-voa-afghanistan-news-ban-1235216796/": {
       "url": "https://variety.com/2022/tv/news/taliban-bans-bbc-dw-voa-afghanistan-news-ban-1235216796/",
       "domain": "variety.com",
@@ -1315,6 +1323,15 @@
       "date": "2026-07-02",
       "archived": true,
       "title": "Social media age restrictions | eSafety Commissioner"
+    },
+    "https://windscribe.com/censormap/eritrea.md": {
+      "url": "https://windscribe.com/censormap/eritrea.md",
+      "domain": "windscribe.com",
+      "publisher": "Windscribe",
+      "kind": "primary",
+      "date": "",
+      "archived": false,
+      "title": ""
     },
     "https://www.404media.co/wisconsin-age-verification-bill-vetoed/": {
       "url": "https://www.404media.co/wisconsin-age-verification-bill-vetoed/",
@@ -1398,17 +1415,6 @@
       "archived": false,
       "title": ""
     },
-    "https://www.aljazeera.com/news/2026/4/23/turkiye-mps-pass-bill-to-restrict-social-media-use-for-children-under-15": {
-      "url": "https://www.aljazeera.com/news/2026/4/23/turkiye-mps-pass-bill-to-restrict-social-media-use-for-children-under-15",
-      "domain": "aljazeera.com",
-      "publisher": "Al Jazeera",
-      "kind": "reporting",
-      "date": "",
-      "archived": false,
-      "title": "Turkiye MPs pass bill to restrict social media use for children under 15 | News | Al Jazeera",
-      "snapshot": "https://web.archive.org/web/20260710065652/https://www.aljazeera.com/news/2026/4/23/turkiye-mps-pass-bill-to-restrict-social-media-use-for-children-under-15",
-      "snapshot_date": "2026-07-10"
-    },
     "https://www.aljazeera.com/news/2026/5/31/iran-reinstates-some-internet-access-but-restrictions-remain-for-most": {
       "url": "https://www.aljazeera.com/news/2026/5/31/iran-reinstates-some-internet-access-but-restrictions-remain-for-most",
       "domain": "aljazeera.com",
@@ -1420,6 +1426,24 @@
       "snapshot": "https://web.archive.org/web/20260820155754/https://www.aljazeera.com/news/2026/5/31/iran-reinstates-some-internet-access-but-restrictions-remain-for-most",
       "snapshot_date": "2026-08-20"
     },
+    "https://www.antaranews.com/berita/5743095/komdigi-rilis-22-platform-berisiko-tinggi-bagi-anak-ini-daftarnya": {
+      "url": "https://www.antaranews.com/berita/5743095/komdigi-rilis-22-platform-berisiko-tinggi-bagi-anak-ini-daftarnya",
+      "domain": "antaranews.com",
+      "publisher": "ANTARA",
+      "kind": "reporting",
+      "date": "",
+      "archived": false,
+      "title": ""
+    },
+    "https://www.apple.com/ios/feature-availability/": {
+      "url": "https://www.apple.com/ios/feature-availability/",
+      "domain": "apple.com",
+      "publisher": "Apple",
+      "kind": "primary",
+      "date": "",
+      "archived": false,
+      "title": ""
+    },
     "https://www.arabnews.com/node/2631762/middle-east": {
       "url": "https://www.arabnews.com/node/2631762/middle-east",
       "domain": "arabnews.com",
@@ -1430,17 +1454,6 @@
       "title": "Arab News | Egypt blocks popular game-creator Roblox over child safety concerns",
       "snapshot": "https://web.archive.org/web/20260514163906/https://www.arabnews.com/node/2631762/middle-east",
       "snapshot_date": "2026-05-14"
-    },
-    "https://www.article19.org/resources/iraq-blanket-ban-access-internet-violation-freedom-expression/": {
-      "url": "https://www.article19.org/resources/iraq-blanket-ban-access-internet-violation-freedom-expression/",
-      "domain": "article19.org",
-      "publisher": "Article 19",
-      "kind": "research",
-      "date": "",
-      "archived": false,
-      "title": "Iraq: Blanket ban on access to the Internet is a violation of Freedom of Expression - ARTICLE 19",
-      "snapshot": "https://web.archive.org/web/20250803031438/https://www.article19.org/resources/iraq-blanket-ban-access-internet-violation-freedom-expression/",
-      "snapshot_date": "2025-08-03"
     },
     "https://www.bbc.com/news/articles/cvg50168ddgo": {
       "url": "https://www.bbc.com/news/articles/cvg50168ddgo",
@@ -1492,17 +1505,6 @@
       "title": "Utah separates adult site age checks from blocked VPN provision | Biometric Update",
       "snapshot": "https://web.archive.org/web/20261124153130/https://www.biometricupdate.com/202611/utah-separates-adult-site-age-checks-from-blocked-vpn-provision",
       "snapshot_date": "2026-11-24"
-    },
-    "https://www.business-humanrights.org/en/latest-news/apples-new-private-relay-feature-wont-be-available-in-china-egypt-and-other-countries/": {
-      "url": "https://www.business-humanrights.org/en/latest-news/apples-new-private-relay-feature-wont-be-available-in-china-egypt-and-other-countries/",
-      "domain": "business-humanrights.org",
-      "publisher": "Business & Human Rights Resource Centre",
-      "kind": "research",
-      "date": "",
-      "archived": false,
-      "title": "",
-      "snapshot": "https://web.archive.org/web/20261215205129/https://www.business-humanrights.org/en/latest-news/apples-new-private-relay-feature-wont-be-available-in-china-egypt-and-other-countries/",
-      "snapshot_date": "2026-12-15"
     },
     "https://www.business-standard.com/article/international/myanmar-blocks-wikipedia-in-all-languages-internet-suspended-121022100112_1.html": {
       "url": "https://www.business-standard.com/article/international/myanmar-blocks-wikipedia-in-all-languages-internet-suspended-121022100112_1.html",
@@ -1585,6 +1587,15 @@
       "domain": "dataprivacyandsecurityinsider.com",
       "publisher": "Data Privacy + Security Insider",
       "kind": "research",
+      "date": "",
+      "archived": false,
+      "title": ""
+    },
+    "https://www.dawn.com/news/1260172": {
+      "url": "https://www.dawn.com/news/1260172",
+      "domain": "dawn.com",
+      "publisher": "Dawn",
+      "kind": "reporting",
       "date": "",
       "archived": false,
       "title": ""
@@ -1677,6 +1688,15 @@
       "title": "Country policy and information note: social media, surveillance and sur place activities, Iran, April 2025 (accessible) - GOV.UK",
       "snapshot": "https://web.archive.org/web/20261219041146/https://www.gov.uk/government/publications/iran-country-policy-and-information-notes/country-policy-and-information-note-social-media-surveillance-and-sur-place-activities-iran-april-2025-accessible",
       "snapshot_date": "2026-12-19"
+    },
+    "https://www.heise.de/en/news/Tanzania-Internet-blockade-ended-after-five-days-WhatsApp-Co-still-blocked-11040170.html": {
+      "url": "https://www.heise.de/en/news/Tanzania-Internet-blockade-ended-after-five-days-WhatsApp-Co-still-blocked-11040170.html",
+      "domain": "heise.de",
+      "publisher": "heise online",
+      "kind": "reporting",
+      "date": "",
+      "archived": false,
+      "title": ""
     },
     "https://www.hrw.org/news/2017/05/16/ukraine-revoke-ban-dozens-russian-web-companies": {
       "url": "https://www.hrw.org/news/2017/05/16/ukraine-revoke-ban-dozens-russian-web-companies",
@@ -1806,6 +1826,15 @@
       "title": "Children’s Online Privacy in 2026: More State App Store, Design Code and Social Media Laws Enacted—Then Delayed | Loeb & Loeb LLP",
       "snapshot": "https://web.archive.org/web/20260904185425/https://www.loeb.com/en/insights/publications/2026/06/childrens-online-privacy-2026-state-app-store-design-code-and-social-media-laws",
       "snapshot_date": "2026-09-04"
+    },
+    "https://www.macrumors.com/2021/09/17/icloud-private-relay-disabled-russia/": {
+      "url": "https://www.macrumors.com/2021/09/17/icloud-private-relay-disabled-russia/",
+      "domain": "macrumors.com",
+      "publisher": "MacRumors",
+      "kind": "reporting",
+      "date": "2021-09-17",
+      "archived": false,
+      "title": ""
     },
     "https://www.massdailynews.com/2026/12/17/healey-signs-massachusetts-school-phone-ban-social-media-law": {
       "url": "https://www.massdailynews.com/2026/12/17/healey-signs-massachusetts-school-phone-ban-social-media-law",
@@ -2084,6 +2113,15 @@
       "title": "VPNs are disappearing from India's app stores – and a 2022 law may be the culprit | TechRadar",
       "snapshot": "https://web.archive.org/web/20260722150207/https://www.techradar.com/vpn/vpn-services/vpns-are-disappearing-from-indias-app-stores-and-a-2022-law-may-be-the-culprit",
       "snapshot_date": "2026-07-22"
+    },
+    "https://www.techtimes.com/articles/329876/20261102/turkey-activates-social-media-ban-under-15s-requiring-state-age-token-every-new-account.htm": {
+      "url": "https://www.techtimes.com/articles/329876/20261102/turkey-activates-social-media-ban-under-15s-requiring-state-age-token-every-new-account.htm",
+      "domain": "techtimes.com",
+      "publisher": "Tech Times",
+      "kind": "reporting",
+      "date": "2026-11-02",
+      "archived": false,
+      "title": ""
     },
     "https://www.theguardian.com/world/2017/jan/05/apple-removes-new-york-times-app-in-china": {
       "url": "https://www.theguardian.com/world/2017/jan/05/apple-removes-new-york-times-app-in-china",

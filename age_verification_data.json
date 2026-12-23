@@ -351,9 +351,9 @@
             "level": "subnational",
             "country": "United States of America",
             "title": "Protect Tennessee Minors Act (SB 1792) · Protecting Children from Social Media Act (HB 1891)",
-            "status": "Implemented (both) — Sixth Circuit appeal pending",
-            "summary": "Both laws took effect 1 January 2025: SB 1792 requires adult-site age verification (Pornhub blocked Tennessee), and HB 1891 requires social platforms to verify ages and get parental consent for minors. A preliminary injunction against the social-media law was denied in June 2025 (NetChoice v. Skrmetti); the Sixth Circuit heard the appeal on 4 February 2026.",
-            "source": "https://netchoice.org/netchoice-v-skrmetti-tennessee/"
+            "status": "Implemented (both) — social-media challenge back in district court",
+            "summary": "Both laws took effect 1 January 2025: SB 1792 requires adult-site age verification (Pornhub blocked Tennessee), and HB 1891 requires social platforms to verify ages and get parental consent for minors. On 28 August 2026 the Sixth Circuit vacated the June 2025 denial of a preliminary injunction against HB 1891 (NetChoice v. Skrmetti) and sent the motion back to the district court. It did not block the law, and no ruling on remand has been found.",
+            "source": "https://caselaw.findlaw.com/court/us-6th-circuit/359266.html"
         },
         {
             "jurisdiction": "United States of America — Texas",

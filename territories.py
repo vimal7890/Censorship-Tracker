@@ -31,7 +31,7 @@ CSV_PATH = ROOT / "censorship_data.csv"
 # copies stay identical.
 HEAVY_CENSORSHIP = {
     "People's Republic of China": "People's Republic of China's \"Great Firewall\" blocks most major foreign platforms by default. State-monitored domestic alternatives take their place, and unsanctioned VPN use is illegal.",
-    "Eritrea": "Eritrea routes the whole country through EriTel, the sole state-owned ISP, and internet penetration sits near 1%. There is no independent domestic media, so foreign platforms are out of reach by default.",
+    "Eritrea": "Eritrea routes the whole country through EriTel, the sole state-owned ISP, and only about one in five people uses the internet (DataReportal estimate, October 2026). There is no independent domestic media, and online access is tightly restricted.",
     "North Korea": "North Korea has no public internet. Citizens can only reach the state-run Kwangmyong intranet, so every foreign platform is inaccessible by default.",
     "Turkmenistan": "Turkmenistan's state-monopoly ISP blocks most foreign platforms and roughly 75% of all IP addresses by default, and VPN use is actively suppressed.",
 }

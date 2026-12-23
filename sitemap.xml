@@ -196,11 +196,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://censorship.my/country/kazakhstan/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://censorship.my/country/kyrgyzstan/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>

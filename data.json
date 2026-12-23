@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-23T18:04:16+00:00",
+  "generated_utc": "2026-12-23T18:14:48+00:00",
   "title": "Global Censorship Tracker",
   "site": "https://censorship.my",
   "repository": "https://github.com/vimal7890/Censorship-Tracker",
@@ -120,11 +120,11 @@
       "subnational": false,
       "since": "May 2017",
       "since_iso": "2017-05-01",
-      "type": "complete",
-      "notes": "Access to Al Jazeera's websites was blocked and its operating licence revoked in May 2017. Despite the 2021 Al-Ula agreement restoring diplomatic relations, digital and broadcast restrictions in the Kingdom remain largely in place.",
-      "source": "",
+      "type": "partial",
+      "notes": "Saudi Arabia blocked Al Jazeera's websites and revoked its operating licence in 2017. Freedom House's 2024 report said users still received an error message, but OONI network measurements from July 2025 to December 2026 show aljazeera.net loading. No formal announcement lifting the restrictions has been found.",
+      "source": "https://freedomhouse.org/country/saudi-arabia/freedom-net/2024",
       "status": "reported",
-      "evidence": "uncorroborated"
+      "evidence": "dedicated"
     },
     {
       "platform": "Al Jazeera",
@@ -180,19 +180,6 @@
     },
     {
       "platform": "Associated Press",
-      "country": "Russia",
-      "iso": "RU",
-      "subnational": false,
-      "since": "Ongoing",
-      "since_iso": "",
-      "type": "complete",
-      "notes": "Intermittently and systematically blocked as part of a broader crackdown on foreign and independent media following the invasion of Ukraine.",
-      "source": "",
-      "status": "reported",
-      "evidence": "uncorroborated"
-    },
-    {
-      "platform": "Associated Press",
       "country": "Turkmenistan",
       "iso": "TM",
       "subnational": false,
@@ -214,6 +201,19 @@
       "type": "partial",
       "notes": "The Taliban blocked BBC broadcasts in 2022, and internet filtering is increasing.",
       "source": "https://variety.com/2022/tv/news/taliban-bans-bbc-dw-voa-afghanistan-news-ban-1235216796/",
+      "status": "reported",
+      "evidence": "dedicated"
+    },
+    {
+      "platform": "BBC News",
+      "country": "Belarus",
+      "iso": "BY",
+      "subnational": false,
+      "since": "April 2026",
+      "since_iso": "2026-04-01",
+      "type": "partial",
+      "notes": "Belarus added bbc.com to its list of extremist materials in March 2026, apparently aimed at BBC News Russian but covering the whole domain. OONI measurements show bbc.com failing on many connections from April 2026, about three in four in December. bbc.co.uk remains reachable.",
+      "source": "https://en.belsat.eu/92373396/belarus-declares-bbc-website-extremist-blacklists-entire-domain",
       "status": "reported",
       "evidence": "dedicated"
     },
@@ -726,19 +726,6 @@
     },
     {
       "platform": "DuckDuckGo",
-      "country": "Islamic Republic of Iran",
-      "iso": "IR",
-      "subnational": false,
-      "since": "Unknown",
-      "since_iso": "",
-      "type": "complete",
-      "notes": "Access is frequently restricted or blocked due to Islamic Republic of Iran's systemic censorship infrastructure.",
-      "source": "https://en.wikipedia.org/wiki/Internet_censorship_in_Iran",
-      "status": "reported",
-      "evidence": "country-default"
-    },
-    {
-      "platform": "DuckDuckGo",
       "country": "North Korea",
       "iso": "KP",
       "subnational": false,
@@ -939,11 +926,11 @@
       "subnational": false,
       "since": "Ongoing",
       "since_iso": "",
-      "type": "complete",
-      "notes": "",
-      "source": "",
-      "status": "reported",
-      "evidence": "country-default"
+      "type": "partial",
+      "notes": "Eritrea blocked social networks for about ten days in May 2019. Facebook loaded in 22 of 23 OONI tests from Eritrea in January 2026, but three of four tests in November and December 2026 showed interference. These samples are small, so a continuing full block is not established.",
+      "source": "https://windscribe.com/censormap/eritrea.md",
+      "status": "in_force",
+      "evidence": "dedicated"
     },
     {
       "platform": "Facebook",
@@ -1272,6 +1259,19 @@
     },
     {
       "platform": "Grindr",
+      "country": "Oman",
+      "iso": "OM",
+      "subnational": false,
+      "since": "Longstanding",
+      "since_iso": "",
+      "type": "complete",
+      "notes": "OONI reported in 2023 that Grindr was blocked in Oman. Its website failed in almost every OONI test from July 2025 to December 2026. No order has been published and the start date is not established.",
+      "source": "https://ooni.org/post/2023-jordan-blocks-grindr/",
+      "status": "enforced",
+      "evidence": "dedicated"
+    },
+    {
+      "platform": "Grindr",
       "country": "People's Republic of China",
       "iso": "CN",
       "subnational": false,
@@ -1441,6 +1441,19 @@
     },
     {
       "platform": "Grindr",
+      "country": "Russia",
+      "iso": "RU",
+      "subnational": false,
+      "since": "Longstanding",
+      "since_iso": "",
+      "type": "complete",
+      "notes": "OONI and partners reported in 2021 that Grindr's website had been blocked on Russian networks. Measurements from late November to December 2026 show it still blocked on most networks, many of them serving block pages.",
+      "source": "https://ooni.org/post/2021-no-access-lgbtiq-website-censorship-six-countries",
+      "status": "enforced",
+      "evidence": "dedicated"
+    },
+    {
+      "platform": "Grindr",
       "country": "Saudi Arabia",
       "iso": "SA",
       "subnational": false,
@@ -1589,11 +1602,11 @@
       "subnational": false,
       "since": "Ongoing",
       "since_iso": "",
-      "type": "complete",
-      "notes": "",
-      "source": "",
-      "status": "reported",
-      "evidence": "country-default"
+      "type": "partial",
+      "notes": "Eritrea blocked social networks for about ten days in May 2019. Instagram loaded in 20 of 22 OONI tests from Eritrea in January 2026, but three of six tests in November and December 2026 showed interference. These samples are small, so a continuing full block is not established.",
+      "source": "https://windscribe.com/censormap/eritrea.md",
+      "status": "in_force",
+      "evidence": "dedicated"
     },
     {
       "platform": "Instagram",
@@ -2013,19 +2026,6 @@
     },
     {
       "platform": "Medium",
-      "country": "Egypt",
-      "iso": "EG",
-      "subnational": false,
-      "since": "2017",
-      "since_iso": "2017-01-01",
-      "type": "complete",
-      "notes": "Blocked as part of a wider crackdown on independent media and blogging platforms.",
-      "source": "https://freedomhouse.org/country/egypt/freedom-net/2021",
-      "status": "reported",
-      "evidence": "dedicated"
-    },
-    {
-      "platform": "Medium",
       "country": "Eritrea",
       "iso": "ER",
       "subnational": false,
@@ -2390,6 +2390,19 @@
     },
     {
       "platform": "Pinterest",
+      "country": "Indonesia",
+      "iso": "ID",
+      "subnational": false,
+      "since": "September 2026",
+      "since_iso": "2026-09-01",
+      "type": "age",
+      "notes": "In September 2026 Indonesia's communications ministry listed Pinterest among products with a high-risk profile under its child protection rules (PP Tunas), which may not give accounts to children under 16. The ministry said some listed services were still awaiting formal designation, without the report saying which.",
+      "source": "https://www.antaranews.com/berita/5743095/komdigi-rilis-22-platform-berisiko-tinggi-bagi-anak-ini-daftarnya",
+      "status": "reported",
+      "evidence": "dedicated"
+    },
+    {
+      "platform": "Pinterest",
       "country": "People's Republic of China",
       "iso": "CN",
       "subnational": false,
@@ -2689,32 +2702,6 @@
     },
     {
       "platform": "Reuters",
-      "country": "Islamic Republic of Iran",
-      "iso": "IR",
-      "subnational": false,
-      "since": "Ongoing",
-      "since_iso": "",
-      "type": "complete",
-      "notes": "Islamic Republic of Iran frequently blocks access to a wide array of foreign news outlets including Reuters to control information.",
-      "source": "https://en.wikipedia.org/wiki/Internet_censorship_in_Iran",
-      "status": "reported",
-      "evidence": "country-default"
-    },
-    {
-      "platform": "Reuters",
-      "country": "Myanmar",
-      "iso": "MM",
-      "subnational": false,
-      "since": "February 2021",
-      "since_iso": "2021-02-01",
-      "type": "complete",
-      "notes": "Following the military coup, the junta ordered telecommunications operators to block thousands of websites, including international news outlets like Reuters.",
-      "source": "https://freedomhouse.org/country/myanmar/freedom-net/2024",
-      "status": "reported",
-      "evidence": "dedicated"
-    },
-    {
-      "platform": "Reuters",
       "country": "North Korea",
       "iso": "KP",
       "subnational": false,
@@ -2811,9 +2798,9 @@
       "subnational": false,
       "since": "October 2025",
       "since_iso": "2025-10-01",
-      "type": "complete",
-      "notes": "Blocked by the Iraqi government citing moral values and protection of minors.",
-      "source": "https://www.arabnews.com/node/2631762/middle-east",
+      "type": "partial",
+      "notes": "Iraq banned Roblox in October 2025, citing child safety, and lifted the ban for the summer of 2026. On 4 October 2026 the communications minister announced a new ban under a court ruling, said to last one week. The website loaded in OONI tests from October to December 2026, and we have not confirmed whether the game itself is still restricted.",
+      "source": "https://ultrairaq.ultrasawt.com/%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D8%B3%D9%86%D8%AF-%D9%8A%D8%B9%D9%84%D9%86-%D8%AD%D8%B8%D8%B1-%D8%B1%D9%88%D8%A8%D9%84%D9%88%D9%83%D8%B3-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%85%D8%A4%D9%82%D8%AA%D9%8B%D8%A7/%D9%81%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1",
       "status": "reported",
       "evidence": "dedicated"
     },
@@ -3469,6 +3456,19 @@
     },
     {
       "platform": "Signal",
+      "country": "Pakistan",
+      "iso": "PK",
+      "subnational": false,
+      "since": "2024",
+      "since_iso": "2024-01-01",
+      "type": "complete",
+      "notes": "Pakistani users reported Signal failing on mobile networks from mid-2024, and OONI reported in 2025 that it remained blocked. In tests from late November to December 2026, about 97% of connections failed. The Pakistan Telecommunication Authority has not acknowledged a block, and signal.org remains reachable.",
+      "source": "https://ooni.org/post/2025-media-censorship-in-india-and-pakistan/",
+      "status": "enforced",
+      "evidence": "dedicated"
+    },
+    {
+      "platform": "Signal",
       "country": "People's Republic of China",
       "iso": "CN",
       "subnational": false,
@@ -3477,19 +3477,6 @@
       "type": "complete",
       "notes": "",
       "source": "https://freedomhouse.org/country/china/freedom-net/2024",
-      "status": "reported",
-      "evidence": "dedicated"
-    },
-    {
-      "platform": "Signal",
-      "country": "Egypt",
-      "iso": "EG",
-      "subnational": false,
-      "since": "December 2016",
-      "since_iso": "2016-12-01",
-      "type": "complete",
-      "notes": "Egyptian ISPs blocked Signal in December 2016; Open Whisper Systems initially bypassed this using domain-fronting. While domain-fronting is no longer viable globally after major cloud providers disabled it, the block remains and users in Egypt must now rely on Signal's built-in TLS proxies or VPNs to connect.",
-      "source": "https://techcrunch.com/2016/12/26/1431709/",
       "status": "reported",
       "evidence": "dedicated"
     },
@@ -4002,6 +3989,19 @@
     },
     {
       "platform": "Telegram",
+      "country": "Tanzania",
+      "iso": "TZ",
+      "subnational": false,
+      "since": "2025",
+      "since_iso": "2025-01-01",
+      "type": "partial",
+      "notes": "Telegram has failed on many Tanzanian networks since at least 2025, and users often need a VPN. About six in ten OONI tests failed from late November to December 2026, while some networks still reached it. The government has not published a blocking order.",
+      "source": "https://www.heise.de/en/news/Tanzania-Internet-blockade-ended-after-five-days-WhatsApp-Co-still-blocked-11040170.html",
+      "status": "reported",
+      "evidence": "dedicated"
+    },
+    {
+      "platform": "Telegram",
       "country": "Turkmenistan",
       "iso": "TM",
       "subnational": false,
@@ -4164,8 +4164,8 @@
       "since": "01/11/2026",
       "since_iso": "2026-11-01",
       "type": "age",
-      "notes": "Türkiye's parliament passed a law in April 2026 banning social media services for children under 15. The implementing regulation, published in the Official Gazette in October 2026, took effect on 1 November 2026: platforms must use age verification to block under-15 sign-ups, verify existing accounts and close confirmed under-15 ones by 31 March 2027, and give 15–17-year-olds private-by-default accounts, no livestreaming or personalised ads, and parental control tools. A separate e-government (e-Devlet) real-ID login scheme for all users was still a draft as of April 2026.",
-      "source": "https://www.aljazeera.com/news/2026/4/23/turkiye-mps-pass-bill-to-restrict-social-media-use-for-children-under-15",
+      "notes": "Türkiye's parliament passed a law in April 2026 banning social media services for children under 15, and the implementing regulation took effect on 1 November 2026. Platforms must use age verification to block under-15 sign-ups, through an e-Devlet government portal token that passes on only an age band, and complete checks on existing accounts by 31 March 2027. 15–17-year-olds get private-by-default accounts and no livestreaming or personalised ads. Published lists of covered services do not name Threads; its inclusion rests on it being a social network.",
+      "source": "https://www.techtimes.com/articles/329876/20261102/turkey-activates-social-media-ban-under-15s-requiring-state-age-token-every-new-account.htm",
       "status": "reported",
       "evidence": "dedicated"
     },
@@ -4574,6 +4574,19 @@
     },
     {
       "platform": "Tumblr",
+      "country": "Pakistan",
+      "iso": "PK",
+      "subnational": false,
+      "since": "Unknown",
+      "since_iso": "",
+      "type": "complete",
+      "notes": "Tumblr appeared on a list of sites to be blocked in Pakistan that Dawn reported in 2016. OONI measurements show its website failing on almost every test from July 2025 to December 2026. No current order has been published, and we have not established when the present block began.",
+      "source": "https://www.dawn.com/news/1260172",
+      "status": "reported",
+      "evidence": "dedicated"
+    },
+    {
+      "platform": "Tumblr",
       "country": "People's Republic of China",
       "iso": "CN",
       "subnational": false,
@@ -4610,19 +4623,6 @@
       "source": "https://en.wikipedia.org/wiki/Internet_censorship_in_Iran",
       "status": "reported",
       "evidence": "country-default"
-    },
-    {
-      "platform": "Tumblr",
-      "country": "Kazakhstan",
-      "iso": "KZ",
-      "subnational": false,
-      "since": "2016",
-      "since_iso": "2016-01-01",
-      "type": "complete",
-      "notes": "Blocked over concerns of religious extremism and sensitive material.",
-      "source": "https://freedomhouse.org/country/kazakhstan/freedom-net/2016",
-      "status": "reported",
-      "evidence": "dedicated"
     },
     {
       "platform": "Tumblr",
@@ -4775,8 +4775,8 @@
       "since": "01/11/2026",
       "since_iso": "2026-11-01",
       "type": "age",
-      "notes": "Türkiye's parliament passed a law in April 2026 banning social media services for children under 15. The implementing regulation, published in the Official Gazette in October 2026, took effect on 1 November 2026: platforms must use age verification to block under-15 sign-ups, verify existing accounts and close confirmed under-15 ones by 31 March 2027, and give 15–17-year-olds private-by-default accounts, no livestreaming or personalised ads, and parental control tools. A separate e-government (e-Devlet) real-ID login scheme for all users was still a draft as of April 2026.",
-      "source": "https://www.aljazeera.com/news/2026/4/23/turkiye-mps-pass-bill-to-restrict-social-media-use-for-children-under-15",
+      "notes": "Türkiye's parliament passed a law in April 2026 banning social media services for children under 15, and the implementing regulation took effect on 1 November 2026. Platforms must use age verification to block under-15 sign-ups, through an e-Devlet government portal token that passes on only an age band, and complete checks on existing accounts by 31 March 2027. 15–17-year-olds get private-by-default accounts and no livestreaming or personalised ads. Published lists of covered services do not name Twitch, and whether the rules reach it is unconfirmed.",
+      "source": "https://www.techtimes.com/articles/329876/20261102/turkey-activates-social-media-ban-under-15s-requiring-state-age-token-every-new-account.htm",
       "status": "reported",
       "evidence": "dedicated"
     },
@@ -4881,6 +4881,19 @@
       "type": "complete",
       "notes": "Roskomnadzor blocked access to Viber in December 2024, citing the app's failure to comply with national legislation and its refusal to remove content regarding the war in Ukraine.",
       "source": "https://therecord.media/russia-bans-viber-terrorism-trafficking",
+      "status": "reported",
+      "evidence": "dedicated"
+    },
+    {
+      "platform": "Viber",
+      "country": "Saudi Arabia",
+      "iso": "SA",
+      "subnational": false,
+      "since": "June 2013",
+      "since_iso": "2013-06-01",
+      "type": "partial",
+      "notes": "Saudi Arabia's telecoms regulator banned Viber in June 2013, and it was not among the calling apps unblocked in September 2017. Its website still failed in almost every OONI test in 2026. Freedom House reported in 2024 that most internet calling services other than WhatsApp were available, so the app itself may work.",
+      "source": "https://advox.globalvoices.org/2017/09/22/saudi-arabia-eases-restrictions-on-messaging-apps-but-whatsapp-and-viber-are-still-blocked/",
       "status": "reported",
       "evidence": "dedicated"
     },
@@ -5557,19 +5570,6 @@
       "type": "complete",
       "notes": "",
       "source": "",
-      "status": "reported",
-      "evidence": "country-default"
-    },
-    {
-      "platform": "Yandex",
-      "country": "Islamic Republic of Iran",
-      "iso": "IR",
-      "subnational": false,
-      "since": "Longstanding",
-      "since_iso": "",
-      "type": "partial",
-      "notes": "Subject to broad censorship and internet disruptions, though not explicitly targeted like Western platforms.",
-      "source": "https://en.wikipedia.org/wiki/Internet_censorship_in_Iran",
       "status": "reported",
       "evidence": "country-default"
     },

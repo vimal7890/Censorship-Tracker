@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-23T18:03:57+00:00",
+  "generated_utc": "2026-12-23T18:14:35+00:00",
   "data_updated": "2026-12-23",
   "dataset_updated": {
     "censorship_data.csv": "2026-12-23",
@@ -11,22 +11,22 @@
   "censorship": {
     "entries": 447,
     "platforms": 49,
-    "territories": 78,
+    "territories": 77,
     "by_type": {
-      "complete": 325,
-      "partial": 53,
-      "age": 69
+      "complete": 318,
+      "partial": 59,
+      "age": 70
     },
     "by_status": {
-      "reported": 322,
-      "enforced": 13,
-      "in_force": 93,
+      "reported": 317,
+      "enforced": 16,
+      "in_force": 95,
       "scheduled": 19
     },
     "by_evidence": {
-      "dedicated": 306,
-      "uncorroborated": 4,
-      "country-default": 137
+      "dedicated": 313,
+      "uncorroborated": 2,
+      "country-default": 132
     }
   },
   "vpn": {
