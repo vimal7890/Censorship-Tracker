@@ -1,8 +1,1669 @@
 {
-  "generated_utc": "2026-12-23T16:38:17+00:00",
-  "count": 156,
+  "generated_utc": "2026-12-23T18:04:34+00:00",
+  "count": 157,
   "latest": "2026-12-23",
   "events": [
+    {
+      "id": "51d6a5c2a1",
+      "sha": "51d6a5c2a1cce7894f46163d7124935bbb9a0a1a",
+      "date": "2026-12-23",
+      "iso": "2026-12-23T18:04:32+00:00",
+      "subject": "Apply the second round of audit corrections",
+      "author": "Claude",
+      "total": 175,
+      "added": [
+        {
+          "platform": "Roblox",
+          "country": "Algeria",
+          "type": "partial",
+          "since": "September 2025"
+        },
+        {
+          "platform": "Grindr",
+          "country": "Malaysia",
+          "type": "partial",
+          "since": "Longstanding"
+        },
+        {
+          "platform": "VPNs",
+          "country": "Myanmar",
+          "type": "restricted",
+          "since": "Network blocking from May 2024; Cybersecurity Law in force 30 July 2025"
+        },
+        {
+          "platform": "Russia Today",
+          "country": "North Macedonia",
+          "type": "partial",
+          "since": "2022"
+        },
+        {
+          "platform": "Netflix",
+          "country": "People's Republic of China",
+          "type": "complete",
+          "since": "Never launched"
+        },
+        {
+          "platform": "Patreon",
+          "country": "People's Republic of China",
+          "type": "complete",
+          "since": "Unknown"
+        },
+        {
+          "platform": "Age verification",
+          "country": "Portugal",
+          "type": "Under-16 limits: under-13 ban, parental consent at 13–15 via Digital Mobile Key",
+          "since": "Approved at first reading February 2026 — final vote put on hold by EU standstill"
+        },
+        {
+          "platform": "Age verification",
+          "country": "United States of America",
+          "type": "Attorney General rule 15 CSR 60-18 · HB 1839 adult-site age verification statute (2026)",
+          "since": "Implemented — rule since 30 November 2025; statute since 28 August 2026"
+        },
+        {
+          "platform": "Age verification",
+          "country": "United States of America",
+          "type": "H 3424 adult-site age verification (2024) · H 3431 Social Media Regulation Act / age-appropriate design code (2026)",
+          "since": "Implemented (both) — H 3431 challenged, no injunction"
+        },
+        {
+          "platform": "Age verification",
+          "country": "United States of America",
+          "type": "HB 1561 / SB 2380 adult-site age verification (2025)",
+          "since": "Implemented — in effect since 1 August 2025"
+        },
+        {
+          "platform": "Age verification",
+          "country": "United States of America",
+          "type": "HB 5511 Children's Social Media Safety Act",
+          "since": "Scheduled (2028)"
+        },
+        {
+          "platform": "Age verification",
+          "country": "United States of America",
+          "type": "HF 4138 social media age estimation (2026)",
+          "since": "Scheduled (1 Jul 2027)"
+        },
+        {
+          "platform": "Age verification",
+          "country": "United States of America",
+          "type": "No age-verification law identified (Alaska, Delaware, Hawaii, Maine, Michigan, Nevada, New Hampshire, New Jersey, New Mexico, Oregon, Pennsylvania, Rhode Island, Washington)",
+          "since": "No law — proposals only in several states"
+        },
+        {
+          "platform": "Age verification",
+          "country": "United States of America",
+          "type": "S.3315 social media protections for young people (2026)",
+          "since": "Scheduled (1 Jan 2028)"
+        },
+        {
+          "platform": "Age verification",
+          "country": "United States of America",
+          "type": "SB 17 adult-site age verification · HEA 1408 under-16 social media consent (2026)",
+          "since": "Implemented (adult sites) · Scheduled (HEA 1408, 1 Jan 2027)"
+        },
+        {
+          "platform": "VPNs",
+          "country": "United States of America — Wisconsin",
+          "type": "rejected bill: AB 105 / SB 130 age-verification bill: proposed VPN blocking",
+          "since": "VPN provision removed; bill vetoed 3 April 2026"
+        }
+      ],
+      "removed": [
+        {
+          "platform": "Roblox",
+          "country": "Algeria",
+          "type": "complete",
+          "since": "September 2025"
+        },
+        {
+          "platform": "Bluesky",
+          "country": "Islamic Republic of Iran",
+          "type": "complete",
+          "since": "Never allowed to operate"
+        },
+        {
+          "platform": "Medium",
+          "country": "Islamic Republic of Iran",
+          "type": "complete",
+          "since": "Unknown"
+        },
+        {
+          "platform": "Substack",
+          "country": "Islamic Republic of Iran",
+          "type": "complete",
+          "since": "Forever"
+        },
+        {
+          "platform": "Grindr",
+          "country": "Malaysia",
+          "type": "complete",
+          "since": "Longstanding"
+        },
+        {
+          "platform": "VPNs",
+          "country": "Myanmar",
+          "type": "complete",
+          "since": "Functional ban from May 2024; Cybersecurity Law in force 1 Jan 2025"
+        },
+        {
+          "platform": "Russia Today",
+          "country": "North Macedonia",
+          "type": "complete",
+          "since": "2022"
+        },
+        {
+          "platform": "Age verification",
+          "country": "Portugal",
+          "type": "Under-13 ban; parental consent 13–15 via Digital Mobile Key",
+          "since": "Parliamentary process (not fully in force)"
+        },
+        {
+          "platform": "LINE",
+          "country": "Saudi Arabia",
+          "type": "partial",
+          "since": "Longstanding"
+        },
+        {
+          "platform": "Al Jazeera",
+          "country": "United Arab Emirates",
+          "type": "partial",
+          "since": "May 2017"
+        },
+        {
+          "platform": "Age verification",
+          "country": "United States of America",
+          "type": "Attorney General rule 15 CSR 60-18 (Merchandising Practices Act)",
+          "since": "Implemented — regulation in effect since 30 November 2025"
+        },
+        {
+          "platform": "Age verification",
+          "country": "United States of America",
+          "type": "H 3424 adult-site age verification (2024) · H 3431 Social Media Regulation Act (2026)",
+          "since": "Implemented (both) — H 3431 challenged, no injunction"
+        },
+        {
+          "platform": "Age verification",
+          "country": "United States of America",
+          "type": "HB 1561 adult-site age verification (2025) · SB 2380 device/app-store age signals",
+          "since": "Implemented (HB 1561) · Scheduled (SB 2380, 1 Aug 2026)"
+        },
+        {
+          "platform": "Age verification",
+          "country": "United States of America",
+          "type": "No age-verification law enacted (Alaska, Delaware, Hawaii, Illinois, Maine, Massachusetts, Michigan, Minnesota, Nevada, New Hampshire, New Jersey, New Mexico, Oregon, Pennsylvania, Rhode Island, Washington)",
+          "since": "No law — proposals only in several states"
+        },
+        {
+          "platform": "Age verification",
+          "country": "United States of America",
+          "type": "SB 17 adult-site age verification",
+          "since": "Implemented — enforced since August 2024"
+        },
+        {
+          "platform": "VPNs",
+          "country": "United States of America — Wisconsin",
+          "type": "rejected bill: SB 130 and related state efforts targeting VPN use for restricted content",
+          "since": "Rejected — advanced in legislature then failed amid civil-liberties backlash"
+        }
+      ],
+      "changed": [
+        {
+          "platform": "Russia Today",
+          "country": "Albania",
+          "type": "complete",
+          "since": "2022",
+          "fields": [
+            "notes",
+            "source"
+          ]
+        },
+        {
+          "platform": "Al Jazeera",
+          "country": "Bahrain",
+          "type": "complete",
+          "since": "May 2017",
+          "fields": [
+            "source"
+          ]
+        },
+        {
+          "platform": "Age verification",
+          "country": "Brazil",
+          "type": "ECA Digital (Law 15,211/2025)",
+          "since": "2026-03-17",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Discord",
+          "country": "Brazil",
+          "type": "age",
+          "since": "17/03/2026",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Discord",
+          "country": "Brazil",
+          "type": "partial",
+          "since": "17/08/2026",
+          "fields": [
+            "notes",
+            "source"
+          ]
+        },
+        {
+          "platform": "Facebook",
+          "country": "Brazil",
+          "type": "age",
+          "since": "17/03/2026",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Instagram",
+          "country": "Brazil",
+          "type": "age",
+          "since": "17/03/2026",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Reddit",
+          "country": "Brazil",
+          "type": "age",
+          "since": "17/03/2026",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Rumble",
+          "country": "Brazil",
+          "type": "complete",
+          "since": "February 2025",
+          "fields": [
+            "source"
+          ]
+        },
+        {
+          "platform": "Snapchat",
+          "country": "Brazil",
+          "type": "age",
+          "since": "17/03/2026",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Threads",
+          "country": "Brazil",
+          "type": "age",
+          "since": "17/03/2026",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "TikTok",
+          "country": "Brazil",
+          "type": "age",
+          "since": "17/03/2026",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Tumblr",
+          "country": "Brazil",
+          "type": "age",
+          "since": "17/03/2026",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Twitch",
+          "country": "Brazil",
+          "type": "age",
+          "since": "17/03/2026",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "X",
+          "country": "Brazil",
+          "type": "age",
+          "since": "17/03/2026",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "YouTube",
+          "country": "Brazil",
+          "type": "age",
+          "since": "17/03/2026",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Age verification",
+          "country": "Canada",
+          "type": "Bill C-34 Safe Social Media Act",
+          "since": "Passed second reading 29 October 2026 — in House of Commons committee",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "Introduced — not yet enacted"
+        },
+        {
+          "platform": "Russia Today",
+          "country": "Canada",
+          "type": "partial",
+          "since": "March 2022",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Netflix",
+          "country": "Crimea",
+          "type": "complete",
+          "since": "2016 (U.S. sanctions)",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "GitHub",
+          "country": "Cuba",
+          "type": "partial",
+          "since": "2019",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Associated Press",
+          "country": "Eritrea",
+          "type": "complete",
+          "since": "Ongoing",
+          "fields": [
+            "notes",
+            "source"
+          ]
+        },
+        {
+          "platform": "Reuters",
+          "country": "Eritrea",
+          "type": "complete",
+          "since": "Ongoing",
+          "fields": [
+            "notes",
+            "source"
+          ]
+        },
+        {
+          "platform": "YouTube",
+          "country": "Eritrea",
+          "type": "complete",
+          "since": "2011",
+          "fields": [
+            "date",
+            "notes"
+          ],
+          "since_was": "2017"
+        },
+        {
+          "platform": "VPNs",
+          "country": "European Union (debate)",
+          "type": "bill: Age-verification rollout and VPN-circumvention debate",
+          "since": "Policy discussion — no EU-wide VPN ban enacted",
+          "fields": [
+            "notes",
+            "source"
+          ]
+        },
+        {
+          "platform": "Age verification",
+          "country": "Gabon",
+          "type": "Ordinance No. 0011/PR/2026",
+          "since": "2027-04-01",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "2027-02-01"
+        },
+        {
+          "platform": "Discord",
+          "country": "Gabon",
+          "type": "age",
+          "since": "April 2027",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "February 2027"
+        },
+        {
+          "platform": "Facebook",
+          "country": "Gabon",
+          "type": "age",
+          "since": "April 2027",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "February 2027"
+        },
+        {
+          "platform": "Instagram",
+          "country": "Gabon",
+          "type": "age",
+          "since": "April 2027",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "February 2027"
+        },
+        {
+          "platform": "Reddit",
+          "country": "Gabon",
+          "type": "age",
+          "since": "April 2027",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "February 2027"
+        },
+        {
+          "platform": "Snapchat",
+          "country": "Gabon",
+          "type": "age",
+          "since": "April 2027",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "February 2027"
+        },
+        {
+          "platform": "Threads",
+          "country": "Gabon",
+          "type": "age",
+          "since": "April 2027",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "February 2027"
+        },
+        {
+          "platform": "TikTok",
+          "country": "Gabon",
+          "type": "age",
+          "since": "April 2027",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "February 2027"
+        },
+        {
+          "platform": "Twitch",
+          "country": "Gabon",
+          "type": "age",
+          "since": "April 2027",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "February 2027"
+        },
+        {
+          "platform": "X",
+          "country": "Gabon",
+          "type": "age",
+          "since": "April 2027",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "February 2027"
+        },
+        {
+          "platform": "YouTube",
+          "country": "Gabon",
+          "type": "age",
+          "since": "April 2027",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "February 2027"
+        },
+        {
+          "platform": "Age verification",
+          "country": "Indonesia",
+          "type": "High-risk platform under-16 curbs",
+          "since": "2026-03-28",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Vimeo",
+          "country": "Indonesia",
+          "type": "complete",
+          "since": "May 2014",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "2014"
+        },
+        {
+          "platform": "ChatGPT",
+          "country": "Islamic Republic of Iran",
+          "type": "complete",
+          "since": "2023",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Discord",
+          "country": "Islamic Republic of Iran",
+          "type": "complete",
+          "since": "Unknown",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "GitHub",
+          "country": "Islamic Republic of Iran",
+          "type": "partial",
+          "since": "2019",
+          "fields": [
+            "notes",
+            "source"
+          ]
+        },
+        {
+          "platform": "Google",
+          "country": "Islamic Republic of Iran",
+          "type": "partial",
+          "since": "Longstanding",
+          "fields": [
+            "notes",
+            "source"
+          ]
+        },
+        {
+          "platform": "Grindr",
+          "country": "Islamic Republic of Iran",
+          "type": "complete",
+          "since": "Longstanding",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Instagram",
+          "country": "Islamic Republic of Iran",
+          "type": "complete",
+          "since": "September 2022",
+          "fields": [
+            "date",
+            "notes"
+          ],
+          "since_was": "2018"
+        },
+        {
+          "platform": "LinkedIn",
+          "country": "Islamic Republic of Iran",
+          "type": "partial",
+          "since": "Longstanding",
+          "fields": [
+            "notes",
+            "source"
+          ]
+        },
+        {
+          "platform": "Netflix",
+          "country": "Islamic Republic of Iran",
+          "type": "complete",
+          "since": "2016",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Signal",
+          "country": "Islamic Republic of Iran",
+          "type": "complete",
+          "since": "January 2021",
+          "fields": [
+            "source"
+          ]
+        },
+        {
+          "platform": "Spotify",
+          "country": "Islamic Republic of Iran",
+          "type": "complete",
+          "since": "Longstanding",
+          "fields": [
+            "notes",
+            "source"
+          ]
+        },
+        {
+          "platform": "VPNs",
+          "country": "Islamic Republic of Iran",
+          "type": "restricted",
+          "since": "2024 ban on unlicensed VPNs",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "2024 criminalisation of unauthorised VPNs"
+        },
+        {
+          "platform": "WhatsApp",
+          "country": "Islamic Republic of Iran",
+          "type": "complete",
+          "since": "January 2026",
+          "fields": [
+            "date",
+            "notes"
+          ],
+          "since_was": "June 2025"
+        },
+        {
+          "platform": "Zoom",
+          "country": "Islamic Republic of Iran",
+          "type": "complete",
+          "since": "Longstanding",
+          "fields": [
+            "notes",
+            "source"
+          ]
+        },
+        {
+          "platform": "Grindr",
+          "country": "Jordan",
+          "type": "complete",
+          "since": "August 2023",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "2020"
+        },
+        {
+          "platform": "Age verification",
+          "country": "Malaysia",
+          "type": "Under-16 social media rule",
+          "since": "2026-06-01",
+          "fields": [
+            "notes",
+            "source"
+          ]
+        },
+        {
+          "platform": "Facebook",
+          "country": "Malaysia",
+          "type": "age",
+          "since": "01/06/2026",
+          "fields": [
+            "notes",
+            "source"
+          ]
+        },
+        {
+          "platform": "Instagram",
+          "country": "Malaysia",
+          "type": "age",
+          "since": "01/06/2026",
+          "fields": [
+            "notes",
+            "source"
+          ]
+        },
+        {
+          "platform": "TikTok",
+          "country": "Malaysia",
+          "type": "age",
+          "since": "01/06/2026",
+          "fields": [
+            "notes",
+            "source"
+          ]
+        },
+        {
+          "platform": "YouTube",
+          "country": "Malaysia",
+          "type": "age",
+          "since": "01/06/2026",
+          "fields": [
+            "notes",
+            "source"
+          ]
+        },
+        {
+          "platform": "Bluesky",
+          "country": "Mississippi",
+          "type": "age",
+          "since": "22/08/2025",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Russia Today",
+          "country": "Montenegro",
+          "type": "complete",
+          "since": "April 2022",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "2022"
+        },
+        {
+          "platform": "Facebook",
+          "country": "North Korea",
+          "type": "complete",
+          "since": "Longstanding",
+          "fields": [
+            "date",
+            "notes"
+          ],
+          "since_was": "Forever"
+        },
+        {
+          "platform": "X",
+          "country": "North Korea",
+          "type": "complete",
+          "since": "Longstanding",
+          "fields": [
+            "date",
+            "notes"
+          ],
+          "since_was": "Forever"
+        },
+        {
+          "platform": "YouTube",
+          "country": "North Korea",
+          "type": "complete",
+          "since": "Longstanding",
+          "fields": [
+            "date",
+            "notes"
+          ],
+          "since_was": "Forever"
+        },
+        {
+          "platform": "Roblox",
+          "country": "Oman",
+          "type": "complete",
+          "since": "2020",
+          "fields": [
+            "source"
+          ]
+        },
+        {
+          "platform": "TikTok",
+          "country": "Oman",
+          "type": "partial",
+          "since": "13/08/2026",
+          "fields": [
+            "notes",
+            "source"
+          ]
+        },
+        {
+          "platform": "Telegram",
+          "country": "Pakistan",
+          "type": "complete",
+          "since": "16/12/2023",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "18/11/2017"
+        },
+        {
+          "platform": "Tinder",
+          "country": "Pakistan",
+          "type": "complete",
+          "since": "September 2020",
+          "fields": [
+            "source"
+          ]
+        },
+        {
+          "platform": "Al Jazeera",
+          "country": "People's Republic of China",
+          "type": "complete",
+          "since": "Longstanding",
+          "fields": [
+            "source"
+          ]
+        },
+        {
+          "platform": "BBC News",
+          "country": "People's Republic of China",
+          "type": "complete",
+          "since": "October 2014",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "2021"
+        },
+        {
+          "platform": "Bluesky",
+          "country": "People's Republic of China",
+          "type": "complete",
+          "since": "June 2024",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "Never allowed to operate"
+        },
+        {
+          "platform": "Deutsche Welle",
+          "country": "People's Republic of China",
+          "type": "complete",
+          "since": "2008",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "Longstanding"
+        },
+        {
+          "platform": "Medium",
+          "country": "People's Republic of China",
+          "type": "complete",
+          "since": "April 2016",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "2016"
+        },
+        {
+          "platform": "Odnoklassniki",
+          "country": "People's Republic of China",
+          "type": "complete",
+          "since": "Unknown",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "Forever"
+        },
+        {
+          "platform": "Quora",
+          "country": "People's Republic of China",
+          "type": "complete",
+          "since": "2018",
+          "fields": [
+            "source"
+          ]
+        },
+        {
+          "platform": "Reuters",
+          "country": "People's Republic of China",
+          "type": "complete",
+          "since": "March 2015",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "Ongoing"
+        },
+        {
+          "platform": "Rumble",
+          "country": "People's Republic of China",
+          "type": "complete",
+          "since": "Unknown",
+          "fields": [
+            "date",
+            "source"
+          ],
+          "since_was": "Never allowed to operate"
+        },
+        {
+          "platform": "Spotify",
+          "country": "People's Republic of China",
+          "type": "complete",
+          "since": "Never launched",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Substack",
+          "country": "People's Republic of China",
+          "type": "complete",
+          "since": "April 2022",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "Forever"
+        },
+        {
+          "platform": "Tumblr",
+          "country": "People's Republic of China",
+          "type": "complete",
+          "since": "May 2016",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "2016"
+        },
+        {
+          "platform": "Twitch",
+          "country": "People's Republic of China",
+          "type": "complete",
+          "since": "September 2018",
+          "fields": [
+            "source"
+          ]
+        },
+        {
+          "platform": "Vimeo",
+          "country": "People's Republic of China",
+          "type": "complete",
+          "since": "Unknown",
+          "fields": [
+            "date",
+            "source"
+          ],
+          "since_was": "Forever"
+        },
+        {
+          "platform": "ChatGPT",
+          "country": "Russia",
+          "type": "complete",
+          "since": "2023",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "GitHub",
+          "country": "Russia",
+          "type": "partial",
+          "since": "2014",
+          "fields": [
+            "notes",
+            "source"
+          ]
+        },
+        {
+          "platform": "Telegram",
+          "country": "Russia",
+          "type": "complete",
+          "since": "March 2026",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "10/02/2026"
+        },
+        {
+          "platform": "Threads",
+          "country": "Russia",
+          "type": "complete",
+          "since": "July 2023",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Twitch",
+          "country": "Russia",
+          "type": "partial",
+          "since": "June 2025",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "2024"
+        },
+        {
+          "platform": "WhatsApp",
+          "country": "Russia",
+          "type": "complete",
+          "since": "11/02/2026",
+          "fields": [
+            "source"
+          ]
+        },
+        {
+          "platform": "Wikipedia",
+          "country": "Russia",
+          "type": "partial",
+          "since": "2022",
+          "fields": [
+            "notes",
+            "source"
+          ]
+        },
+        {
+          "platform": "YouTube",
+          "country": "Russia",
+          "type": "complete",
+          "since": "February 2026",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "12/02/2026"
+        },
+        {
+          "platform": "Age verification",
+          "country": "Spain",
+          "type": "Under-16 social media access + mandatory age verification",
+          "since": "Lapsed — Cortes dissolved in October 2026 before the bill passed",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "Proposed / drafting"
+        },
+        {
+          "platform": "X",
+          "country": "Tanzania",
+          "type": "complete",
+          "since": "May 2025",
+          "fields": [
+            "notes",
+            "source"
+          ]
+        },
+        {
+          "platform": "New York Times",
+          "country": "Texas",
+          "type": "age",
+          "since": "June 2026",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "Late 2025"
+        },
+        {
+          "platform": "Deutsche Welle",
+          "country": "Turkmenistan",
+          "type": "complete",
+          "since": "Ongoing",
+          "fields": [
+            "source"
+          ]
+        },
+        {
+          "platform": "Discord",
+          "country": "Turkmenistan",
+          "type": "complete",
+          "since": "Forever",
+          "fields": [
+            "source"
+          ]
+        },
+        {
+          "platform": "Facebook",
+          "country": "Turkmenistan",
+          "type": "complete",
+          "since": "Longstanding",
+          "fields": [
+            "date",
+            "source"
+          ],
+          "since_was": "2008"
+        },
+        {
+          "platform": "GitHub",
+          "country": "Turkmenistan",
+          "type": "complete",
+          "since": "Ongoing",
+          "fields": [
+            "notes",
+            "source"
+          ]
+        },
+        {
+          "platform": "Instagram",
+          "country": "Turkmenistan",
+          "type": "complete",
+          "since": "Forever",
+          "fields": [
+            "source"
+          ]
+        },
+        {
+          "platform": "Reuters",
+          "country": "Turkmenistan",
+          "type": "complete",
+          "since": "Ongoing",
+          "fields": [
+            "source"
+          ]
+        },
+        {
+          "platform": "Signal",
+          "country": "Turkmenistan",
+          "type": "complete",
+          "since": "Forever",
+          "fields": [
+            "source"
+          ]
+        },
+        {
+          "platform": "Telegram",
+          "country": "Turkmenistan",
+          "type": "complete",
+          "since": "Forever",
+          "fields": [
+            "source"
+          ]
+        },
+        {
+          "platform": "TikTok",
+          "country": "Turkmenistan",
+          "type": "complete",
+          "since": "Forever",
+          "fields": [
+            "source"
+          ]
+        },
+        {
+          "platform": "Vimeo",
+          "country": "Turkmenistan",
+          "type": "complete",
+          "since": "Forever",
+          "fields": [
+            "source"
+          ]
+        },
+        {
+          "platform": "WhatsApp",
+          "country": "Turkmenistan",
+          "type": "complete",
+          "since": "Forever",
+          "fields": [
+            "source"
+          ]
+        },
+        {
+          "platform": "X",
+          "country": "Turkmenistan",
+          "type": "complete",
+          "since": "Longstanding",
+          "fields": [
+            "date",
+            "source"
+          ],
+          "since_was": "2008"
+        },
+        {
+          "platform": "YouTube",
+          "country": "Turkmenistan",
+          "type": "complete",
+          "since": "2009",
+          "fields": [
+            "source"
+          ]
+        },
+        {
+          "platform": "Zoom",
+          "country": "Turkmenistan",
+          "type": "complete",
+          "since": "March 2021",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "Forever"
+        },
+        {
+          "platform": "Age verification",
+          "country": "Türkiye",
+          "type": "Under-15 social media ban + age verification",
+          "since": "2026-11-01",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Discord",
+          "country": "Türkiye",
+          "type": "complete",
+          "since": "October 2024",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Facebook",
+          "country": "Türkiye",
+          "type": "age",
+          "since": "01/11/2026",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Instagram",
+          "country": "Türkiye",
+          "type": "age",
+          "since": "01/11/2026",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Reddit",
+          "country": "Türkiye",
+          "type": "age",
+          "since": "01/11/2026",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Snapchat",
+          "country": "Türkiye",
+          "type": "age",
+          "since": "01/11/2026",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "TikTok",
+          "country": "Türkiye",
+          "type": "age",
+          "since": "01/11/2026",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "X",
+          "country": "Türkiye",
+          "type": "age",
+          "since": "01/11/2026",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "YouTube",
+          "country": "Türkiye",
+          "type": "age",
+          "since": "01/11/2026",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Russia Today",
+          "country": "Ukraine",
+          "type": "complete",
+          "since": "August 2014",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Age verification",
+          "country": "United Arab Emirates",
+          "type": "Cabinet resolution on children's social media access",
+          "since": "2027-06-01",
+          "fields": [
+            "source"
+          ]
+        },
+        {
+          "platform": "Discord",
+          "country": "United Arab Emirates",
+          "type": "partial",
+          "since": "2016",
+          "fields": [
+            "date"
+          ],
+          "since_was": "2020"
+        },
+        {
+          "platform": "Facebook",
+          "country": "United Arab Emirates",
+          "type": "age",
+          "since": "June 2027",
+          "fields": [
+            "source"
+          ]
+        },
+        {
+          "platform": "Instagram",
+          "country": "United Arab Emirates",
+          "type": "age",
+          "since": "June 2027",
+          "fields": [
+            "source"
+          ]
+        },
+        {
+          "platform": "Snapchat",
+          "country": "United Arab Emirates",
+          "type": "age",
+          "since": "June 2027",
+          "fields": [
+            "source"
+          ]
+        },
+        {
+          "platform": "TikTok",
+          "country": "United Arab Emirates",
+          "type": "age",
+          "since": "June 2027",
+          "fields": [
+            "source"
+          ]
+        },
+        {
+          "platform": "X",
+          "country": "United Arab Emirates",
+          "type": "age",
+          "since": "June 2027",
+          "fields": [
+            "source"
+          ]
+        },
+        {
+          "platform": "CGTN",
+          "country": "United Kingdom",
+          "type": "partial",
+          "since": "February 2021",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Discord",
+          "country": "United Kingdom",
+          "type": "age",
+          "since": "21/07/2025",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "25/07/2025"
+        },
+        {
+          "platform": "Reddit",
+          "country": "United Kingdom",
+          "type": "age",
+          "since": "14/07/2025",
+          "fields": [
+            "source"
+          ]
+        },
+        {
+          "platform": "Spotify",
+          "country": "United Kingdom",
+          "type": "age",
+          "since": "July 2025",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "August 2025"
+        },
+        {
+          "platform": "Substack",
+          "country": "United Kingdom",
+          "type": "age",
+          "since": "2025",
+          "fields": [
+            "date",
+            "notes"
+          ],
+          "since_was": "2024"
+        },
+        {
+          "platform": "Tumblr",
+          "country": "United Kingdom",
+          "type": "age",
+          "since": "May 2026",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "2025"
+        },
+        {
+          "platform": "Age verification",
+          "country": "United Kingdom of Great Britain and Northern Ireland",
+          "type": "Online Safety Act age assurance",
+          "since": "2025-07-25",
+          "fields": [
+            "notes",
+            "source"
+          ]
+        },
+        {
+          "platform": "Age verification",
+          "country": "United Kingdom of Great Britain and Northern Ireland",
+          "type": "Under-16 social media account ban (regulations laid December 2026)",
+          "since": "Draft regulations laid in Parliament 8 December 2026 — planned start 26 May 2027",
+          "fields": [
+            "date"
+          ],
+          "since_was": "Regulations laid in Parliament 8 December 2026 — planned start 26 May 2027"
+        },
+        {
+          "platform": "Age verification",
+          "country": "United States of America",
+          "type": "Act 440 (2022) adult-site age verification · Act 456 social media (struck down) · HB 570/977 app stores",
+          "since": "Implemented (adult sites) · Rejected (social media) · Scheduled (app stores, 1 Jul 2027)",
+          "fields": [
+            "notes",
+            "source"
+          ]
+        },
+        {
+          "platform": "Age verification",
+          "country": "United States of America",
+          "type": "H 498 adult-site age verification (2024) · HB 542 Stop Harms from Addictive Social Media Act (2026)",
+          "since": "Implemented — HB 542 in force from 1 July 2026",
+          "fields": [
+            "source"
+          ]
+        },
+        {
+          "platform": "Age verification",
+          "country": "United States of America",
+          "type": "H.121 (vetoed 2024) · Age-Appropriate Design Code Act (Act 63, 2025)",
+          "since": "Rejected (veto) · Scheduled (design code, 1 Jan 2027)",
+          "fields": [
+            "notes",
+            "source"
+          ]
+        },
+        {
+          "platform": "Age verification",
+          "country": "United States of America",
+          "type": "HB 1181 adult-site age verification · SB 2420 App Store Accountability Act · HB 18 SCOPE Act",
+          "since": "Implemented (HB 1181, SB 2420) · SCOPE Act partly enjoined",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Age verification",
+          "country": "United States of America",
+          "type": "HB 164 adult-site age verification (2024) · HB 161 App Store Accountability Act (2026)",
+          "since": "Implemented (HB 164) · Scheduled (HB 161, 1 Jan 2027)",
+          "fields": [
+            "notes",
+            "source"
+          ]
+        },
+        {
+          "platform": "Age verification",
+          "country": "United States of America",
+          "type": "HB 3 Online Protections for Minors (social media ban under 14 + adult-site age verification)",
+          "since": "Implemented — enforceable; litigation ongoing",
+          "fields": [
+            "notes",
+            "source"
+          ]
+        },
+        {
+          "platform": "Age verification",
+          "country": "United States of America",
+          "type": "HB 96 adult-site age verification (2025) · Parental Notification by Social Media Operators Act (2023)",
+          "since": "Implemented (adult sites) · Social-media consent law upheld on appeal but not yet enforceable",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "Implemented — social-media consent law revived on appeal, June 2026"
+        },
+        {
+          "platform": "Age verification",
+          "country": "United States of America",
+          "type": "HF 864 adult-site age verification",
+          "since": "Implemented — in effect since 1 July 2026",
+          "fields": [
+            "source"
+          ]
+        },
+        {
+          "platform": "Age verification",
+          "country": "United States of America",
+          "type": "SAFE For Kids Act (S7694A) · Safe By Design Act (2026)",
+          "since": "Scheduled — SAFE For Kids Act takes effect 25 January 2027",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "Scheduled — age-assurance rulemaking underway"
+        },
+        {
+          "platform": "Age verification",
+          "country": "United States of America",
+          "type": "SB 2346 adult-site age verification (2023) · HB 1126 Walker Montgomery Protecting Children Online Act (2024)",
+          "since": "Implemented (both) — HB 1126 injunction vacated, November 2026",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "Implemented (both) — HB 1126 under Fifth Circuit review"
+        },
+        {
+          "platform": "Age verification",
+          "country": "United States of America",
+          "type": "SB 25-086 (vetoed) · HB 24-1136 youth warnings (enjoined) · SB 26-051 Age Attestation on Computing Devices",
+          "since": "Rejected (veto + injunction) · Scheduled (SB 26-051, 1 Jul 2028)",
+          "fields": [
+            "date",
+            "notes"
+          ],
+          "since_was": "Rejected (veto + injunction) · Scheduled (SB 26-051, 1 Jan 2028)"
+        },
+        {
+          "platform": "Age verification",
+          "country": "United States of America",
+          "type": "SB 351 (Act 463): adult-site age verification + under-16 social media parental consent",
+          "since": "Implemented (adult sites) · Social-media injunction vacated on appeal, October 2026",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "Implemented (adult sites) · Rejected (social media enjoined)"
+        },
+        {
+          "platform": "Age verification",
+          "country": "United States of America",
+          "type": "SB 976 Protecting Our Kids from Social Media Addiction Act · AB 1043 Digital Age Assurance Act",
+          "since": "Implemented (SB 976 core) · Scheduled (AB 1043, 1 Jan 2027)",
+          "fields": [
+            "notes",
+            "source"
+          ]
+        },
+        {
+          "platform": "TikTok",
+          "country": "Uzbekistan",
+          "type": "complete",
+          "since": "July 2021",
+          "fields": [
+            "notes"
+          ]
+        }
+      ],
+      "renamed": []
+    },
     {
       "id": "16511bf9b7",
       "sha": "16511bf9b74ebc911d3703db5de2faccebc403fb",

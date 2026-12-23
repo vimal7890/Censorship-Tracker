@@ -5,8 +5,15 @@
     <link>https://censorship.my/country/portugal/</link>
     <description>Every addition, removal and revision to the tracked restrictions in Portugal, straight from the dataset's history.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 15 Aug 2026 12:13:17 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:04:32 +0000</lastBuildDate>
     <atom:link href="https://censorship.my/feed/portugal.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Apply the second round of audit corrections</title>
+      <link>https://censorship.my/changes#51d6a5c2a1</link>
+      <guid isPermaLink="false">51d6a5c2a1cce7894f46163d7124935bbb9a0a1a</guid>
+      <pubDate>Wed, 23 Dec 2026 18:04:32 +0000</pubDate>
+      <description>&lt;p&gt;1 added, 1 removed.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Added&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Age verification — Portugal (Under-16 limits: under-13 ban, parental consent at 13–15 via Digital Mobile Key)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Removed&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Age verification — Portugal (Under-13 ban; parental consent 13–15 via Digital Mobile Key)&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Cite EUR-Lex for the RT broadcast ban</title>
       <link>https://censorship.my/changes#c23e3165c6</link>
