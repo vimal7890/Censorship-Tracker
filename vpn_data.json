@@ -45,16 +45,16 @@
         {
             "country": "Islamic Republic of Iran",
             "severity": "restricted",
-            "since": "2024 criminalisation of unauthorised VPNs",
-            "summary": "Islamic Republic of Iran criminalised use of non-approved VPNs (2024), pairing the ban with deep-packet inspection that disrupts common protocols—especially during protests. Only government-sanctioned tunnels are considered lawful.",
-            "source": "https://freedomhouse.org/country/iran/freedom-net/2024"
+            "since": "2024 ban on unlicensed VPNs",
+            "summary": "A 2024 Supreme Council of Cyberspace resolution prohibits VPN use without a permit, and deep-packet inspection disrupts common protocols, especially during protests. A proposal to make VPN use a criminal offence was left out of the internet bill sent to parliament in August 2026, which had not been voted on in early September.",
+            "source": "https://www.rferl.org/a/iran-internet-bill-restriction-access/33845516.html"
         },
         {
             "country": "Myanmar",
-            "severity": "complete",
-            "since": "Functional ban from May 2024; Cybersecurity Law in force 1 Jan 2025",
-            "summary": "What began as a functional VPN blackout in May 2024 was codified into law on 1 January 2025: the junta's Cybersecurity Law makes unauthorised VPN installation or use a criminal offence, punishable by up to six months in prison and fines of roughly $480–4,750, with no lawful route for ordinary citizens to obtain an approved VPN. Soldiers and police conduct random phone searches for VPN apps and make arrests on the spot, and the law's extraterritorial clause even threatens Myanmar nationals living abroad.",
-            "source": "https://www.rfa.org/english/myanmar/2025/01/02/cybersecurity-law-vpn/"
+            "severity": "restricted",
+            "since": "Network blocking from May 2024; Cybersecurity Law in force 30 July 2025",
+            "summary": "The junta began blocking VPN traffic in May 2024. Its Cybersecurity Law, enacted on 1 January 2025 and in force from 30 July 2025, makes it an offence to set up a VPN or provide a VPN service without approval, punishable by one to six months in prison, a fine of 1–10 million kyat, or both. Law firm Tilleke & Gibbins reads it as regulating providers rather than users, although phone searches for VPN apps and arrests have been reported.",
+            "source": "https://www.tilleke.com/insights/myanmar-cybersecurity-law-takes-effect/"
         },
         {
             "country": "United Arab Emirates",
@@ -91,8 +91,8 @@
             "level": "supranational",
             "title": "Age-verification rollout and VPN-circumvention debate",
             "status": "Policy discussion — no EU-wide VPN ban enacted",
-            "summary": "As member states and the Commission push privacy-preserving age checks for social platforms, some officials have floated measures against tools that bypass age gates (including VPNs). No pan-EU criminal ban is in force; proposals remain contested.",
-            "source": "https://freedomhouse.org/report/freedom-net"
+            "summary": "A European Parliamentary Research Service paper in 2026 noted a surge in VPN use where age checks are mandatory, and some have called VPNs a loophole that needs closing. No EU ban on VPNs has been proposed or enacted.",
+            "source": "https://www.biometricupdate.com/202605/vpns-on-regulatory-block-in-eu-uk-as-lawmakers-address-age-check-circumvention"
         },
         {
             "jurisdiction": "United States of America — Utah",
@@ -115,10 +115,10 @@
         {
             "jurisdiction": "United States of America — Wisconsin",
             "level": "subnational",
-            "title": "SB 130 and related state efforts targeting VPN use for restricted content",
-            "status": "Rejected — advanced in legislature then failed amid civil-liberties backlash",
-            "summary": "Wisconsin saw a high-profile 2025 attempt (SB 130) that would have constrained VPN use in connection with age-restricted material—an early serious state-level VPN restriction effort that did not become law after political pushback.",
-            "source": "https://windscribe.com/blog/are-vpns-legal/"
+            "title": "AB 105 / SB 130 age-verification bill: proposed VPN blocking",
+            "status": "VPN provision removed; bill vetoed 3 April 2026",
+            "summary": "Wisconsin's age-verification bill originally included a ban on VPN traffic for covered adult sites. Lawmakers struck that provision in February 2026 after criticism, and Governor Tony Evers vetoed the remaining bill (AB 105) on 3 April 2026, citing privacy concerns.",
+            "source": "https://www.freespeechcoalition.com/blog/wisconsin-governor-vetoes-age-verification-bill"
         }
     ],
     "app_matrix": {
@@ -138,10 +138,9 @@
                 "code": "RU",
                 "name": "Russia",
                 "default": "blocked",
-                "note": "Roskomnadzor has restricted roughly 440 VPN services as of January 2026 and filters the protocols they rely on; providers that refuse to connect to the blocked-sites registry are cut off nationwide and advertising a VPN is banned. Obfuscated and purpose-built circumvention tools still carry millions of Russian users.",
+                "note": "Roskomnadzor confirmed in February 2026 that it had blocked 469 VPN services, and it also filters the most popular VPN protocols. Providers that refuse to connect to the blocked-sites registry are cut off and advertising a VPN is banned. Many Russians still use obfuscated and purpose-built circumvention tools.",
                 "sources": [
-                    "https://www.techradar.com/vpn/vpn-services/russias-battle-against-vpns-is-entering-a-new-phase-heres-what-to-expect-in-2026",
-                    "https://meduza.io/en/news/2021/09/03/roskomnadzor-blocks-six-vpn-services-including-top-rated-providers"
+                    "https://www.hrw.org/news/2026/03/12/russia-digital-iron-curtain-falls-on-internet-freedom-protection-day"
                 ]
             },
             {
@@ -158,10 +157,10 @@
                 "code": "MM",
                 "name": "Myanmar",
                 "default": "blocked",
-                "note": "VPN traffic has been filtered at network level since 30 May 2024 using Chinese-supplied inspection equipment, and the Cybersecurity Law in force from 1 January 2025 makes unauthorised VPN use a criminal offence. Soldiers search phones for VPN apps and fine or arrest on the spot.",
+                "note": "VPN traffic has been filtered at network level since 30 May 2024. The Cybersecurity Law, in force from 30 July 2025, makes providing or setting up an unapproved VPN an offence; it is read as not restricting use, although phone searches for VPN apps have been reported.",
                 "sources": [
                     "https://www.accessnow.org/myanmar-vpn-ban/",
-                    "https://www.rfa.org/english/myanmar/2025/01/02/cybersecurity-law-vpn/"
+                    "https://www.tilleke.com/insights/myanmar-cybersecurity-law-takes-effect/"
                 ]
             },
             {
@@ -223,9 +222,9 @@
                 "code": "IQ",
                 "name": "Iraq",
                 "default": "available",
-                "note": "The blanket ban imposed in 2014 during the fight against ISIS is largely unenforced today, with no current per-provider blocking documented.",
+                "note": "VPNs are widely used and no current per-provider blocking is documented. Freedom House reported in 2024 that a draft regulator rule with vague wording could ban them; it had not been adopted as of June 2024.",
                 "sources": [
-                    "https://www.article19.org/resources/iraq-blanket-ban-access-internet-violation-freedom-expression/"
+                    "https://freedomhouse.org/country/iraq/freedom-net/2024"
                 ]
             },
             {

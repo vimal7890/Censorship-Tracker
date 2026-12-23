@@ -27,7 +27,7 @@ GABON_AGE_REQUIRED = {
     "YouTube",
 }
 
-SOURCE_NEEDLE = "biometricupdate.com"
+SOURCE_NEEDLE = "journal-officiel.ga"
 
 
 def load_rows() -> list[dict[str, str]]:
@@ -68,7 +68,7 @@ def main() -> int:
             f"missing NIP / personal ID number: {r['platform']}"
         )
         assert "2027" in r["since"] or "2027" in info, (
-            f"missing Feb 2027 compliance timing: {r['platform']}"
+            f"missing April 2027 compliance timing: {r['platform']}"
         )
         assert "12-month" in low or "12 month" in low, (
             f"missing 12-month transition: {r['platform']}"

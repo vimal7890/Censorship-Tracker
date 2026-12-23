@@ -111,7 +111,8 @@ def main() -> int:
     for r in brazil_age:
         assert BRAZIL_SOURCE_NEEDLE in r["source"], r
         assert "17/03/2026" in r["since"] or "March 2026" in r["since"]
-        assert "under 16" in r["more_info"].lower() or "under-16" in r["more_info"].lower()
+        # ECA Digital Art. 24 covers users "up to 16"
+        assert "16 or under" in r["more_info"].lower()
 
     for r in indo_age:
         assert INDONESIA_SOURCE_NEEDLE in r["source"], r
