@@ -5,8 +5,15 @@
     <link>https://censorship.my/country/turkmenistan/</link>
     <description>Every addition, removal and revision to the tracked restrictions in Turkmenistan, straight from the dataset's history.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 15 Aug 2026 18:54:01 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:04:32 +0000</lastBuildDate>
     <atom:link href="https://censorship.my/feed/turkmenistan.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Apply the second round of audit corrections</title>
+      <link>https://censorship.my/changes#51d6a5c2a1</link>
+      <guid isPermaLink="false">51d6a5c2a1cce7894f46163d7124935bbb9a0a1a</guid>
+      <pubDate>Wed, 23 Dec 2026 18:04:32 +0000</pubDate>
+      <description>&lt;p&gt;14 changed.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Revised&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Deutsche Welle — Turkmenistan (complete): source&lt;/li&gt;&lt;li&gt;Discord — Turkmenistan (complete): source&lt;/li&gt;&lt;li&gt;Facebook — Turkmenistan (complete): date, source&lt;/li&gt;&lt;li&gt;GitHub — Turkmenistan (complete): notes, source&lt;/li&gt;&lt;li&gt;Instagram — Turkmenistan (complete): source&lt;/li&gt;&lt;li&gt;Reuters — Turkmenistan (complete): source&lt;/li&gt;&lt;li&gt;Signal — Turkmenistan (complete): source&lt;/li&gt;&lt;li&gt;Telegram — Turkmenistan (complete): source&lt;/li&gt;&lt;li&gt;TikTok — Turkmenistan (complete): source&lt;/li&gt;&lt;li&gt;Vimeo — Turkmenistan (complete): source&lt;/li&gt;&lt;li&gt;WhatsApp — Turkmenistan (complete): source&lt;/li&gt;&lt;li&gt;X — Turkmenistan (complete): date, source&lt;/li&gt;&lt;li&gt;YouTube — Turkmenistan (complete): source&lt;/li&gt;&lt;li&gt;Zoom — Turkmenistan (complete): date, notes, source&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Rename DW platform to Deutsche Welle</title>
       <link>https://censorship.my/changes#62dc090e9f</link>

@@ -1,32 +1,32 @@
 {
-  "generated_utc": "2026-12-21T11:28:19+00:00",
-  "data_updated": "2026-12-21",
+  "generated_utc": "2026-12-23T18:14:35+00:00",
+  "data_updated": "2026-12-23",
   "dataset_updated": {
-    "censorship_data.csv": "2026-12-21",
-    "vpn_data.json": "2026-12-19",
-    "age_verification_data.json": "2026-12-21"
+    "censorship_data.csv": "2026-12-23",
+    "vpn_data.json": "2026-12-23",
+    "age_verification_data.json": "2026-12-23"
   },
   "sources_checked": "2026-12-21",
   "sources_count": 186,
   "censorship": {
-    "entries": 454,
+    "entries": 447,
     "platforms": 49,
-    "territories": 79,
+    "territories": 77,
     "by_type": {
-      "complete": 328,
-      "partial": 57,
-      "age": 69
+      "complete": 318,
+      "partial": 59,
+      "age": 70
     },
     "by_status": {
-      "reported": 327,
-      "enforced": 10,
-      "in_force": 98,
+      "reported": 317,
+      "enforced": 16,
+      "in_force": 95,
       "scheduled": 19
     },
     "by_evidence": {
-      "uncorroborated": 21,
-      "country-default": 170,
-      "dedicated": 263
+      "dedicated": 313,
+      "uncorroborated": 2,
+      "country-default": 132
     }
   },
   "vpn": {
@@ -36,6 +36,6 @@
   },
   "age_verification": {
     "timeline": 10,
-    "legislative_efforts": 45
+    "legislative_efforts": 48
   }
 }

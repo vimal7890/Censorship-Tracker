@@ -97,9 +97,10 @@ def main() -> int:
         assert "15" in info and ("under 15" in low or "under-15" in low)
         assert "age-verification" in low or "age verification" in low
         assert "2026" in r["since"] or "2026" in info
-        # Must not claim e-Devlet all-user ID is fully enacted
+        # e-Devlet may only appear as a draft or as the age-band token the
+        # regulation uses; never as an enacted all-user real-ID login
         if "e-devlet" in low or "e-government" in low:
-            assert "draft" in low
+            assert "draft" in low or "age band" in low
 
     # Prior non-age rows preserved
     assert has(rows, "Discord", "United Arab Emirates", "partial"), "UAE Discord VoIP partial missing"

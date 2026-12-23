@@ -5,8 +5,15 @@
     <link>https://censorship.my/country/australia/</link>
     <description>Every addition, removal and revision to the tracked restrictions in Australia, straight from the dataset's history.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 17:52:32 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 16:38:15 +0000</lastBuildDate>
     <atom:link href="https://censorship.my/feed/australia.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Correct stale listings and add nine blocks found by the December audit</title>
+      <link>https://censorship.my/changes#16511bf9b7</link>
+      <guid isPermaLink="false">16511bf9b74ebc911d3703db5de2faccebc403fb</guid>
+      <pubDate>Wed, 23 Dec 2026 16:38:15 +0000</pubDate>
+      <description>&lt;p&gt;12 changed.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Revised&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Age verification — Australia (Under-16 social media ban): notes&lt;/li&gt;&lt;li&gt;Facebook — Australia (age): notes&lt;/li&gt;&lt;li&gt;Instagram — Australia (age): notes&lt;/li&gt;&lt;li&gt;Reddit — Australia (age): notes&lt;/li&gt;&lt;li&gt;Snapchat — Australia (age): notes&lt;/li&gt;&lt;li&gt;Substack — Australia (age): date, notes&lt;/li&gt;&lt;li&gt;Threads — Australia (age): notes&lt;/li&gt;&lt;li&gt;TikTok — Australia (age): notes&lt;/li&gt;&lt;li&gt;Tumblr — Australia (age): notes, source&lt;/li&gt;&lt;li&gt;Twitch — Australia (age): notes&lt;/li&gt;&lt;li&gt;X — Australia (age): notes&lt;/li&gt;&lt;li&gt;YouTube — Australia (age): notes&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Add Italy, UK, France, Norway and Azerbaijan age laws; update Denmark and the EU</title>
       <link>https://censorship.my/changes#657fb51046</link>

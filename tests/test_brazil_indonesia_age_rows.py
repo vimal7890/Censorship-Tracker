@@ -47,6 +47,8 @@ INDONESIA_HIGH_RISK_NAMED = {
     "X",
     "Bigo Live",
     "Roblox",
+    # added by the September 2026 high-risk list
+    "Pinterest",
 }
 
 BRAZIL_SOURCE_NEEDLE = "planalto.gov.br"
@@ -58,6 +60,7 @@ NEWS_OR_GOV_HOSTS = (
     "apnews.com",
     "gov.br",
     "go.id",
+    "antaranews.com",
     "esafety.gov.au",
 )
 
@@ -111,9 +114,13 @@ def main() -> int:
     for r in brazil_age:
         assert BRAZIL_SOURCE_NEEDLE in r["source"], r
         assert "17/03/2026" in r["since"] or "March 2026" in r["since"]
-        assert "under 16" in r["more_info"].lower() or "under-16" in r["more_info"].lower()
+        # ECA Digital Art. 24 covers users "up to 16"
+        assert "16 or under" in r["more_info"].lower()
 
     for r in indo_age:
+        if r["platform"] == "Pinterest":
+            assert "antaranews.com" in r["source"] and r["since"] == "September 2026", r
+            continue
         assert INDONESIA_SOURCE_NEEDLE in r["source"], r
         assert "28/03/2026" in r["since"] or "March 2026" in r["since"]
 
@@ -125,7 +132,8 @@ def main() -> int:
         )
 
     assert has("DuckDuckGo", "Indonesia", "complete"), "DuckDuckGo Indonesia ban missing"
-    assert has("Reddit", "Indonesia", "complete"), "Reddit Indonesia ban missing"
+    # Komdigi restored access to Reddit in early July 2026 — must not reappear
+    assert not has("Reddit", "Indonesia", "complete"), "stale Reddit Indonesia ban"
     # Grok partial ban (Jan 2026) was lifted in early 2026 — must not reappear
     assert not has("X", "Indonesia", "partial"), "stale X Grok Indonesia partial"
     assert has("X", "Indonesia", "age"), "X Indonesia age missing"

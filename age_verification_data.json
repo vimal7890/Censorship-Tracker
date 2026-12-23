@@ -8,8 +8,8 @@
             "implementation_date": "2025-07-25",
             "implementation_label": "25 July 2025",
             "threshold": "Age checks for adult / sensitive content",
-            "summary": "Platforms rolled out face-scan or ID age checks for mature content under the Online Safety Act (e.g. Reddit from 14 July 2025; X and Discord from 25 July 2025; Spotify facial checks August 2025). Aylo shut off Pornhub for new United Kingdom of Great Britain and Northern Ireland users on 2 February 2026 rather than keep operating under the regime.",
-            "source": "https://www.eff.org/deeplinks/2025/08/americans-be-warned-lessons-reddits-chaotic-uk-age-verification-rollout"
+            "summary": "Platforms rolled out face-scan or ID age checks for mature content under the Online Safety Act (Reddit from 14 July 2025; Discord from 21 July; X and Spotify from late July 2025). Aylo shut off Pornhub for new United Kingdom of Great Britain and Northern Ireland users on 2 February 2026 rather than keep operating under the regime.",
+            "source": "https://www.biometricupdate.com/202507/reddit-deploys-selfie-and-document-age-verification-from-persona"
         },
         {
             "country": "Australia",
@@ -19,7 +19,7 @@
             "implementation_date": "2025-12-10",
             "implementation_label": "10 December 2025",
             "threshold": "Under 16 barred from covered social accounts",
-            "summary": "Nationwide ban requiring covered platforms to prevent under-16s from holding accounts. Took effect 10 December 2025; later fine-doubling proposals followed evidence of bypasses. Separate eSafety age-assurance codes for adult content took effect 9 March 2026, prompting Pornhub to geo-block Australia. In December 2026 eSafety issued its first infringement notice under the ban, the maximum A$364,000, against TikTok for allegedly failing to hand over documents for its compliance investigation (ABC News).",
+            "summary": "Nationwide law requiring age-restricted social media platforms to take reasonable steps to stop under-16s holding accounts; in force since 10 December 2025. eSafety names ten platforms: Facebook, Instagram, Kick, Reddit, Snapchat, Threads, TikTok, Twitch, X and YouTube. After eSafety found most children with accounts had kept them, Parliament in September 2026 doubled the maximum court penalty to A$109.2 million and widened eSafety's evidence-gathering powers. On 9 December 2026 eSafety issued its first infringement notice under the law, the maximum A$364,000, against TikTok for allegedly failing to hand over documents for its compliance investigation (ABC News). A High Court challenge by Reddit and the Digital Freedom Project was heard on 3-4 November 2026 and was undecided as of mid-December 2026. Separately, eSafety's age-restricted material codes for adult content took effect on 9 March 2026; Pornhub's owner Aylo cut Australians off from explicit content rather than run age checks, restoring it in October 2026 only for users age-verified through Apple devices.",
             "source": "https://web.archive.org/web/20260702020444/https://www.esafety.gov.au/about-us/industry-regulation/social-media-age-restrictions"
         },
         {
@@ -29,8 +29,8 @@
             "status": "implemented",
             "implementation_date": "2026-03-17",
             "implementation_label": "17 March 2026",
-            "threshold": "Under-16 social accounts linked to guardian; reliable age verification",
-            "summary": "Digital Statute of Children and Adolescents requires reliable age verification (no self-declaration alone) and linking under-16 social media accounts to a legal guardian.",
+            "threshold": "Social accounts of users aged 16 or under linked to a guardian; reliable age verification",
+            "summary": "Digital Statute of Children and Adolescents requires reliable age verification (no self-declaration alone) and linking social media accounts of users aged 16 or under to a legal guardian. ANPD final age-assurance guidance was published in December 2026; enforcement inspections under that stage begin on 18 March 2027.",
             "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15211.htm"
         },
         {
@@ -41,7 +41,7 @@
             "implementation_date": "2026-03-28",
             "implementation_label": "28 March 2026",
             "threshold": "Under 16 barred on designated high-risk platforms",
-            "summary": "Gradual deactivation of under-16 accounts on high-risk platforms including YouTube, TikTok, Facebook, Instagram, Threads, X, Bigo Live and Roblox.",
+            "summary": "Gradual deactivation of under-16 accounts on high-risk platforms, initially including YouTube, TikTok, Facebook, Instagram, Threads, X, Bigo Live and Roblox. A September 2026 list of 22 high-risk services added others such as Pinterest, Discord and Telegram, some still awaiting formal designation.",
             "source": "https://www.bbc.com/news/articles/cvg50168ddgo"
         },
         {
@@ -52,8 +52,8 @@
             "implementation_date": "2026-06-01",
             "implementation_label": "1 June 2026",
             "threshold": "Under 16; platforms must verify age or face fines",
-            "summary": "The Child Protection Code under the Online Safety Act 2025 took effect on 1 June 2026, with a grace period for platforms to complete age checks. Licensed social media platforms with at least eight million users in Malaysia must verify ages and stop under-16s registering accounts, or face penalties of up to RM10 million. Communications Minister Fahmi Fadzil said on 19 December 2026 that under-16s would be barred from opening accounts from 1 January 2027.",
-            "source": "https://www.malaymail.com/news/malaysia/2026/06/01/malaysias-under-16-social-media-rule-starts-today-what-parents-need-to-know/221674"
+            "summary": "The Child Protection Code under the Online Safety Act 2025 took effect on 1 June 2026, barring under-16s from registering, with a grace period for platforms to complete age checks. Licensed social media platforms with at least eight million users in Malaysia must comply or face penalties of up to RM10 million. MCMC is due to start auditing age checks in January 2027.",
+            "source": "https://newswav.com/article/under-16-social-media-ban-malaysia-what-starts-1-january-2027-A2612_AirDjN"
         },
         {
             "country": "Türkiye",
@@ -63,7 +63,7 @@
             "implementation_date": "2026-11-01",
             "implementation_label": "1 November 2026",
             "threshold": "Under 15 barred; age verification + parental tools for older minors",
-            "summary": "Parliament banned social media services for under-15s in April 2026; the implementing regulation in the Official Gazette set 1 November 2026 as the start. Platforms must age-verify new sign-ups and verify existing accounts by 31 March 2027, closing confirmed under-15 ones. 15–17-year-olds get private-by-default accounts, no livestreaming or personalised ads, and parental controls. A separate e-Devlet real-ID login for all users remained a draft as of April 2026.",
+            "summary": "Parliament banned social media services for under-15s in April 2026; the implementing regulation set 1 November 2026 as the start. Platforms must age-verify new sign-ups and verify existing accounts by 31 March 2027 using an e-Devlet age token, closing confirmed under-15 ones. 15–17-year-olds get private-by-default accounts, no livestreaming or personalised ads, and parental controls.",
             "source": "https://www.dailysabah.com/turkiye/turkiye-sets-nov-1-start-for-child-focused-social-media-ban/news"
         },
         {
@@ -80,13 +80,13 @@
         {
             "country": "Gabon",
             "law": "Ordinance No. 0011/PR/2026",
-            "passed_label": "26 February 2026 (published April 2026)",
+            "passed_label": "26 February 2026; ratified and amended 5 October 2026",
             "status": "scheduled",
-            "implementation_date": "2027-02-01",
-            "implementation_label": "February 2027",
-            "threshold": "Digital majority 16; name, address and NIP verification",
-            "summary": "Digital age of majority 16 with parental consent for younger users. Platforms must verify full identity (name, address, Personal Identification Number), not a bare age check. 12-month transition to February 2027.",
-            "source": "https://www.biometricupdate.com/202604/gabon-institutes-social-media-age-verification-for-under-16s"
+            "implementation_date": "2027-04-01",
+            "implementation_label": "April 2027",
+            "threshold": "Digital majority 16; under-16 account ban; user identification",
+            "summary": "Digital age of majority 16. The law bars under-16s from creating accounts (another article allows restricted features with formal parental consent) and requires users to identify themselves by name, address, phone and, where applicable, Personal Identification Number. 12-month transition from publication, pointing to April 2027. Ratified and amended by Law 003/2026.",
+            "source": "https://journal-officiel.ga/22686-003-2026/"
         },
         {
             "country": "United Arab Emirates",
@@ -97,7 +97,7 @@
             "implementation_label": "June 2027",
             "threshold": "Under 15 barred; digital ID / AI age checks",
             "summary": "Minimum age 15 for personal social accounts; robust verification including digital identity and AI-supported methods (no self-declaration). Phase one names X, Facebook, Instagram, Snapchat and TikTok. 12-month transition to June 2027.",
-            "source": "https://www.alusra.gov.ae/en/news/cabinet-children-social-media-access/"
+            "source": "https://www.thenationalnews.com/news/uae/2026/06/19/uae-names-online-platforms-included-in-under-15s-social-media-restrictions/"
         },
         {
             "country": "Azerbaijan",
@@ -118,8 +118,8 @@
             "country": "United States of America",
             "title": "HB 164 adult-site age verification (2024) · HB 161 App Store Accountability Act (2026)",
             "status": "Implemented (HB 164) · Scheduled (HB 161, 1 Jan 2027)",
-            "summary": "HB 164 has required ID-based age verification on adult sites since 1 October 2024 (Pornhub geo-blocked the state instead of complying). HB 161, enacted February 2026, will require app stores to verify age categories and obtain parental consent for minors' downloads from 1 January 2027.",
-            "source": "https://www.troutmanprivacy.com/2026/02/alabama-enacts-app-store-law/"
+            "summary": "HB 164 has required ID-based age verification on adult sites since 1 October 2024 (Pornhub geo-blocked the state instead of complying). HB 161, enacted February 2026, requires app stores to verify age categories and obtain parental consent for minors' downloads from 1 January 2027. CCIA challenged it on 28 October 2026; the case is stayed while rules are drafted, and the Attorney General has said he will not enforce until they take effect, which he expects no earlier than July 2027.",
+            "source": "https://aldailynews.com/judge-grants-stay-in-app-store-age-verification-lawsuit-as-marshall-seeks-public-input-on-developing-rules/"
         },
         {
             "jurisdiction": "United States of America — Arizona",
@@ -145,16 +145,16 @@
             "country": "United States of America",
             "title": "SB 976 Protecting Our Kids from Social Media Addiction Act · AB 1043 Digital Age Assurance Act",
             "status": "Implemented (SB 976 core) · Scheduled (AB 1043, 1 Jan 2027)",
-            "summary": "After the Ninth Circuit's December 2025 ruling, SB 976's parental-consent rules for addictive feeds and default protections operate, with AG age-assurance regulations proposed 14 May 2026 and due by 1 January 2027. AB 1043 (signed October 2025) makes operating systems collect birth dates and send age-bracket signals to apps from 1 January 2027. The earlier AADC (AB 2273) remains partially enjoined.",
-            "source": "https://oag.ca.gov/sb976"
+            "summary": "After the Ninth Circuit's September 2025 ruling, most of SB 976 is in force (only the like-count default was blocked); a district court refused on 5 August 2026 to block the personalised-feed rules against Meta, TikTok and Google, whose appeals are pending. Attorney General age-assurance regulations were proposed on 14 May 2026 and are due by 1 January 2027. AB 1043 (signed October 2025, amended by AB 1856 in 2026) makes operating systems collect ages and send age-bracket signals to apps from 1 January 2027, with devices and apps that predate 2027 given until 1 July 2027. The earlier Age-Appropriate Design Code (AB 2273) is the subject of separate litigation.",
+            "source": "https://reclaimthenet.org/bill/california-sb-976"
         },
         {
             "jurisdiction": "United States of America — Colorado",
             "level": "subnational",
             "country": "United States of America",
             "title": "SB 25-086 (vetoed) · HB 24-1136 youth warnings (enjoined) · SB 26-051 Age Attestation on Computing Devices",
-            "status": "Rejected (veto + injunction) · Scheduled (SB 26-051, 1 Jan 2028)",
-            "summary": "Gov. Polis vetoed social-media regulation bill SB 25-086 in April 2025, and HB 24-1136's youth warning displays were preliminarily enjoined 6 November 2025 (NetChoice v. Weiser). Colorado pivoted to device-level checks: SB 26-051, signed 3 June 2026, requires operating systems to collect age brackets and signal them to apps from 1 January 2028.",
+            "status": "Rejected (veto + injunction) · Scheduled (SB 26-051, 1 Jul 2028)",
+            "summary": "Gov. Polis vetoed social-media regulation bill SB 25-086 in April 2025, and HB 24-1136's youth warning displays were preliminarily enjoined 6 November 2025 (NetChoice v. Weiser). Colorado pivoted to device-level checks: SB 26-051, signed 3 June 2026, requires operating systems to collect age brackets and signal them to apps from 1 July 2028 (by 1 January 2029 for devices already set up).",
             "source": "https://leg.colorado.gov/bills/SB26-051"
         },
         {
@@ -172,17 +172,17 @@
             "country": "United States of America",
             "title": "HB 3 Online Protections for Minors (social media ban under 14 + adult-site age verification)",
             "status": "Implemented — enforceable; litigation ongoing",
-            "summary": "Since 1 January 2025 HB 3 requires age verification on adult sites (Pornhub blocked Florida) and bans under-14 social media accounts with parental consent needed at 14–15. A district court enjoined the social-media provisions in June 2025, but the Eleventh Circuit stayed that injunction on 25 November 2025, letting Florida enforce while CCIA & NetChoice v. Uthmeier proceeds.",
-            "source": "https://www.flsenate.gov/Session/Bill/2024/3"
+            "summary": "Since 1 January 2025 HB 3 has required age verification on adult sites (Pornhub blocked Florida), banned social media accounts for under-14s and required parental consent at 14–15. A district court enjoined the social-media provisions in June 2025; the Eleventh Circuit stayed that injunction in November 2025 and reversed it on 14 October 2026 (CCIA & NetChoice v. Uthmeier). The law is enforceable while the case continues.",
+            "source": "https://netchoice.org/ccia-netchoice-v-moody-2024/"
         },
         {
             "jurisdiction": "United States of America — Georgia",
             "level": "subnational",
             "country": "United States of America",
             "title": "SB 351 (Act 463): adult-site age verification + under-16 social media parental consent",
-            "status": "Implemented (adult sites) · Rejected (social media enjoined)",
-            "summary": "SB 351's age verification for adult sites took effect 1 July 2025 (Pornhub blocked Georgia). Its social-media age-verification and under-16 parental-consent provisions were preliminarily enjoined on 26 June 2025 (NetChoice v. Carr); the Eleventh Circuit heard Georgia's appeal on 10 March 2026 and a ruling is pending.",
-            "source": "https://netchoice.org/netchoice-v-carr-georgia-sb-351/"
+            "status": "Implemented (adult sites) · Social-media injunction vacated on appeal, October 2026",
+            "summary": "SB 351's age verification for adult sites took effect 1 July 2025 (Pornhub blocked Georgia). Its social-media age-verification and under-16 parental-consent provisions were preliminarily enjoined in June 2025 (NetChoice v. Carr), but the Eleventh Circuit vacated that injunction on 15 October 2026. As of 1 December 2026 it remained in place until the court issues its mandate, which NetChoice has asked it to delay while it seeks Supreme Court review.",
+            "source": "https://www.dataprivacyandsecurityinsider.com/2026/12/netchoice-asks-eleventh-circuit-to-keep-georgias-social-media-age-verification-law-on-hold/"
         },
         {
             "jurisdiction": "United States of America — Idaho",
@@ -191,16 +191,16 @@
             "title": "H 498 adult-site age verification (2024) · HB 542 Stop Harms from Addictive Social Media Act (2026)",
             "status": "Implemented — HB 542 in force from 1 July 2026",
             "summary": "H 498 has required age verification on adult sites since July 2024 (Pornhub blocked). HB 542, signed 2 April 2026 and effective 1 July 2026, requires large social platforms to verify all Idaho users' ages, obtain verifiable parental consent for under-16s, and disable addictive features for minors.",
-            "source": "https://web.archive.org/web/20260709181239/https://legislature.idaho.gov/sessioninfo/2026/legislation/H0542/"
+            "source": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0542/"
         },
         {
             "jurisdiction": "United States of America — Indiana",
             "level": "subnational",
             "country": "United States of America",
-            "title": "SB 17 adult-site age verification",
-            "status": "Implemented — enforced since August 2024",
-            "summary": "Requires adult sites to verify users are 18+; effective 1 July 2024 with enforcement resuming 16 August 2024 after the Seventh Circuit stayed a district-court injunction. Pornhub geo-blocked Indiana rather than run ID checks.",
-            "source": "https://avpassociation.com/us-state-age-verification-laws-for-adult-content/"
+            "title": "SB 17 adult-site age verification · HEA 1408 under-16 social media consent (2026)",
+            "status": "Implemented (adult sites) · Scheduled (HEA 1408, 1 Jan 2027)",
+            "summary": "SB 17 requires adult sites to verify users are 18+; effective 1 July 2024, with enforcement resuming 16 August 2024 after the Seventh Circuit stayed a district-court injunction (Pornhub geo-blocked Indiana). HEA 1408, signed in 2026, requires covered social platforms to obtain parental consent before under-16s open accounts from 1 January 2027. NetChoice sued in November 2026 (NetChoice v. Rokita); no injunction has been reported.",
+            "source": "https://fox59.com/news/politics/gov-braun-signs-bill-into-law-creating-social-media-restrictions-for-kids-15-and-under/amp/"
         },
         {
             "jurisdiction": "United States of America — Iowa",
@@ -209,7 +209,7 @@
             "title": "HF 864 adult-site age verification",
             "status": "Implemented — in effect since 1 July 2026",
             "summary": "Signed by Gov. Reynolds in 2026, HF 864 requires sites distributing material harmful to minors to verify users are 18+. Aylo cut access to Pornhub, YouPorn and RedTube in Iowa on 30 June 2026, the eve of the law taking effect.",
-            "source": "https://web.archive.org/web/20260618022442/https://www.thegazette.com/news/state/porn-websites-must-verify-users-age-under-law-signed-by-iowa-gov-reynolds/article_c9b3e1f3-8211-4498-8ac3-5745511170a9.html"
+            "source": "https://www.legis.iowa.gov/docs/publications/LGE/91/attachments/HF864.html?layout=false"
         },
         {
             "jurisdiction": "United States of America — Kansas",
@@ -235,8 +235,8 @@
             "country": "United States of America",
             "title": "Act 440 (2022) adult-site age verification · Act 456 social media (struck down) · HB 570/977 app stores",
             "status": "Implemented (adult sites) · Rejected (social media) · Scheduled (app stores, 1 Jul 2027)",
-            "summary": "Act 440 (HB 142) made Louisiana the first US state to require ID checks for porn sites (1 January 2023); Pornhub complies via LA Wallet — the only state where it did not block — and lost ~80% of traffic. The Secure Online Child Interaction and Age Limitation Act (Act 456/SB 162) was struck down on summary judgment 15 December 2025 (NetChoice v. Murrill; appeal expected). The App Store Accountability Act (HB 570) was replaced by HB 977 in May 2026, resetting app-store age verification to 1 July 2027.",
-            "source": "https://netchoice.org/netchoice-wins-permanent-block-of-louisiana-age-verification-law-protecting-free-speech-and-parental-rights/"
+            "summary": "Act 440 (HB 142) made Louisiana the first US state to require ID checks for porn sites (1 January 2023); Pornhub complies via LA Wallet rather than blocking the state. Act 456 (social media) was struck down on summary judgment in December 2025 (NetChoice v. Murrill); the Fifth Circuit heard the state's appeal on 1 September 2026 and has not ruled, so the injunction stands. HB 977 (May 2026) reset app-store age verification to 1 July 2027.",
+            "source": "https://reclaimthenet.org/bill/louisiana-act-456"
         },
         {
             "jurisdiction": "United States of America — Maryland",
@@ -252,18 +252,18 @@
             "level": "subnational",
             "country": "United States of America",
             "title": "SB 2346 adult-site age verification (2023) · HB 1126 Walker Montgomery Protecting Children Online Act (2024)",
-            "status": "Implemented (both) — HB 1126 under Fifth Circuit review",
-            "summary": "SB 2346 has required age verification on adult sites since July 2023 (Pornhub blocked). HB 1126 requires all-user age verification and parental consent for minors on social platforms; it took effect in July 2025 after the Fifth Circuit stayed an injunction and the Supreme Court declined to intervene in August 2025. Bluesky went dark in Mississippi from 22 August to 8 December 2025, then returned as 18+-only with age checks. The Fifth Circuit re-heard NetChoice v. Fitch on 3 February 2026; a ruling is pending.",
-            "source": "https://www.scotusblog.com/2025/08/supreme-court-allows-mississippi-restrictions-on-childrens-social-media-access-to-remain-in-place/"
+            "status": "Implemented (both) — HB 1126 injunction vacated, November 2026",
+            "summary": "SB 2346 has required age verification on adult sites since July 2023 (Pornhub blocked). HB 1126 requires age verification of users and parental consent for minors on social platforms; it has been enforceable since the Fifth Circuit stayed an injunction in July 2025 and the Supreme Court declined to intervene in August 2025. Bluesky went dark in Mississippi from 22 August to 8 December 2025, then returned as 18+-only with age checks. On 19 November 2026 the Fifth Circuit vacated the second injunction and sent NetChoice v. Fitch back to the district court, without ruling the law constitutional.",
+            "source": "https://grable.law/post/fifth-circuit-netchoice-fitch-mississippi-online-child-safety-injunction/"
         },
         {
             "jurisdiction": "United States of America — Missouri",
             "level": "subnational",
             "country": "United States of America",
-            "title": "Attorney General rule 15 CSR 60-18 (Merchandising Practices Act)",
-            "status": "Implemented — regulation in effect since 30 November 2025",
-            "summary": "The only state to impose adult-site age verification by regulation rather than statute: the AG rule requires site- and device-level age checks with immediate deletion of verification data, at up to $10,000/day in penalties. Pornhub blocked Missouri within hours of the rule taking effect; industry groups question the rule's statutory authority.",
-            "source": "https://www.stlpr.org/government-politics-issues/2025-12-02/foes-of-missouris-age-verification-for-porn-websites-may-face-steep-legal-hurdles"
+            "title": "Attorney General rule 15 CSR 60-18 · HB 1839 adult-site age verification statute (2026)",
+            "status": "Implemented — rule since 30 November 2025; statute since 28 August 2026",
+            "summary": "Missouri first imposed adult-site age verification through an Attorney General rule under the Merchandising Practices Act, effective 30 November 2025; Pornhub blocked the state. Gov. Kehoe signed a statute in July 2026, in effect from 28 August 2026, requiring sites with more than one-third harmful material to verify users are 18+ through a third party that may not keep identifying data, with penalties of up to $10,000 a day.",
+            "source": "https://www.ky3.com/2026/07/10/new-missouri-law-requires-age-verification-pornographic-websites/"
         },
         {
             "jurisdiction": "United States of America — Montana",
@@ -288,9 +288,9 @@
             "level": "subnational",
             "country": "United States of America",
             "title": "SAFE For Kids Act (S7694A) · Safe By Design Act (2026)",
-            "status": "Scheduled — age-assurance rulemaking underway",
-            "summary": "The SAFE For Kids Act requires age assurance and parental consent before minors get addictive feeds or night-time notifications; the AG proposed implementing rules on 15 September 2025 (comments closed 1 December 2025) and the law bites 180 days after final rules — late 2026 at the earliest. The Safe By Design Act, signed 26 May 2026, adds further minor-safety duties from 1 January 2027. No adult-site ID law has been enacted.",
-            "source": "https://ag.ny.gov/resources/individuals/consumer-issues/technology/protecting-children-online"
+            "status": "Scheduled — SAFE For Kids Act takes effect 25 January 2027",
+            "summary": "The SAFE For Kids Act requires age assurance and parental consent before minors get addictive feeds or night-time notifications. The Attorney General and Governor released final rules on 28 July 2026, and the law takes effect on 25 January 2027. The Safe By Design Act, signed 26 May 2026, adds further minor-safety duties. No adult-site ID law has been enacted.",
+            "source": "https://ag.ny.gov/press-release/2026/attorney-general-james-and-governor-hochul-release-final-safe-kids-act-rules"
         },
         {
             "jurisdiction": "United States of America — North Carolina",
@@ -305,19 +305,19 @@
             "jurisdiction": "United States of America — North Dakota",
             "level": "subnational",
             "country": "United States of America",
-            "title": "HB 1561 adult-site age verification (2025) · SB 2380 device/app-store age signals",
-            "status": "Implemented (HB 1561) · Scheduled (SB 2380, 1 Aug 2026)",
-            "summary": "HB 1561 has required adult-site age verification since 1 August 2025 (Pornhub blocked). Companion law SB 2380 goes further from 1 August 2026, requiring device makers and app stores to determine users' ages and transmit age signals so mature content is filtered for minors.",
-            "source": "https://www.aclund.org/en/legislation/senate-bill-2380"
+            "title": "HB 1561 / SB 2380 adult-site age verification (2025)",
+            "status": "Implemented — in effect since 1 August 2025",
+            "summary": "North Dakota has required adult-site age verification since 1 August 2025 under N.D. Century Code 51-07-32, enacted by HB 1561 and SB 2380 (Pornhub blocked). SB 2380 was introduced with device and app-store age-signal duties, but these were removed before passage; the law places the duty on websites only.",
+            "source": "https://www.recordinglaw.com/us-laws/age-verification-laws/north-dakota-age-verification-law/"
         },
         {
             "jurisdiction": "United States of America — Ohio",
             "level": "subnational",
             "country": "United States of America",
             "title": "HB 96 adult-site age verification (2025) · Parental Notification by Social Media Operators Act (2023)",
-            "status": "Implemented — social-media consent law revived on appeal, June 2026",
-            "summary": "HB 96's age-verification duty for adult sites took effect 30 September 2025, though Aylo argues its sites fall outside the law's 'interactive computer service' carve-out and has not blocked Ohio. The 2023 parental-consent law for under-16 social accounts, permanently enjoined in April 2025, was revived on 18 June 2026 when the Sixth Circuit reversed and ordered judgment for the state (NetChoice v. Yost), holding NetChoice lacked standing and the law survives scrutiny.",
-            "source": "https://courthousenews.com/sixth-circuit-revives-ohios-parental-consent-law-for-kids-social-media/"
+            "status": "Implemented (adult sites) · Social-media consent law upheld on appeal but not yet enforceable",
+            "summary": "HB 96's age-verification duty for adult sites took effect 30 September 2025, though Aylo argues its sites fall outside the law and has not blocked Ohio. The 2023 parental-consent law for under-16 social accounts, permanently enjoined in April 2025, was upheld by the Sixth Circuit on 18 June 2026 (NetChoice v. Yost), but the court stayed its mandate while NetChoice seeks Supreme Court review, so it remains blocked.",
+            "source": "https://reclaimthenet.org/bill/ohio-social-media-parental-notification-act"
         },
         {
             "jurisdiction": "United States of America — Oklahoma",
@@ -332,9 +332,9 @@
             "jurisdiction": "United States of America — South Carolina",
             "level": "subnational",
             "country": "United States of America",
-            "title": "H 3424 adult-site age verification (2024) · H 3431 Social Media Regulation Act (2026)",
+            "title": "H 3424 adult-site age verification (2024) · H 3431 Social Media Regulation Act / age-appropriate design code (2026)",
             "status": "Implemented (both) — H 3431 challenged, no injunction",
-            "summary": "H 3424 has required adult-site age verification since 1 January 2025 (Pornhub blocked). The Social Media Regulation Act (H 3431), effective 5 February 2026, requires commercially reasonable age verification of account holders from 1 March 2026 and parental consent for minors, alongside design-code duties. NetChoice sued on 9 February 2026 but no injunction has been entered.",
+            "summary": "H 3424 has required adult-site age verification since 1 January 2025 (Pornhub blocked). H 3431 (Act 96), in force since 5 February 2026, imposes design-code duties on online services for minors, including protective defaults and parental tools; it does not itself require age verification of account holders or parental consent. NetChoice sued on 9 February 2026 (NetChoice v. Wilson); no ruling has been reported.",
             "source": "https://www.scstatehouse.gov/sess126_2025-2026/bills/3431.htm"
         },
         {
@@ -351,9 +351,9 @@
             "level": "subnational",
             "country": "United States of America",
             "title": "Protect Tennessee Minors Act (SB 1792) · Protecting Children from Social Media Act (HB 1891)",
-            "status": "Implemented (both) — Sixth Circuit appeal pending",
-            "summary": "Both laws took effect 1 January 2025: SB 1792 requires adult-site age verification (Pornhub blocked Tennessee), and HB 1891 requires social platforms to verify ages and get parental consent for minors. A preliminary injunction against the social-media law was denied in June 2025 (NetChoice v. Skrmetti); the Sixth Circuit heard the appeal on 4 February 2026.",
-            "source": "https://netchoice.org/netchoice-v-skrmetti-tennessee/"
+            "status": "Implemented (both) — social-media challenge back in district court",
+            "summary": "Both laws took effect 1 January 2025: SB 1792 requires adult-site age verification (Pornhub blocked Tennessee), and HB 1891 requires social platforms to verify ages and get parental consent for minors. On 28 August 2026 the Sixth Circuit vacated the June 2025 denial of a preliminary injunction against HB 1891 (NetChoice v. Skrmetti) and sent the motion back to the district court. It did not block the law, and no ruling on remand has been found.",
+            "source": "https://caselaw.findlaw.com/court/us-6th-circuit/359266.html"
         },
         {
             "jurisdiction": "United States of America — Texas",
@@ -361,7 +361,7 @@
             "country": "United States of America",
             "title": "HB 1181 adult-site age verification · SB 2420 App Store Accountability Act · HB 18 SCOPE Act",
             "status": "Implemented (HB 1181, SB 2420) · SCOPE Act partly enjoined",
-            "summary": "HB 1181's ID checks for porn sites were upheld by the US Supreme Court in FSC v. Paxton (27 June 2025), the landmark ruling that triggered the national wave; Pornhub has blocked Texas since March 2024. SB 2420 makes Apple and Google verify age categories and parental consent for app downloads: enjoined in December 2025, revived by a Fifth Circuit stay in May 2026, and left in force by the Supreme Court on 6 July 2026 pending an expedited August merits hearing. Parts of the SCOPE Act's monitoring-and-filtering duties remain enjoined on appeal.",
+            "summary": "HB 1181's ID checks for porn sites were upheld by the US Supreme Court in FSC v. Paxton (27 June 2025); Pornhub has blocked Texas since March 2024. SB 2420 makes app stores verify age categories and obtain parental consent for minors' downloads: enjoined in December 2025, it has been enforceable since the Fifth Circuit stayed the injunction in June 2026, and the Supreme Court refused to lift that stay on 6 July 2026. The Fifth Circuit heard the appeal on 4 August 2026 and has not ruled. Parts of the SCOPE Act's monitoring-and-filtering duties remain enjoined on appeal.",
             "source": "https://www.scotusblog.com/2026/07/supreme-court-allows-texas-to-enforce-law-requiring-age-verification-and-parental-consent-on-app/"
         },
         {
@@ -379,8 +379,8 @@
             "country": "United States of America",
             "title": "H.121 (vetoed 2024) · Age-Appropriate Design Code Act (Act 63, 2025)",
             "status": "Rejected (veto) · Scheduled (design code, 1 Jan 2027)",
-            "summary": "Gov. Scott vetoed the 2024 data-privacy/kids-code bill H.121. The stand-alone Age-Appropriate Design Code Act signed June 2025 imposes minor-safety design duties (age estimation, not ID verification) from 1 January 2027. No adult-site age-verification law has been enacted.",
-            "source": "https://www.loeb.com/en/insights/publications/2026/06/childrens-online-privacy-2026-state-app-store-design-code-and-social-media-laws"
+            "summary": "Gov. Scott vetoed the 2024 data-privacy/kids-code bill H.121. The stand-alone Age-Appropriate Design Code Act (Act 63), signed June 2025, imposes minor-safety design duties (age assurance, not mandatory ID) from 1 January 2027. NetChoice sued on 24 November 2026 and moved on 15 December for a preliminary injunction; no ruling has been reported. No adult-site age-verification law has been enacted.",
+            "source": "https://reclaimthenet.org/bill/vermont-age-appropriate-design-code"
         },
         {
             "jurisdiction": "United States of America — Virginia",
@@ -422,9 +422,9 @@
             "jurisdiction": "United States of America — 16 remaining states",
             "level": "subnational",
             "country": "United States of America",
-            "title": "No age-verification law enacted (Alaska, Delaware, Hawaii, Illinois, Maine, Massachusetts, Michigan, Minnesota, Nevada, New Hampshire, New Jersey, New Mexico, Oregon, Pennsylvania, Rhode Island, Washington)",
+            "title": "No age-verification law identified (Alaska, Delaware, Hawaii, Maine, Michigan, Nevada, New Hampshire, New Jersey, New Mexico, Oregon, Pennsylvania, Rhode Island, Washington)",
             "status": "No law — proposals only in several states",
-            "summary": "As of July 2026 these states have no adult-site, social-media or app-store age-verification mandate in force or scheduled. Bills are pending in several — e.g. Michigan's HB 4938 (with a controversial VPN-blocking clause) sits in committee and Minnesota's HF 1875 remains unpassed — while the rest have seen proposals fail or none advance.",
+            "summary": "As of December 2026 no adult-site, social-media age or app-store age-verification mandate has been identified in these states. Illinois, Massachusetts and Minnesota, listed here earlier, passed social-media laws in 2026.",
             "source": "https://avpassociation.com/us-state-age-verification-laws-for-adult-content/"
         },
         {
@@ -432,18 +432,18 @@
             "level": "national",
             "country": "Canada",
             "title": "Bill C-34 Safe Social Media Act",
-            "status": "Introduced — not yet enacted",
-            "summary": "Would require platforms to prohibit accounts for under-16s, with possible exemptions if strong child-safety safeguards are demonstrated. Introduced June 2026; still needs parliamentary approval.",
-            "source": "https://www.reuters.com/legal/litigation/canada-introduces-legislation-ban-social-media-children-under-16-2026-06-10/"
+            "status": "Passed second reading 29 October 2026 — in House of Commons committee",
+            "summary": "Bill C-34 would require designated social media services to stop under-16s from holding accounts, with possible exemptions if strong child-safety safeguards are demonstrated. Introduced on 10 June 2026, it passed second reading on 29 October and was before the Canadian Heritage committee in December 2026. It still needs to clear the Commons and the Senate.",
+            "source": "https://www.parl.ca/legisinfo/en/bill/45-1/c-34"
         },
         {
             "jurisdiction": "Spain",
             "level": "national",
             "country": "Spain",
             "title": "Under-16 social media access + mandatory age verification",
-            "status": "Proposed / drafting",
-            "summary": "Government plans to ban under-16 access and force platforms to implement mandatory age-verification systems as part of a broader child online-safety agenda.",
-            "source": "https://www.bbc.com/news/articles/c5y2nddvmryo"
+            "status": "Lapsed — Cortes dissolved in October 2026 before the bill passed",
+            "summary": "A government bill on the protection of minors in digital environments would have raised the minimum age for social media to 16. It was still at committee drafting stage in Congress when the Cortes were dissolved ahead of the 29 November 2026 general election, so it did not become law. A new parliament would have to take it up again.",
+            "source": "https://www.lagacetadesalamanca.es/nacional/leyes-sociales-gobierno-decaen-adelanto-electoral-violencia-20261005093010-nt.html"
         },
         {
             "jurisdiction": "Denmark",
@@ -467,10 +467,10 @@
             "jurisdiction": "Portugal",
             "level": "national",
             "country": "Portugal",
-            "title": "Under-13 ban; parental consent 13–15 via Digital Mobile Key",
-            "status": "Parliamentary process (not fully in force)",
-            "summary": "Assembly approved a framework banning under-13 accounts and requiring verified parental consent for 13–15s via Digital Mobile Key, with large fines for non-compliance; final steps still tracked as pending full implementation.",
-            "source": "https://www.reuters.com/world/europe/portugal-approves-restrictions-social-media-access-children-2026-02-12/"
+            "title": "Under-16 limits: under-13 ban, parental consent at 13–15 via Digital Mobile Key",
+            "status": "Approved at first reading February 2026 — final vote put on hold by EU standstill",
+            "summary": "Parliament approved the bill at first reading on 12 February 2026. It would bar under-13s from social media and require verified parental consent for 13 to 15-year-olds. It is still in committee: in December 2026 it was reported that the European Commission had imposed a 12-month standstill because of the proposed EU KIDS Act, so the final vote expected in early 2027 is delayed.",
+            "source": "https://www.cmjornal.pt/politica/detalhe/psd-lamenta-adiamento-da-regulacao-do-acesso-de-criancas-as-redes-sociais-por-decisao-europeia"
         },
         {
             "jurisdiction": "Vietnam",
@@ -495,7 +495,7 @@
             "level": "national",
             "country": "United Kingdom of Great Britain and Northern Ireland",
             "title": "Under-16 social media account ban (regulations laid December 2026)",
-            "status": "Regulations laid in Parliament 8 December 2026 — planned start 26 May 2027",
+            "status": "Draft regulations laid in Parliament 8 December 2026 — planned start 26 May 2027",
             "summary": "Regulations laid in Parliament on 8 December 2026 would raise the age for social media accounts to 16 from 26 May 2027, with services in scope required to use highly effective age checks. The government expects YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Threads, Twitch, Discord and Pinterest to be covered; Ofcom is to publish the list of large services in scope by 7 May 2027. The test is functional: platforms where users view other users' content and that have an infinite feed, or persuasive features such as displayed likes, time-limited content or recommender algorithms alongside a prominent ability to interact. Educational and health platforms, music streaming and messaging apps stay open to under-16s. Ofcom can fine companies up to £18 million or 10% of qualifying worldwide revenue. Further regulations on stranger contact, livestreaming and overnight curfews for 16- and 17-year-olds are due in May 2027.",
             "source": "https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027"
         },
@@ -516,6 +516,33 @@
             "status": "Bill submitted 18 December 2026 — target start 1 July 2027",
             "summary": "The government announced on 18 December 2026 that it was submitting a bill banning under-16s from social media, and from video games and digital messaging services deemed harmful. The age limit would apply until 1 January of the year a child turns 16, and the government aims for the law to enter into force on 1 July 2027. Platforms would have to put age-verification systems in place, and ministers said they expect effective solutions from day one.",
             "source": "https://www.thelocal.no/20261219/norway-aims-to-introduce-16-year-age-limit-for-social-media-next-year"
+        },
+        {
+            "jurisdiction": "United States of America — Illinois",
+            "level": "subnational",
+            "country": "United States of America",
+            "title": "HB 5511 Children's Social Media Safety Act",
+            "status": "Scheduled (2028)",
+            "summary": "Signed on 31 July 2026, HB 5511 requires social platforms to confirm users' ages through the device operating system and apply stricter settings to minors, including limits on feeds and night-time notifications. It takes effect in 2028.",
+            "source": "https://capitolnewsillinois.com/news/pritzker-signs-law-regulating-how-social-media-platforms-interact-with-children/"
+        },
+        {
+            "jurisdiction": "United States of America — Massachusetts",
+            "level": "subnational",
+            "country": "United States of America",
+            "title": "S.3315 social media protections for young people (2026)",
+            "status": "Scheduled (1 Jan 2028)",
+            "summary": "Signed on 17 December 2026, the law bars under-14s from holding accounts on social media apps with addictive features and requires protective defaults for minors from 1 January 2028. Reporting indicates new users attest their age and adults are not required to show ID.",
+            "source": "https://www.massdailynews.com/2026/12/17/healey-signs-massachusetts-school-phone-ban-social-media-law"
+        },
+        {
+            "jurisdiction": "United States of America — Minnesota",
+            "level": "subnational",
+            "country": "United States of America",
+            "title": "HF 4138 social media age estimation (2026)",
+            "status": "Scheduled (1 Jul 2027)",
+            "summary": "Signed on 26 May 2026, HF 4138 requires covered social platforms to estimate account holders' ages and obtain verifiable parental consent for under-16s, who get accounts without features such as profile-based feeds, push notifications and autoplay. It takes effect on 1 July 2027.",
+            "source": "https://reclaimthenet.org/bill/minnesota-hf-4138-addictive-social-media"
         }
     ]
 }

@@ -5,8 +5,15 @@
     <link>https://censorship.my/country/united-kingdom-of-great-britain-and-northern-ireland/</link>
     <description>Every addition, removal and revision to the tracked restrictions in United Kingdom of Great Britain and Northern Ireland, straight from the dataset's history.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 17:52:54 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:04:32 +0000</lastBuildDate>
     <atom:link href="https://censorship.my/feed/united-kingdom-of-great-britain-and-northern-ireland.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Apply the second round of audit corrections</title>
+      <link>https://censorship.my/changes#51d6a5c2a1</link>
+      <guid isPermaLink="false">51d6a5c2a1cce7894f46163d7124935bbb9a0a1a</guid>
+      <pubDate>Wed, 23 Dec 2026 18:04:32 +0000</pubDate>
+      <description>&lt;p&gt;8 changed.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Revised&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;CGTN — United Kingdom (partial): notes&lt;/li&gt;&lt;li&gt;Discord — United Kingdom (age): date, notes, source&lt;/li&gt;&lt;li&gt;Reddit — United Kingdom (age): source&lt;/li&gt;&lt;li&gt;Spotify — United Kingdom (age): date, notes, source&lt;/li&gt;&lt;li&gt;Substack — United Kingdom (age): date, notes&lt;/li&gt;&lt;li&gt;Tumblr — United Kingdom (age): date, notes, source&lt;/li&gt;&lt;li&gt;Age verification — United Kingdom of Great Britain and Northern Ireland (Online Safety Act age assurance): notes, source&lt;/li&gt;&lt;li&gt;Age verification — United Kingdom of Great Britain and Northern Ireland (Under-16 social media account ban (regulations laid December 2026)): date&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Add Utah's SB 73 and the UK circumvention duty to the VPN tracker</title>
       <link>https://censorship.my/changes#2a10e9c99c</link>

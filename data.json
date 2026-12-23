@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-21T02:04:07+00:00",
+  "generated_utc": "2026-12-23T18:14:48+00:00",
   "title": "Global Censorship Tracker",
   "site": "https://censorship.my",
   "repository": "https://github.com/vimal7890/Censorship-Tracker",
@@ -20,7 +20,7 @@
     "status": "Derived: scheduled | enforced | in_force | reported.",
     "evidence": "Derived: dedicated | country-default | uncorroborated."
   },
-  "count": 454,
+  "count": 447,
   "entries": [
     {
       "platform": "Al Jazeera",
@@ -31,9 +31,9 @@
       "since_iso": "2017-05-01",
       "type": "complete",
       "notes": "Blocked in May 2017 during the Gulf diplomatic rift. Despite the 2021 Al-Ula Declaration restoring regional diplomatic ties, digital access to Al Jazeera remains restricted.",
-      "source": "",
+      "source": "https://hurriyetdailynews.com/bahrain-egypt-block-al-jazeera-websites-amid-qatar-dispute-113541",
       "status": "reported",
-      "evidence": "uncorroborated"
+      "evidence": "dedicated"
     },
     {
       "platform": "Al Jazeera",
@@ -44,9 +44,9 @@
       "since_iso": "",
       "type": "complete",
       "notes": "",
-      "source": "https://en.wikipedia.org/wiki/Internet_censorship_in_China",
+      "source": "https://en.greatfire.org/aljazeera.net/english",
       "status": "reported",
-      "evidence": "country-default"
+      "evidence": "dedicated"
     },
     {
       "platform": "Al Jazeera",
@@ -82,10 +82,10 @@
       "since": "May 2024",
       "since_iso": "2024-05-01",
       "type": "complete",
-      "notes": "In May 2024, Israel passed emergency legislation permitting the government to shut down Al Jazeera's local offices, confiscate equipment, and block access to its broadcasts and websites.",
-      "source": "",
+      "notes": "Israel shut down Al Jazeera's operations in May 2024 under a law allowing foreign broadcasters deemed a security threat to be closed; the law was extended in December 2025 to the end of 2027. The government has renewed the ban in 90-day periods, and since 2026 it has covered access to Al Jazeera's websites and digital platforms. The latest renewal was approved by a Tel Aviv court in late October 2026.",
+      "source": "https://www.aljazeera.com/news/2026/11/2/al-jazeera-condemns-israeli-ban-extension-calls-for-its-immediate-lifting",
       "status": "reported",
-      "evidence": "uncorroborated"
+      "evidence": "dedicated"
     },
     {
       "platform": "Al Jazeera",
@@ -120,11 +120,11 @@
       "subnational": false,
       "since": "May 2017",
       "since_iso": "2017-05-01",
-      "type": "complete",
-      "notes": "Access to Al Jazeera's websites was blocked and its operating licence revoked in May 2017. Despite the 2021 Al-Ula agreement restoring diplomatic relations, digital and broadcast restrictions in the Kingdom remain largely in place.",
-      "source": "",
+      "type": "partial",
+      "notes": "Saudi Arabia blocked Al Jazeera's websites and revoked its operating licence in 2017. Freedom House's 2024 report said users still received an error message, but OONI network measurements from July 2025 to December 2026 show aljazeera.net loading. No formal announcement lifting the restrictions has been found.",
+      "source": "https://freedomhouse.org/country/saudi-arabia/freedom-net/2024",
       "status": "reported",
-      "evidence": "uncorroborated"
+      "evidence": "dedicated"
     },
     {
       "platform": "Al Jazeera",
@@ -140,19 +140,6 @@
       "evidence": "country-default"
     },
     {
-      "platform": "Al Jazeera",
-      "country": "United Arab Emirates",
-      "iso": "AE",
-      "subnational": false,
-      "since": "May 2017",
-      "since_iso": "2017-05-01",
-      "type": "partial",
-      "notes": "Blocked in May 2017 during the Gulf diplomatic dispute. Freedom House (Freedom on the Net 2024) and regional media monitoring confirm that the United Arab Emirates unblocked Al Jazeera's main websites (aljazeera.com and aljazeera.net) in early 2023 following post-Al-Ula normalization, though television broadcast licensing and local bureau operations remain subject to state regulation.",
-      "source": "https://freedomhouse.org/country/united-arab-emirates/freedom-net/2024",
-      "status": "reported",
-      "evidence": "dedicated"
-    },
-    {
       "platform": "Associated Press",
       "country": "Eritrea",
       "iso": "ER",
@@ -160,10 +147,10 @@
       "since": "Ongoing",
       "since_iso": "",
       "type": "complete",
-      "notes": "The government blocks almost all independent and foreign news sites in one of the worlds most censored media environments.",
-      "source": "",
+      "notes": "Eritrea has no independent media and online access to news is very limited, according to Reporters Without Borders. A network-level block of this particular news site has not been established.",
+      "source": "https://rsf.org/en/country/eritrea",
       "status": "reported",
-      "evidence": "country-default"
+      "evidence": "dedicated"
     },
     {
       "platform": "Associated Press",
@@ -193,19 +180,6 @@
     },
     {
       "platform": "Associated Press",
-      "country": "Russia",
-      "iso": "RU",
-      "subnational": false,
-      "since": "Ongoing",
-      "since_iso": "",
-      "type": "complete",
-      "notes": "Intermittently and systematically blocked as part of a broader crackdown on foreign and independent media following the invasion of Ukraine.",
-      "source": "",
-      "status": "reported",
-      "evidence": "uncorroborated"
-    },
-    {
-      "platform": "Associated Press",
       "country": "Turkmenistan",
       "iso": "TM",
       "subnational": false,
@@ -232,14 +206,27 @@
     },
     {
       "platform": "BBC News",
+      "country": "Belarus",
+      "iso": "BY",
+      "subnational": false,
+      "since": "April 2026",
+      "since_iso": "2026-04-01",
+      "type": "partial",
+      "notes": "Belarus added bbc.com to its list of extremist materials in March 2026, apparently aimed at BBC News Russian but covering the whole domain. OONI measurements show bbc.com failing on many connections from April 2026, about three in four in December. bbc.co.uk remains reachable.",
+      "source": "https://en.belsat.eu/92373396/belarus-declares-bbc-website-extremist-blacklists-entire-domain",
+      "status": "reported",
+      "evidence": "dedicated"
+    },
+    {
+      "platform": "BBC News",
       "country": "People's Republic of China",
       "iso": "CN",
       "subnational": false,
-      "since": "2021",
-      "since_iso": "2021-01-01",
+      "since": "October 2014",
+      "since_iso": "2014-10-01",
       "type": "complete",
-      "notes": "The BBC website has been blocked in People's Republic of China for years. In 2021, the Chinese government formally banned BBC World News television channel.",
-      "source": "https://www.cnn.com/2021/02/11/media/bbc-news-banned-china/index.html",
+      "notes": "China blocked the BBC's English-language website in October 2014, during the Hong Kong protests; the Chinese-language site had been blocked for most of the time since 1999. In February 2021 the authorities also banned the BBC World News television channel.",
+      "source": "https://rte.ie/news/2014/1015/652534-bbc-china",
       "status": "reported",
       "evidence": "dedicated"
     },
@@ -300,26 +287,26 @@
       "country": "Vietnam",
       "iso": "VN",
       "subnational": false,
-      "since": "Ongoing",
+      "since": "Longstanding",
       "since_iso": "",
       "type": "partial",
-      "notes": "The Vietnamese government has historically implemented blocks on the BBC’s websites (particularly its Vietnamese-language service).",
-      "source": "",
+      "notes": "Vietnam has long blocked the BBC's Vietnamese-language service. A Sinar Project (iMAP) study of network measurements found the BBC still inaccessible on several providers in mid-2024, and OONI tests in late 2026 continue to show frequent interference with bbc.com, though not on every connection.",
+      "source": "https://imap.sinarproject.org/reports/2024/imap-vietnam-2024-internet-censorship-report/imap-vietnam-2024-internet-censorship-report.pdf/@@download/file/iMAP%20Vietnam%202024%20Internet%20Censorship%20Report.pdf",
       "status": "reported",
-      "evidence": "uncorroborated"
+      "evidence": "dedicated"
     },
     {
       "platform": "Bluesky",
       "country": "People's Republic of China",
       "iso": "CN",
       "subnational": false,
-      "since": "Never allowed to operate",
-      "since_iso": "",
+      "since": "June 2024",
+      "since_iso": "2024-06-01",
       "type": "complete",
-      "notes": "",
-      "source": "https://en.wikipedia.org/wiki/Internet_censorship_in_China",
+      "notes": "The Great Firewall has blocked bsky.app since 2024. The GFWeb measurement project dates the block to 15 June 2024, although GreatFire recorded interference from March 2024.",
+      "source": "https://gigazine.net/gsc_news/en/20240925-gfweb-measuring-china-web-censorship",
       "status": "reported",
-      "evidence": "country-default"
+      "evidence": "dedicated"
     },
     {
       "platform": "Bluesky",
@@ -336,26 +323,13 @@
     },
     {
       "platform": "Bluesky",
-      "country": "Islamic Republic of Iran",
-      "iso": "IR",
-      "subnational": false,
-      "since": "Never allowed to operate",
-      "since_iso": "",
-      "type": "complete",
-      "notes": "",
-      "source": "https://en.wikipedia.org/wiki/Internet_censorship_in_Iran",
-      "status": "reported",
-      "evidence": "country-default"
-    },
-    {
-      "platform": "Bluesky",
       "country": "Mississippi",
       "iso": "US",
       "subnational": true,
       "since": "22/08/2025",
       "since_iso": "2025-08-22",
       "type": "age",
-      "notes": "Mississippi's HB 1126 requires social platforms to age-verify every user and obtain parental consent for minors. Bluesky pulled out of Mississippi entirely on 22 August 2025 rather than comply, then returned on 8 December 2025 as an 18+-only service in the state — adults must pass an age check and under-18s remain barred. Larger platforms had not implemented the checks while a Fifth Circuit appeal (NetChoice v. Fitch) remains pending.",
+      "notes": "Mississippi's HB 1126 requires social platforms to age-verify users and obtain parental consent for minors. Bluesky blocked access in the state on 22 August 2025, then returned on 8 December 2025 as an 18+-only service with age checks for adults. On 19 November 2026 the Fifth Circuit vacated the injunction that had shielded nine NetChoice member platforms and sent the case back to the lower court; it did not decide whether the law is constitutional.",
       "source": "https://www.mississippifreepress.org/bluesky-is-back-for-mississippi-adults-but-larger-social-giants-still-havent-implemented-required-age-checks/",
       "status": "reported",
       "evidence": "dedicated"
@@ -372,6 +346,19 @@
       "source": "https://en.wikipedia.org/wiki/Internet_in_North_Korea",
       "status": "reported",
       "evidence": "country-default"
+    },
+    {
+      "platform": "Bluesky",
+      "country": "Russia",
+      "iso": "RU",
+      "subnational": false,
+      "since": "April 2026",
+      "since_iso": "2026-04-01",
+      "type": "complete",
+      "notes": "Russia added Bluesky to its register of banned websites on 11 April 2026 and OONI measurements show it blocked from that date. An unblocking order was reported two days later, but the block has remained in place on many networks. The authorities have not explained the measure.",
+      "source": "https://explorer.ooni.org/findings/2026-russia-blocked-bluesky",
+      "status": "enforced",
+      "evidence": "dedicated"
     },
     {
       "platform": "Bluesky",
@@ -433,7 +420,7 @@
       "since": "February 2021",
       "since_iso": "2021-02-01",
       "type": "partial",
-      "notes": "Ofcom revoked CGTN's United Kingdom broadcast licence on 4 February 2021, finding that licence-holder Star China Media had no editorial responsibility for the channel's output, and it refused to transfer the licence to China Global Television Network Corporation because that body is ultimately controlled by the Chinese Communist Party — which United Kingdom broadcasting law does not permit.",
+      "notes": "Ofcom revoked CGTN's United Kingdom broadcast licence on 4 February 2021, finding that licence-holder Star China Media had no editorial responsibility for the channel's output, and refused to transfer the licence to China Global Television Network Corporation because that body is ultimately controlled by the Chinese Communist Party. CGTN then obtained French authorisation, which under the European Convention on Transfrontier Television allows it to be received in the UK. As of August 2021 no major UK television provider had agreed to carry it; its website is not blocked.",
       "source": "https://www.ofcom.org.uk/tv-radio-and-on-demand/broadcast-standards/ofcom-revokes-cgtn-licence-to-broadcast-in-uk",
       "status": "in_force",
       "evidence": "dedicated"
@@ -498,22 +485,9 @@
       "since": "2023",
       "since_iso": "2023-01-01",
       "type": "complete",
-      "notes": "Blocked by the government.",
+      "notes": "OpenAI does not list Iran among its supported countries and territories, so ChatGPT is not officially available there. OONI tests in late 2026 showed chatgpt.com reachable at network level.",
       "source": "https://help.openai.com/en/articles/7947663-chatgpt-supported-countries",
       "status": "in_force",
-      "evidence": "dedicated"
-    },
-    {
-      "platform": "ChatGPT",
-      "country": "Italy",
-      "iso": "IT",
-      "subnational": false,
-      "since": "March 2023",
-      "since_iso": "2023-03-01",
-      "type": "partial",
-      "notes": "Briefly blocked by the Italian data protection authority (Garante) over GDPR concerns, but reinstated in April 2023 after compliance changes.",
-      "source": "https://www.bbc.com/news/technology-65431914",
-      "status": "reported",
       "evidence": "dedicated"
     },
     {
@@ -537,7 +511,7 @@
       "since": "2023",
       "since_iso": "2023-01-01",
       "type": "complete",
-      "notes": "Blocked by the government.",
+      "notes": "OpenAI does not offer its services in Russia: the country is absent from OpenAI's list of supported countries and territories. The restriction is the company's own; OONI measurements in late 2026 do not show the ChatGPT website being blocked at network level.",
       "source": "https://help.openai.com/en/articles/7947663-chatgpt-supported-countries",
       "status": "in_force",
       "evidence": "dedicated"
@@ -550,7 +524,7 @@
       "since": "2023",
       "since_iso": "2023-01-01",
       "type": "complete",
-      "notes": "OpenAI blocks access to users in Syria to comply with US sanctions.",
+      "notes": "Syria is not on OpenAI's list of supported countries, so ChatGPT and the API are not offered there. This remains the case as of December 2026, despite the lifting of the main US sanctions on Syria in 2025.",
       "source": "https://help.openai.com/en/articles/7947663-chatgpt-supported-countries",
       "status": "in_force",
       "evidence": "dedicated"
@@ -563,7 +537,7 @@
       "since": "17/03/2026",
       "since_iso": "2026-03-17",
       "type": "age",
-      "notes": "Brazil's Digital Statute of Children and Adolescents (ECA Digital, Law 15,211/2025) took effect on 17 March 2026. Social media accounts for users under 16 must be linked to a legal guardian, and platforms must use reliable age verification — self-declaration alone is not allowed.",
+      "notes": "Brazil's Digital Statute of Children and Adolescents (ECA Digital, Law 15,211/2025) took effect on 17 March 2026. Social media accounts of users aged 16 or under must be linked to a legal guardian, and self-declaration alone is not accepted as age verification. The data protection authority (ANPD) published its final age-assurance guidance in December 2026 and says enforcement inspections under that stage begin on 18 March 2027.",
       "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15211.htm",
       "status": "in_force",
       "evidence": "dedicated"
@@ -576,8 +550,8 @@
       "since": "17/08/2026",
       "since_iso": "2026-08-17",
       "type": "partial",
-      "notes": "Brazil's National Data Protection Authority (ANPD) ordered Discord on 12 August 2026 to suspend its live video features within three business days, after an investigation prompted by the death of a 13-year-old girl during an online broadcast. Discord complied on 17 August 2026, switching off Go Live screen sharing and camera video inside servers and calls; text chat and voice calls remain available. The suspension stands until ANPD accepts the platform's child-safety safeguards — Discord has asked the agency to withdraw the order.",
-      "source": "https://reclaimthenet.org/brazil-regulator-bans-discord-live-video-features",
+      "notes": "Discord switched off live video in Brazil on 17 August 2026 after the National Data Protection Authority (ANPD) ordered it suspended. On 3 December 2026 a federal court allowed live streams to resume for users verified as adults; under-18s and accounts of unconfirmed age remain excluded. It is not confirmed whether Discord has yet switched the feature back on.",
+      "source": "https://www.cnnbrasil.com.br/politica/justica-libera-lives-no-discord-para-maiores-de-18-anos/",
       "status": "reported",
       "evidence": "dedicated"
     },
@@ -593,19 +567,6 @@
       "source": "https://en.wikipedia.org/wiki/Internet_censorship_in_China",
       "status": "reported",
       "evidence": "country-default"
-    },
-    {
-      "platform": "Discord",
-      "country": "Egypt",
-      "iso": "EG",
-      "subnational": false,
-      "since": "2022",
-      "since_iso": "2022-01-01",
-      "type": "partial",
-      "notes": "Discord access in Egypt appears intermittent: users and network measurements recorded a nationwide disruption on 11-12 January 2026 across major ISPs (including WE and Vodafone), where both discord.com and gateway.discord.gg stalled during TLS setup — indicating targeted filtering; service later resumed.",
-      "source": "https://manassa.news/en/stories/29786",
-      "status": "reported",
-      "evidence": "dedicated"
     },
     {
       "platform": "Discord",
@@ -625,11 +586,11 @@
       "country": "Gabon",
       "iso": "GA",
       "subnational": false,
-      "since": "February 2027",
-      "since_iso": "2027-02-01",
+      "since": "April 2027",
+      "since_iso": "2027-04-01",
       "type": "age",
-      "notes": "Gabon's Ordinance No. 0011/PR/2026 (signed 26 February 2026; published 8 April 2026) sets a digital age of majority of 16 and requires parental consent for under-16 social media access. Platforms must verify users with more than an age or ID check alone — name, address and Personal Identification Number (NIP) — ending online anonymity. Operators have a 12-month transition period, with full compliance expected by February 2027.",
-      "source": "https://www.biometricupdate.com/202604/gabon-institutes-social-media-age-verification-for-under-16s",
+      "notes": "Gabon's Ordinance No. 0011/PR/2026, ratified and amended by Law No. 003/2026 of 5 October 2026, sets a digital age of majority of 16. The text bars under-16s from creating social media accounts, although another article allows restricted features with formal parental consent, and users must identify themselves with their name, address, phone number and, where applicable, Personal Identification Number. Platforms have 12 months from publication to introduce age checks at sign-up, which points to April 2027 on the ordinance's publication date.",
+      "source": "https://journal-officiel.ga/22686-003-2026/",
       "status": "scheduled",
       "evidence": "dedicated"
     },
@@ -641,7 +602,7 @@
       "since": "Unknown",
       "since_iso": "",
       "type": "complete",
-      "notes": "Blocked by government firewalls, particularly affecting voice and video calls.",
+      "notes": "Discord is on Iran's filtering blacklist and OONI tests in late 2026 found discord.com largely blocked.",
       "source": "https://en.wikipedia.org/wiki/Internet_censorship_in_Iran",
       "status": "reported",
       "evidence": "country-default"
@@ -680,7 +641,7 @@
       "since": "October 2024",
       "since_iso": "2024-10-01",
       "type": "complete",
-      "notes": "An Ankara court blocked Discord in October 2024 over child-safety concerns. As of June 2026 it remains blocked — ministers say Discord has met compliance criteria, but a fresh court ruling is required to restore access.",
+      "notes": "An Ankara court blocked Discord in October 2024 over child-safety concerns. Ministers said in mid-2026 that Discord had met the compliance criteria but that a fresh court ruling was needed to restore access. OONI measurements from late November to December 2026 show the site still blocked.",
       "source": "https://www.turkiyetoday.com/business/turkiye-to-restore-discord-access-soon-minister-says-3221382",
       "status": "reported",
       "evidence": "dedicated"
@@ -694,17 +655,17 @@
       "since_iso": "",
       "type": "complete",
       "notes": "",
-      "source": "https://en.wikipedia.org/wiki/Internet_in_Turkmenistan",
+      "source": "https://blog.torproject.org/Corruption-Control-Turkmenistan-internet-censorship-business",
       "status": "reported",
-      "evidence": "country-default"
+      "evidence": "dedicated"
     },
     {
       "platform": "Discord",
       "country": "United Arab Emirates",
       "iso": "AE",
       "subnational": false,
-      "since": "2020",
-      "since_iso": "2020-01-01",
+      "since": "2016",
+      "since_iso": "2016-01-01",
       "type": "partial",
       "notes": "Discord's voice and video features are blocked by major United Arab Emirates ISPs under rules against unlicensed VoIP services; text chat generally works.",
       "source": "https://freedomhouse.org/country/united-arab-emirates/freedom-net/2024",
@@ -716,11 +677,11 @@
       "country": "United Kingdom",
       "iso": "GB",
       "subnational": false,
-      "since": "25/07/2025",
-      "since_iso": "2025-07-25",
+      "since": "21/07/2025",
+      "since_iso": "2025-07-21",
       "type": "age",
-      "notes": "Discord rolled out United Kingdom age checks (face scan or ID) for sensitive content under the Online Safety Act in July 2025; a later breach at a third-party verification vendor exposed ID photos of about 70,000 users.",
-      "source": "https://www.bleepingcomputer.com/news/security/uk-to-require-id-or-face-scan-before-you-can-make-social-media-accounts/",
+      "notes": "Discord introduced United Kingdom age checks (facial age estimation or ID) in July 2025 under the Online Safety Act, required to unblur sensitive media, enter age-restricted channels or relax safety settings. In October 2025 Discord said a breach at a third-party customer service provider may have exposed government ID photos of about 70,000 users who had appealed age decisions.",
+      "source": "https://discord.com/safety/adapting-discord-for-the-uk-online-safety-act",
       "status": "reported",
       "evidence": "dedicated"
     },
@@ -762,19 +723,6 @@
       "source": "https://www.reuters.com/world/asia-pacific/indonesia-bans-search-engine-duckduckgo-gambling-pornography-concerns-2024-08-02/",
       "status": "reported",
       "evidence": "dedicated"
-    },
-    {
-      "platform": "DuckDuckGo",
-      "country": "Islamic Republic of Iran",
-      "iso": "IR",
-      "subnational": false,
-      "since": "Unknown",
-      "since_iso": "",
-      "type": "complete",
-      "notes": "Access is frequently restricted or blocked due to Islamic Republic of Iran's systemic censorship infrastructure.",
-      "source": "https://en.wikipedia.org/wiki/Internet_censorship_in_Iran",
-      "status": "reported",
-      "evidence": "country-default"
     },
     {
       "platform": "DuckDuckGo",
@@ -833,13 +781,13 @@
       "country": "People's Republic of China",
       "iso": "CN",
       "subnational": false,
-      "since": "Longstanding",
-      "since_iso": "",
+      "since": "2008",
+      "since_iso": "2008-01-01",
       "type": "complete",
-      "notes": "",
-      "source": "https://en.wikipedia.org/wiki/Internet_censorship_in_China",
-      "status": "reported",
-      "evidence": "country-default"
+      "notes": "Deutsche Welle's Chinese-language website was reported blocked in December 2008, after a temporary opening around the Beijing Olympics. dw.com was still blocked in December 2026.",
+      "source": "https://www.cecc.gov/publications/commission-analysis/officials-increase-censorship-of-foreign-and-domestic-web-sites",
+      "status": "in_force",
+      "evidence": "dedicated"
     },
     {
       "platform": "Deutsche Welle",
@@ -882,19 +830,6 @@
     },
     {
       "platform": "Deutsche Welle",
-      "country": "Türkiye",
-      "iso": "TR",
-      "subnational": false,
-      "since": "June 2022",
-      "since_iso": "2022-06-01",
-      "type": "complete",
-      "notes": "Türkiye's media regulator RTÜK blocked access to dw.com in June 2022 after Deutsche Welle declined to apply for a domestic online broadcast licence.",
-      "source": "https://cpj.org/2022/07/turkey-blocks-websites-of-voice-of-america-and-deutsche-welle/",
-      "status": "reported",
-      "evidence": "dedicated"
-    },
-    {
-      "platform": "Deutsche Welle",
       "country": "Turkmenistan",
       "iso": "TM",
       "subnational": false,
@@ -902,9 +837,9 @@
       "since_iso": "",
       "type": "complete",
       "notes": "",
-      "source": "https://en.wikipedia.org/wiki/Internet_in_Turkmenistan",
+      "source": "https://en.turkmen.news/news/dozens-of-foreign-websites-social-networks-blocked-in-turkmenistan/",
       "status": "reported",
-      "evidence": "country-default"
+      "evidence": "dedicated"
     },
     {
       "platform": "Deutsche Welle",
@@ -914,7 +849,7 @@
       "since": "March 2024",
       "since_iso": "2024-03-01",
       "type": "partial",
-      "notes": "The Venezuelan government ordered DW Spanish removed from cable distribution in March 2024 and restricted website access following a report on state corruption.",
+      "notes": "Venezuela's main cable providers dropped DW's television signal on 4 March 2024, after officials attacked the German broadcaster's reporting. The measure concerns cable carriage: network tests in late 2026 show DW's website is reachable. We found no report that the signal has been restored.",
       "source": "https://cpj.org/2024/03/venezuela-pulls-german-tv-station-deutsche-welle-off-the-air-after-critical-report/",
       "status": "reported",
       "evidence": "dedicated"
@@ -927,7 +862,7 @@
       "since": "10/12/2025",
       "since_iso": "2025-12-10",
       "type": "age",
-      "notes": "Australia's under-16 social media ban took effect on 10 December 2025, requiring covered platforms to prevent under-16s from holding accounts. In June 2026 the government moved to double fines amid evidence children were bypassing the ban.",
+      "notes": "Australia's under-16 social media minimum age took effect on 10 December 2025, requiring age-restricted platforms to take reasonable steps to stop under-16s holding accounts; eSafety names Facebook among the ten platforms it treats as age-restricted. After eSafety found that most children with accounts had kept them, Parliament in September 2026 doubled the maximum court penalty to A$109.2 million and gave eSafety wider evidence-gathering powers. eSafety is investigating whether Facebook is taking reasonable steps (along with Instagram, Snapchat, TikTok and YouTube); no finding had been announced as of mid-December 2026.",
       "source": "https://web.archive.org/web/20260702020444/https://www.esafety.gov.au/about-us/industry-regulation/social-media-age-restrictions",
       "status": "in_force",
       "evidence": "dedicated"
@@ -940,7 +875,7 @@
       "since": "17/03/2026",
       "since_iso": "2026-03-17",
       "type": "age",
-      "notes": "Brazil's Digital Statute of Children and Adolescents (ECA Digital, Law 15,211/2025) took effect on 17 March 2026. Social media accounts for users under 16 must be linked to a legal guardian, and platforms must use reliable age verification — self-declaration alone is not allowed.",
+      "notes": "Brazil's Digital Statute of Children and Adolescents (ECA Digital, Law 15,211/2025) took effect on 17 March 2026. Social media accounts of users aged 16 or under must be linked to a legal guardian, and self-declaration alone is not accepted as age verification. The data protection authority (ANPD) published its final age-assurance guidance in December 2026 and says enforcement inspections under that stage begin on 18 March 2027.",
       "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15211.htm",
       "status": "in_force",
       "evidence": "dedicated"
@@ -991,22 +926,22 @@
       "subnational": false,
       "since": "Ongoing",
       "since_iso": "",
-      "type": "complete",
-      "notes": "",
-      "source": "",
-      "status": "reported",
-      "evidence": "country-default"
+      "type": "partial",
+      "notes": "Eritrea blocked social networks for about ten days in May 2019. Facebook loaded in 22 of 23 OONI tests from Eritrea in January 2026, but three of four tests in November and December 2026 showed interference. These samples are small, so a continuing full block is not established.",
+      "source": "https://windscribe.com/censormap/eritrea.md",
+      "status": "in_force",
+      "evidence": "dedicated"
     },
     {
       "platform": "Facebook",
       "country": "Gabon",
       "iso": "GA",
       "subnational": false,
-      "since": "February 2027",
-      "since_iso": "2027-02-01",
+      "since": "April 2027",
+      "since_iso": "2027-04-01",
       "type": "age",
-      "notes": "Gabon's Ordinance No. 0011/PR/2026 (signed 26 February 2026; published 8 April 2026) sets a digital age of majority of 16 and requires parental consent for under-16 social media access. Platforms must verify users with more than an age or ID check alone — name, address and Personal Identification Number (NIP) — ending online anonymity. Operators have a 12-month transition period, with full compliance expected by February 2027.",
-      "source": "https://www.biometricupdate.com/202604/gabon-institutes-social-media-age-verification-for-under-16s",
+      "notes": "Gabon's Ordinance No. 0011/PR/2026, ratified and amended by Law No. 003/2026 of 5 October 2026, sets a digital age of majority of 16. The text bars under-16s from creating social media accounts, although another article allows restricted features with formal parental consent, and users must identify themselves with their name, address, phone number and, where applicable, Personal Identification Number. Platforms have 12 months from publication to introduce age checks at sign-up, which points to April 2027 on the ordinance's publication date.",
+      "source": "https://journal-officiel.ga/22686-003-2026/",
       "status": "scheduled",
       "evidence": "dedicated"
     },
@@ -1044,8 +979,8 @@
       "since": "01/06/2026",
       "since_iso": "2026-06-01",
       "type": "age",
-      "notes": "Malaysia's under-16 social media rule took effect on 1 June 2026 under the Child Protection Code, with a grace period for platforms to complete age checks. Platforms must verify users' ages and stop under-16s registering accounts, or face penalties of up to RM10 million. Communications Minister Fahmi Fadzil said on 19 December 2026 that under-16s would be barred from opening accounts from 1 January 2027.",
-      "source": "https://www.malaymail.com/news/malaysia/2026/06/01/malaysias-under-16-social-media-rule-starts-today-what-parents-need-to-know/221674",
+      "notes": "Malaysia's under-16 social media rule took effect on 1 June 2026 under the Child Protection Code, barring under-16s from registering accounts, with a grace period for platforms to complete age checks. It applies to licensed services with at least eight million users in Malaysia, with Facebook, Instagram, TikTok and YouTube named, and penalties of up to RM10 million. The Malaysian Communications and Multimedia Commission (MCMC) is due to start auditing age checks in January 2027 and has yet to set out how existing accounts will be handled after that.",
+      "source": "https://newswav.com/article/under-16-social-media-ban-malaysia-what-starts-1-january-2027-A2612_AirDjN",
       "status": "reported",
       "evidence": "dedicated"
     },
@@ -1067,10 +1002,10 @@
       "country": "North Korea",
       "iso": "KP",
       "subnational": false,
-      "since": "Forever",
+      "since": "Longstanding",
       "since_iso": "",
       "type": "complete",
-      "notes": "",
+      "notes": "Ordinary North Koreans have no access to the global internet and use a domestic intranet. In April 2016 the authorities also formally blocked Facebook for the limited group, including foreigners, who could otherwise get online.",
       "source": "https://en.wikipedia.org/wiki/Internet_in_North_Korea",
       "status": "reported",
       "evidence": "country-default"
@@ -1096,7 +1031,7 @@
       "since": "01/11/2026",
       "since_iso": "2026-11-01",
       "type": "age",
-      "notes": "Türkiye's parliament passed a law in April 2026 banning social media services for children under 15. The implementing regulation, published in the Official Gazette in October 2026, took effect on 1 November 2026: platforms must use age verification to block under-15 sign-ups, verify existing accounts and close confirmed under-15 ones by 31 March 2027, and give 15–17-year-olds private-by-default accounts, no livestreaming or personalised ads, and parental control tools. A separate e-government (e-Devlet) real-ID login scheme for all users was still a draft as of April 2026.",
+      "notes": "Türkiye's parliament passed a law in April 2026 banning social media services for children under 15, and the implementing regulation took effect on 1 November 2026. Platforms must use age verification to block under-15 sign-ups and verify existing accounts by 31 March 2027, using a token obtained through e-Devlet that shows only the age band. 15–17-year-olds get private-by-default accounts, no livestreaming or personalised ads, and parental control tools.",
       "source": "https://www.dailysabah.com/turkiye/turkiye-sets-nov-1-start-for-child-focused-social-media-ban/news",
       "status": "reported",
       "evidence": "dedicated"
@@ -1106,13 +1041,13 @@
       "country": "Turkmenistan",
       "iso": "TM",
       "subnational": false,
-      "since": "2008",
-      "since_iso": "2008-01-01",
+      "since": "Longstanding",
+      "since_iso": "",
       "type": "complete",
       "notes": "",
-      "source": "https://en.wikipedia.org/wiki/Internet_in_Turkmenistan",
+      "source": "https://en.turkmen.news/news/dozens-of-foreign-websites-social-networks-blocked-in-turkmenistan/",
       "status": "reported",
-      "evidence": "country-default"
+      "evidence": "dedicated"
     },
     {
       "platform": "Facebook",
@@ -1121,9 +1056,9 @@
       "subnational": false,
       "since": "January 2021",
       "since_iso": "2021-01-01",
-      "type": "complete",
-      "notes": "Blocked in January 2021 ahead of that year's general election, after Facebook removed hundreds of accounts linked to government-aligned networks for coordinated inauthentic behaviour. The ban is still in force: in March 2026 the ICT ministry said it would stand until Meta meets government conditions.",
-      "source": "https://observer.ug/news/uganda-to-maintain-facebook-ban-ict-minister/",
+      "type": "partial",
+      "notes": "Blocked in January 2021 ahead of that year's general election, after Facebook removed government-linked accounts. In June 2026 users and a government minister reported that access had been restored, but no formal order lifting the ban has been confirmed. Network measurements in December 2026 show Facebook still blocked on some networks, including MTN, while it loads on others.",
+      "source": "https://www.pulse.ug/story/uganda-finally-unblocks-facebook-after-6-years-2026061306180735122",
       "status": "reported",
       "evidence": "dedicated"
     },
@@ -1136,7 +1071,7 @@
       "since_iso": "2027-06-01",
       "type": "age",
       "notes": "United Arab Emirates Cabinet resolution (announced 18 June 2026) bars children under 15 from creating, using or operating personal social media accounts. Platforms must use robust age-verification — including digital identity and AI-supported checks; self-declaration alone is not accepted — with enhanced safeguards for users aged 15 to under 16. Phase one covers X, Facebook, Instagram, Snapchat and TikTok. Platforms have a 12-month transition, with full compliance expected by June 2027.",
-      "source": "https://www.alusra.gov.ae/en/news/cabinet-children-social-media-access/",
+      "source": "https://www.thenationalnews.com/news/uae/2026/06/19/uae-names-online-platforms-included-in-under-15s-social-media-restrictions/",
       "status": "scheduled",
       "evidence": "dedicated"
     },
@@ -1174,7 +1109,7 @@
       "since": "2019",
       "since_iso": "2019-01-01",
       "type": "partial",
-      "notes": "GitHub restricts access to private repositories and commercial services for developers in Cuba to comply with US sanctions.",
+      "notes": "GitHub says its free and paid cloud services are generally available to developers in Cuba. Under US export controls, GitHub Enterprise Server may not be sold or exported to Cuba, and GitHub Copilot may not be without authorisation. Sanctioned parties and government officials may also be restricted.",
       "source": "https://docs.github.com/en/site-policy/other-site-policies/github-and-trade-controls",
       "status": "in_force",
       "evidence": "dedicated"
@@ -1200,8 +1135,8 @@
       "since": "2019",
       "since_iso": "2019-01-01",
       "type": "partial",
-      "notes": "GitHub restricts access to private repositories and commercial services for developers in Islamic Republic of Iran to comply with US sanctions, though public repos remain accessible.",
-      "source": "https://github.blog/2021-01-05-advancing-developer-freedom-github-is-fully-available-in-iran/",
+      "notes": "GitHub restored full access to developers in Iran in January 2021 under a US Treasury licence. Some sanctions limits remain: GitHub Enterprise Server cannot be sold to Iran, Copilot needs US authorisation, and blocked or government-linked parties are restricted.",
+      "source": "https://docs.github.com/en/site-policy/other-site-policies/github-and-trade-controls",
       "status": "in_force",
       "evidence": "dedicated"
     },
@@ -1226,22 +1161,9 @@
       "since": "2014",
       "since_iso": "2014-01-01",
       "type": "partial",
-      "notes": "Roskomnadzor frequently orders ISPs to block specific repositories that violate Russian law. The entire site has faced temporary blocks as a result.",
-      "source": "",
+      "notes": "Roskomnadzor blocked the whole of GitHub in December 2014 over content describing suicide methods, and individual GitHub pages remain on the register of banned information. Access worsened briefly in May 2026, when the regulator denied blocking the service.",
+      "source": "https://riposte.levelflow.org/2026/06/gitout/",
       "status": "reported",
-      "evidence": "uncorroborated"
-    },
-    {
-      "platform": "GitHub",
-      "country": "Syria",
-      "iso": "SY",
-      "subnational": false,
-      "since": "2019",
-      "since_iso": "2019-01-01",
-      "type": "partial",
-      "notes": "GitHub restricts access to private repositories and commercial services for developers in Syria to comply with US sanctions.",
-      "source": "https://docs.github.com/en/site-policy/other-site-policies/github-and-trade-controls",
-      "status": "in_force",
       "evidence": "dedicated"
     },
     {
@@ -1252,8 +1174,8 @@
       "since": "Ongoing",
       "since_iso": "",
       "type": "complete",
-      "notes": "GitHub, including its API, is completely blocked under the state's broad internet censorship, forcing developers to rely on VPNs to access the platform.",
-      "source": "https://devactivity.com/insights/navigating-digital-divides-accessing-git-productivity-tools-in-challenged-regions/",
+      "notes": "Access Now reported in December 2021 (updated January 2023) that IT specialists in Turkmenistan could not reach GitHub, apparently as collateral damage of broad filtering. No newer platform-specific report was found.",
+      "source": "https://www.accessnow.org/turkmenistan-internet-shutdowns/",
       "status": "reported",
       "evidence": "dedicated"
     },
@@ -1291,8 +1213,8 @@
       "since": "Longstanding",
       "since_iso": "",
       "type": "partial",
-      "notes": "Intermittent blocking of services like Search and Play Store; also restricted by US sanctions.",
-      "source": "https://freedomhouse.org/country/iran/freedom-net/2024",
+      "notes": "Iran blocked Google Play in September 2022 and lifted that block in December 2024. Google services were cut or only partly available during the 2026 shutdowns; as of May 2026 some worked and others did not. OONI tests showed google.com reachable in late 2026.",
+      "source": "https://www.aljazeera.com/news/2026/5/31/iran-reinstates-some-internet-access-but-restrictions-remain-for-most",
       "status": "reported",
       "evidence": "dedicated"
     },
@@ -1333,6 +1255,19 @@
       "notes": "Grindr's official Help Center lists Afghanistan as a country where the app is delisted from mobile app stores and unavailable.",
       "source": "https://help.grindr.com/hc/en-us/articles/1500010811581-Censored-countries-regions",
       "status": "in_force",
+      "evidence": "dedicated"
+    },
+    {
+      "platform": "Grindr",
+      "country": "Oman",
+      "iso": "OM",
+      "subnational": false,
+      "since": "Longstanding",
+      "since_iso": "",
+      "type": "complete",
+      "notes": "OONI reported in 2023 that Grindr was blocked in Oman. Its website failed in almost every OONI test from July 2025 to December 2026. No order has been published and the start date is not established.",
+      "source": "https://ooni.org/post/2023-jordan-blocks-grindr/",
+      "status": "enforced",
       "evidence": "dedicated"
     },
     {
@@ -1395,7 +1330,7 @@
       "since": "Longstanding",
       "since_iso": "",
       "type": "complete",
-      "notes": "Islamic Republic of Iran maintains extensive state filtering of foreign dating applications including Grindr. Grindr's official Help Center notes service unavailability in government-restricted and sanctioned regions.",
+      "notes": "Iran filters Grindr: OONI tests in late 2026 found most connections to grindr.com blocked.",
       "source": "https://en.wikipedia.org/wiki/Internet_censorship_in_Iran",
       "status": "reported",
       "evidence": "country-default"
@@ -1418,12 +1353,12 @@
       "country": "Jordan",
       "iso": "JO",
       "subnational": false,
-      "since": "2020",
-      "since_iso": "2020-01-01",
+      "since": "August 2023",
+      "since_iso": "2023-08-01",
       "type": "complete",
-      "notes": "Grindr's official Help Center classifies Jordan as a government-restricted country where state internet censorship prevents access to the application.",
-      "source": "https://help.grindr.com/hc/en-us/articles/1500010811581-Censored-countries-regions",
-      "status": "in_force",
+      "notes": "Jordanian internet providers began blocking Grindr's website and app on 8 August 2023, according to OONI measurements. No official order has been identified.",
+      "source": "https://ooni.org/post/2023-jordan-blocks-grindr/",
+      "status": "enforced",
       "evidence": "dedicated"
     },
     {
@@ -1446,10 +1381,10 @@
       "subnational": false,
       "since": "Longstanding",
       "since_iso": "",
-      "type": "complete",
-      "notes": "Malaysian communications regulators restrict foreign LGBTQ+ dating platforms. Grindr's official Help Center classifies Malaysia as a government-restricted country.",
-      "source": "https://help.grindr.com/hc/en-us/articles/1500010811581-Censored-countries-regions",
-      "status": "in_force",
+      "type": "partial",
+      "notes": "Malaysia blocks Grindr's website. The Communications Ministry told Parliament in February 2026 that the mobile app was not blocked and that the regulator was still examining ways to restrict it, including through app stores.",
+      "source": "https://malaymail.com/news/malaysia/2026/02/25/communications-ministry-grindr-and-blued-websites-blocked-mcmc-weighs-legal-move-on-apps/210323",
+      "status": "reported",
       "evidence": "dedicated"
     },
     {
@@ -1502,6 +1437,19 @@
       "notes": "Qatari telecommunication providers filter LGBTQ+ dating apps. Grindr's official Help Center lists Qatar as a government-restricted country.",
       "source": "https://help.grindr.com/hc/en-us/articles/1500010811581-Censored-countries-regions",
       "status": "in_force",
+      "evidence": "dedicated"
+    },
+    {
+      "platform": "Grindr",
+      "country": "Russia",
+      "iso": "RU",
+      "subnational": false,
+      "since": "Longstanding",
+      "since_iso": "",
+      "type": "complete",
+      "notes": "OONI and partners reported in 2021 that Grindr's website had been blocked on Russian networks. Measurements from late November to December 2026 show it still blocked on most networks, many of them serving block pages.",
+      "source": "https://ooni.org/post/2021-no-access-lgbtiq-website-censorship-six-countries",
+      "status": "enforced",
       "evidence": "dedicated"
     },
     {
@@ -1577,7 +1525,7 @@
       "since": "10/12/2025",
       "since_iso": "2025-12-10",
       "type": "age",
-      "notes": "Australia's under-16 social media ban took effect on 10 December 2025, requiring covered platforms to prevent under-16s from holding accounts. In June 2026 the government moved to double fines amid evidence children were bypassing the ban.",
+      "notes": "Australia's under-16 social media minimum age took effect on 10 December 2025, requiring age-restricted platforms to take reasonable steps to stop under-16s holding accounts; eSafety names Instagram among the ten platforms it treats as age-restricted. After eSafety found that most children with accounts had kept them, Parliament in September 2026 doubled the maximum court penalty to A$109.2 million and gave eSafety wider evidence-gathering powers. eSafety is investigating whether Instagram is taking reasonable steps (along with Facebook, Snapchat, TikTok and YouTube); no finding had been announced as of mid-December 2026.",
       "source": "https://web.archive.org/web/20260702020444/https://www.esafety.gov.au/about-us/industry-regulation/social-media-age-restrictions",
       "status": "in_force",
       "evidence": "dedicated"
@@ -1590,7 +1538,7 @@
       "since": "17/03/2026",
       "since_iso": "2026-03-17",
       "type": "age",
-      "notes": "Brazil's Digital Statute of Children and Adolescents (ECA Digital, Law 15,211/2025) took effect on 17 March 2026. Social media accounts for users under 16 must be linked to a legal guardian, and platforms must use reliable age verification — self-declaration alone is not allowed.",
+      "notes": "Brazil's Digital Statute of Children and Adolescents (ECA Digital, Law 15,211/2025) took effect on 17 March 2026. Social media accounts of users aged 16 or under must be linked to a legal guardian, and self-declaration alone is not accepted as age verification. The data protection authority (ANPD) published its final age-assurance guidance in December 2026 and says enforcement inspections under that stage begin on 18 March 2027.",
       "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15211.htm",
       "status": "in_force",
       "evidence": "dedicated"
@@ -1623,6 +1571,19 @@
     },
     {
       "platform": "Instagram",
+      "country": "Myanmar",
+      "iso": "MM",
+      "subnational": false,
+      "since": "June 2024",
+      "since_iso": "2024-06-01",
+      "type": "complete",
+      "notes": "Myanmar's Transport and Communications Ministry blocked Instagram, according to media reports; OONI measurements show near-total failure from June 2024. Access was still blocked on most tests in December 2026, and is generally possible only through a VPN, which the authorities also restrict. The junta has not published the order.",
+      "source": "https://www.voanews.com/a/myanmar-junta-s-vpn-block-poses-major-threat-say-analysts/7686783.html",
+      "status": "reported",
+      "evidence": "dedicated"
+    },
+    {
+      "platform": "Instagram",
       "country": "People's Republic of China",
       "iso": "CN",
       "subnational": false,
@@ -1641,22 +1602,22 @@
       "subnational": false,
       "since": "Ongoing",
       "since_iso": "",
-      "type": "complete",
-      "notes": "",
-      "source": "",
-      "status": "reported",
-      "evidence": "country-default"
+      "type": "partial",
+      "notes": "Eritrea blocked social networks for about ten days in May 2019. Instagram loaded in 20 of 22 OONI tests from Eritrea in January 2026, but three of six tests in November and December 2026 showed interference. These samples are small, so a continuing full block is not established.",
+      "source": "https://windscribe.com/censormap/eritrea.md",
+      "status": "in_force",
+      "evidence": "dedicated"
     },
     {
       "platform": "Instagram",
       "country": "Gabon",
       "iso": "GA",
       "subnational": false,
-      "since": "February 2027",
-      "since_iso": "2027-02-01",
+      "since": "April 2027",
+      "since_iso": "2027-04-01",
       "type": "age",
-      "notes": "Gabon's Ordinance No. 0011/PR/2026 (signed 26 February 2026; published 8 April 2026) sets a digital age of majority of 16 and requires parental consent for under-16 social media access. Platforms must verify users with more than an age or ID check alone — name, address and Personal Identification Number (NIP) — ending online anonymity. Operators have a 12-month transition period, with full compliance expected by February 2027.",
-      "source": "https://www.biometricupdate.com/202604/gabon-institutes-social-media-age-verification-for-under-16s",
+      "notes": "Gabon's Ordinance No. 0011/PR/2026, ratified and amended by Law No. 003/2026 of 5 October 2026, sets a digital age of majority of 16. The text bars under-16s from creating social media accounts, although another article allows restricted features with formal parental consent, and users must identify themselves with their name, address, phone number and, where applicable, Personal Identification Number. Platforms have 12 months from publication to introduce age checks at sign-up, which points to April 2027 on the ordinance's publication date.",
+      "source": "https://journal-officiel.ga/22686-003-2026/",
       "status": "scheduled",
       "evidence": "dedicated"
     },
@@ -1678,10 +1639,10 @@
       "country": "Islamic Republic of Iran",
       "iso": "IR",
       "subnational": false,
-      "since": "2018",
-      "since_iso": "2018-01-01",
+      "since": "September 2022",
+      "since_iso": "2022-09-01",
       "type": "complete",
-      "notes": "Instagram has been blocked since 2018 apart from a brief easing from December 2024; access was cut again around the June 2025 conflict and, as of May 2026, is not under consideration for reinstatement.",
+      "notes": "Iran blocked Instagram in September 2022 during the Woman, Life, Freedom protests. The December 2024 easing covered WhatsApp and Google Play, not Instagram, and as of May 2026 reinstatement was not under consideration.",
       "source": "https://www.aljazeera.com/news/2026/5/31/iran-reinstates-some-internet-access-but-restrictions-remain-for-most",
       "status": "reported",
       "evidence": "dedicated"
@@ -1694,8 +1655,8 @@
       "since": "01/06/2026",
       "since_iso": "2026-06-01",
       "type": "age",
-      "notes": "Malaysia's under-16 social media rule took effect on 1 June 2026 under the Child Protection Code, with a grace period for platforms to complete age checks. Platforms must verify users' ages and stop under-16s registering accounts, or face penalties of up to RM10 million. Communications Minister Fahmi Fadzil said on 19 December 2026 that under-16s would be barred from opening accounts from 1 January 2027.",
-      "source": "https://www.malaymail.com/news/malaysia/2026/06/01/malaysias-under-16-social-media-rule-starts-today-what-parents-need-to-know/221674",
+      "notes": "Malaysia's under-16 social media rule took effect on 1 June 2026 under the Child Protection Code, barring under-16s from registering accounts, with a grace period for platforms to complete age checks. It applies to licensed services with at least eight million users in Malaysia, with Facebook, Instagram, TikTok and YouTube named, and penalties of up to RM10 million. The Malaysian Communications and Multimedia Commission (MCMC) is due to start auditing age checks in January 2027 and has yet to set out how existing accounts will be handled after that.",
+      "source": "https://newswav.com/article/under-16-social-media-ban-malaysia-what-starts-1-january-2027-A2612_AirDjN",
       "status": "reported",
       "evidence": "dedicated"
     },
@@ -1733,7 +1694,7 @@
       "since": "01/11/2026",
       "since_iso": "2026-11-01",
       "type": "age",
-      "notes": "Türkiye's parliament passed a law in April 2026 banning social media services for children under 15. The implementing regulation, published in the Official Gazette in October 2026, took effect on 1 November 2026: platforms must use age verification to block under-15 sign-ups, verify existing accounts and close confirmed under-15 ones by 31 March 2027, and give 15–17-year-olds private-by-default accounts, no livestreaming or personalised ads, and parental control tools. A separate e-government (e-Devlet) real-ID login scheme for all users was still a draft as of April 2026.",
+      "notes": "Türkiye's parliament passed a law in April 2026 banning social media services for children under 15, and the implementing regulation took effect on 1 November 2026. Platforms must use age verification to block under-15 sign-ups and verify existing accounts by 31 March 2027, using a token obtained through e-Devlet that shows only the age band. 15–17-year-olds get private-by-default accounts, no livestreaming or personalised ads, and parental control tools.",
       "source": "https://www.dailysabah.com/turkiye/turkiye-sets-nov-1-start-for-child-focused-social-media-ban/news",
       "status": "reported",
       "evidence": "dedicated"
@@ -1747,21 +1708,8 @@
       "since_iso": "",
       "type": "complete",
       "notes": "",
-      "source": "https://en.wikipedia.org/wiki/Internet_in_Turkmenistan",
+      "source": "https://en.turkmen.news/news/dozens-of-foreign-websites-social-networks-blocked-in-turkmenistan/",
       "status": "reported",
-      "evidence": "country-default"
-    },
-    {
-      "platform": "Instagram",
-      "country": "Uganda",
-      "iso": "UG",
-      "subnational": false,
-      "since": "18/01/2026",
-      "since_iso": "2026-01-18",
-      "type": "partial",
-      "notes": "Blocked alongside other social media once connectivity returned after the January 2026 election shutdown. Internet was cut entirely from 13-18 January; OONI probes then recorded sustained IP-level blocking of instagram.com on several major networks, which the Uganda Communications Commission has confirmed.",
-      "source": "https://explorer.ooni.org/findings/2026-uganda-blocked-social-media-following-2026-general-election",
-      "status": "enforced",
       "evidence": "dedicated"
     },
     {
@@ -1773,7 +1721,7 @@
       "since_iso": "2027-06-01",
       "type": "age",
       "notes": "United Arab Emirates Cabinet resolution (announced 18 June 2026) bars children under 15 from creating, using or operating personal social media accounts. Platforms must use robust age-verification — including digital identity and AI-supported checks; self-declaration alone is not accepted — with enhanced safeguards for users aged 15 to under 16. Phase one covers X, Facebook, Instagram, Snapchat and TikTok. Platforms have a 12-month transition, with full compliance expected by June 2027.",
-      "source": "https://www.alusra.gov.ae/en/news/cabinet-children-social-media-access/",
+      "source": "https://www.thenationalnews.com/news/uae/2026/06/19/uae-names-online-platforms-included-in-under-15s-social-media-restrictions/",
       "status": "scheduled",
       "evidence": "dedicated"
     },
@@ -1948,19 +1896,6 @@
     },
     {
       "platform": "LINE",
-      "country": "Saudi Arabia",
-      "iso": "SA",
-      "subnational": false,
-      "since": "Longstanding",
-      "since_iso": "",
-      "type": "partial",
-      "notes": "LINE has faced bans and suspensions for failing to comply with local telecommunications regulations, restricting the app's VoIP calling functionalities.",
-      "source": "",
-      "status": "reported",
-      "evidence": "uncorroborated"
-    },
-    {
-      "platform": "LINE",
       "country": "Turkmenistan",
       "iso": "TM",
       "subnational": false,
@@ -2006,8 +1941,8 @@
       "since": "October 2021",
       "since_iso": "2021-10-01",
       "type": "complete",
-      "notes": "",
-      "source": "https://freedomhouse.org/country/china/freedom-net/2022",
+      "notes": "LinkedIn closed its localised Chinese social network in 2021 and its replacement jobs app, InCareer, in August 2023. LinkedIn says LinkedIn.com is not currently accessible to individual members on the Chinese mainland, although enterprise customers can still use it. This is a company withdrawal: network tests show the website itself is not blocked.",
+      "source": "https://www.linkedin.com/help/linkedin/answer/a538068",
       "status": "reported",
       "evidence": "dedicated"
     },
@@ -2032,10 +1967,10 @@
       "since": "Longstanding",
       "since_iso": "",
       "type": "partial",
-      "notes": "Restricted access due to US sanctions, resulting in account limitations for users in Islamic Republic of Iran, alongside government censorship.",
-      "source": "https://en.wikipedia.org/wiki/Internet_censorship_in_Iran",
+      "notes": "Iran's filtering of LinkedIn was reported lifted in October 2022, and OONI tests showed linkedin.com reachable in late 2026. LinkedIn does not offer Premium or other paid products in countries under US trade sanctions.",
+      "source": "https://freedomhouse.org/country/iran/freedom-net/2024",
       "status": "reported",
-      "evidence": "country-default"
+      "evidence": "dedicated"
     },
     {
       "platform": "LinkedIn",
@@ -2081,24 +2016,11 @@
       "country": "People's Republic of China",
       "iso": "CN",
       "subnational": false,
-      "since": "2016",
-      "since_iso": "2016-01-01",
+      "since": "April 2016",
+      "since_iso": "2016-04-01",
       "type": "complete",
-      "notes": "Blocked by the Great Firewall for hosting dissenting views and unfiltered information.",
-      "source": "https://en.wikipedia.org/wiki/Internet_censorship_in_China",
-      "status": "reported",
-      "evidence": "country-default"
-    },
-    {
-      "platform": "Medium",
-      "country": "Egypt",
-      "iso": "EG",
-      "subnational": false,
-      "since": "2017",
-      "since_iso": "2017-01-01",
-      "type": "complete",
-      "notes": "Blocked as part of a wider crackdown on independent media and blogging platforms.",
-      "source": "https://freedomhouse.org/country/egypt/freedom-net/2021",
+      "notes": "Medium has been blocked by the Great Firewall since April 2016. The authorities have not given a reason.",
+      "source": "https://www.engadget.com/2016/04/15/china-blocks-access-to-medium/",
       "status": "reported",
       "evidence": "dedicated"
     },
@@ -2117,19 +2039,6 @@
     },
     {
       "platform": "Medium",
-      "country": "Islamic Republic of Iran",
-      "iso": "IR",
-      "subnational": false,
-      "since": "Unknown",
-      "since_iso": "",
-      "type": "complete",
-      "notes": "Blocked as part of Islamic Republic of Iran's broader filtering infrastructure targeting foreign publishing platforms.",
-      "source": "https://en.wikipedia.org/wiki/Internet_censorship_in_Iran",
-      "status": "reported",
-      "evidence": "country-default"
-    },
-    {
-      "platform": "Medium",
       "country": "North Korea",
       "iso": "KP",
       "subnational": false,
@@ -2143,16 +2052,29 @@
     },
     {
       "platform": "Medium",
+      "country": "Russia",
+      "iso": "RU",
+      "subnational": false,
+      "since": "June 2023",
+      "since_iso": "2023-06-01",
+      "type": "complete",
+      "notes": "Roskomnadzor restricted access to medium.com at the start of June 2023 without giving a reason. The block remained in place in December 2026.",
+      "source": "https://interfax.com/newsroom/top-stories/91087/",
+      "status": "reported",
+      "evidence": "dedicated"
+    },
+    {
+      "platform": "Medium",
       "country": "Vietnam",
       "iso": "VN",
       "subnational": false,
       "since": "2020",
       "since_iso": "2020-01-01",
-      "type": "complete",
-      "notes": "Blocked by major ISPs, likely due to political content and independent journalism.",
-      "source": "",
+      "type": "partial",
+      "notes": "Network measurements analysed by Sinar Project (iMAP) found Medium likely blocked on Viettel, FPT and VNPT between July 2023 and June 2024. OONI tests in late 2026 still show frequent interference, though the site loads on some connections. Vietnamese authorities have not announced a block.",
+      "source": "https://imap.sinarproject.org/reports/2024/imap-vietnam-2024-internet-censorship-report/imap-vietnam-2024-internet-censorship-report.pdf/@@download/file/iMAP%20Vietnam%202024%20Internet%20Censorship%20Report.pdf",
       "status": "reported",
-      "evidence": "uncorroborated"
+      "evidence": "dedicated"
     },
     {
       "platform": "Netflix",
@@ -2162,7 +2084,7 @@
       "since": "2016 (U.S. sanctions)",
       "since_iso": "2016-01-01",
       "type": "complete",
-      "notes": "Netflix has never been available in Crimea. When it expanded nearly worldwide in January 2016, Crimea was excluded alongside Syria, North Korea, and People's Republic of China due to U.S. government trade sanctions prohibiting U.S. companies from providing services to the region.",
+      "notes": "Netflix is not available in Crimea. When it expanded to most of the world in January 2016, Crimea was left out because US trade sanctions bar American companies from providing services there. Netflix's Help Center still lists Crimea as unavailable.",
       "source": "https://help.netflix.com/en/node/14164",
       "status": "in_force",
       "evidence": "dedicated"
@@ -2188,7 +2110,7 @@
       "since": "2016",
       "since_iso": "2016-01-01",
       "type": "complete",
-      "notes": "Netflix is unavailable in Islamic Republic of Iran due to US sanctions, and the service is also blocked by Iranian authorities.",
+      "notes": "Netflix is filtered in Iran and OONI tests in late 2026 found netflix.com largely blocked. Netflix's own list of places where it is unavailable does not name Iran.",
       "source": "https://en.wikipedia.org/wiki/Internet_censorship_in_Iran",
       "status": "reported",
       "evidence": "country-default"
@@ -2208,6 +2130,19 @@
     },
     {
       "platform": "Netflix",
+      "country": "People's Republic of China",
+      "iso": "CN",
+      "subnational": false,
+      "since": "Never launched",
+      "since_iso": "",
+      "type": "complete",
+      "notes": "Netflix does not offer its service in mainland China; its help centre lists China among the places where it is not available. This is the company's own unavailability: netflix.com itself was reachable in network tests in late 2026.",
+      "source": "https://help.netflix.com/en/node/14164",
+      "status": "in_force",
+      "evidence": "dedicated"
+    },
+    {
+      "platform": "Netflix",
       "country": "Russia",
       "iso": "RU",
       "subnational": false,
@@ -2224,10 +2159,10 @@
       "country": "Syria",
       "iso": "SY",
       "subnational": false,
-      "since": "2016 (U.S. sanctions)",
+      "since": "January 2016",
       "since_iso": "2016-01-01",
       "type": "complete",
-      "notes": "Netflix has never offered service in Syria. When it expanded nearly worldwide in January 2016, Syria was excluded along with other territories subject to U.S. sanctions. The company still lists Syria among countries where Netflix is not available — a sanctions-driven restriction rather than a Syrian government block of the platform.",
+      "notes": "Netflix has never offered service in Syria, which was left out of its January 2016 worldwide expansion alongside US sanctions on the country. Netflix still lists Syria as unavailable in December 2026, although the main US sanctions were lifted in 2025. The company has given no current reason.",
       "source": "https://help.netflix.com/en/node/14164",
       "status": "in_force",
       "evidence": "dedicated"
@@ -2273,28 +2208,15 @@
     },
     {
       "platform": "New York Times",
-      "country": "Saudi Arabia",
-      "iso": "SA",
-      "subnational": false,
-      "since": "Late 2018",
-      "since_iso": "2018-01-01",
-      "type": "partial",
-      "notes": "Saudi Arabia intermittently throttles or blocks access to the website and specific critical articles during politically sensitive times, such as the period following the 2018 murder of journalist Jamal Khashoggi.",
-      "source": "https://freedomhouse.org/country/saudi-arabia/freedom-net/2019",
-      "status": "reported",
-      "evidence": "dedicated"
-    },
-    {
-      "platform": "New York Times",
       "country": "Texas",
       "iso": "US",
       "subnational": true,
-      "since": "Late 2025",
-      "since_iso": "2025-01-01",
+      "since": "June 2026",
+      "since_iso": "2026-06-01",
       "type": "age",
-      "notes": "Under the Texas App Store Accountability Act (SB 2420), app stores are mandated to implement age verification for users, restricting overall access to the NYT app in Texas.",
-      "source": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2420",
-      "status": "in_force",
+      "notes": "Texas's App Store Accountability Act (SB 2420) requires app stores to verify users' ages and to obtain parental consent before under-18s download apps or make in-app purchases; it applies to apps generally, including the New York Times app, and does not bar adults from it. A district court blocked the law in December 2025, but the Fifth Circuit stayed that injunction on 4 June 2026 while the appeal continues.",
+      "source": "https://www.law.co.il/en/news/2026/06/30/fifth-circuit-stays-injunctions-texas-app-store-act/",
+      "status": "reported",
       "evidence": "dedicated"
     },
     {
@@ -2311,30 +2233,17 @@
       "evidence": "country-default"
     },
     {
-      "platform": "New York Times",
-      "country": "United Arab Emirates",
-      "iso": "AE",
-      "subnational": false,
-      "since": "May 2014",
-      "since_iso": "2014-05-01",
-      "type": "partial",
-      "notes": "The United Arab Emirates utilizes a sophisticated internet filtering system that periodically blocks certain critical foreign news articles. In 2014, a local publishing partner refused to print an edition of the NYT because it contained a front-page investigation into labor abuses.",
-      "source": "",
-      "status": "reported",
-      "evidence": "uncorroborated"
-    },
-    {
       "platform": "Odnoklassniki",
       "country": "People's Republic of China",
       "iso": "CN",
       "subnational": false,
-      "since": "Forever",
+      "since": "Unknown",
       "since_iso": "",
       "type": "complete",
-      "notes": "Blocked by the Great Firewall in mainland People's Republic of China.",
-      "source": "https://en.wikipedia.org/wiki/Internet_censorship_in_China",
+      "notes": "ok.ru is blocked by the Great Firewall in mainland China. GreatFire has recorded interference since October 2014; when the block began is not established.",
+      "source": "https://en.greatfire.org/ok.ru",
       "status": "reported",
-      "evidence": "country-default"
+      "evidence": "dedicated"
     },
     {
       "platform": "Odnoklassniki",
@@ -2442,6 +2351,19 @@
     },
     {
       "platform": "Patreon",
+      "country": "People's Republic of China",
+      "iso": "CN",
+      "subnational": false,
+      "since": "Unknown",
+      "since_iso": "",
+      "type": "complete",
+      "notes": "Patreon is blocked in mainland China. GreatFire has recorded interference since November 2014, and OONI measurements showed sustained interference from mid-2025 to December 2026; when the block began is not established.",
+      "source": "https://en.greatfire.org/patreon.com",
+      "status": "reported",
+      "evidence": "dedicated"
+    },
+    {
+      "platform": "Patreon",
       "country": "Russia",
       "iso": "RU",
       "subnational": false,
@@ -2465,6 +2387,19 @@
       "source": "https://en.wikipedia.org/wiki/Internet_in_Turkmenistan",
       "status": "reported",
       "evidence": "country-default"
+    },
+    {
+      "platform": "Pinterest",
+      "country": "Indonesia",
+      "iso": "ID",
+      "subnational": false,
+      "since": "September 2026",
+      "since_iso": "2026-09-01",
+      "type": "age",
+      "notes": "In September 2026 Indonesia's communications ministry listed Pinterest among products with a high-risk profile under its child protection rules (PP Tunas), which may not give accounts to children under 16. The ministry said some listed services were still awaiting formal designation, without the report saying which.",
+      "source": "https://www.antaranews.com/berita/5743095/komdigi-rilis-22-platform-berisiko-tinggi-bagi-anak-ini-daftarnya",
+      "status": "reported",
+      "evidence": "dedicated"
     },
     {
       "platform": "Pinterest",
@@ -2540,9 +2475,9 @@
       "since_iso": "2018-01-01",
       "type": "complete",
       "notes": "Blocked by the Great Firewall.",
-      "source": "https://en.wikipedia.org/wiki/Internet_censorship_in_China",
+      "source": "https://en.greatfire.org/quora.com",
       "status": "reported",
-      "evidence": "country-default"
+      "evidence": "dedicated"
     },
     {
       "platform": "Quora",
@@ -2585,6 +2520,19 @@
     },
     {
       "platform": "Quora",
+      "country": "Russia",
+      "iso": "RU",
+      "subnational": false,
+      "since": "11/08/2022",
+      "since_iso": "2022-08-11",
+      "type": "complete",
+      "notes": "Roskomnadzor blocked Quora on 11 August 2022, after earlier blocking individual question pages. The block remained in place in December 2026.",
+      "source": "https://dtf.ru/life/1307225-sait-voprosov-i-otvetov-quora-zablokirovan-v-rossii",
+      "status": "reported",
+      "evidence": "dedicated"
+    },
+    {
+      "platform": "Quora",
       "country": "Turkmenistan",
       "iso": "TM",
       "subnational": false,
@@ -2604,7 +2552,7 @@
       "since": "10/12/2025",
       "since_iso": "2025-12-10",
       "type": "age",
-      "notes": "Australia's under-16 social media ban took effect on 10 December 2025, requiring covered platforms to prevent under-16s from holding accounts. In June 2026 the government moved to double fines amid evidence children were bypassing the ban.",
+      "notes": "Australia's under-16 social media minimum age took effect on 10 December 2025, requiring age-restricted platforms to take reasonable steps to stop under-16s holding accounts; eSafety names Reddit among the ten platforms it treats as age-restricted. Parliament doubled the maximum court penalty to A$109.2 million in September 2026. Reddit is complying while challenging the law in the High Court, where it also argues it is not an age-restricted platform; the case was heard on 3-4 November 2026 and no judgment had been reported as of mid-December 2026.",
       "source": "https://web.archive.org/web/20260702020444/https://www.esafety.gov.au/about-us/industry-regulation/social-media-age-restrictions",
       "status": "in_force",
       "evidence": "dedicated"
@@ -2617,7 +2565,7 @@
       "since": "17/03/2026",
       "since_iso": "2026-03-17",
       "type": "age",
-      "notes": "Brazil's Digital Statute of Children and Adolescents (ECA Digital, Law 15,211/2025) took effect on 17 March 2026. Social media accounts for users under 16 must be linked to a legal guardian, and platforms must use reliable age verification — self-declaration alone is not allowed.",
+      "notes": "Brazil's Digital Statute of Children and Adolescents (ECA Digital, Law 15,211/2025) took effect on 17 March 2026. Social media accounts of users aged 16 or under must be linked to a legal guardian, and self-declaration alone is not accepted as age verification. The data protection authority (ANPD) published its final age-assurance guidance in December 2026 and says enforcement inspections under that stage begin on 18 March 2027.",
       "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15211.htm",
       "status": "in_force",
       "evidence": "dedicated"
@@ -2653,25 +2601,12 @@
       "country": "Gabon",
       "iso": "GA",
       "subnational": false,
-      "since": "February 2027",
-      "since_iso": "2027-02-01",
+      "since": "April 2027",
+      "since_iso": "2027-04-01",
       "type": "age",
-      "notes": "Gabon's Ordinance No. 0011/PR/2026 (signed 26 February 2026; published 8 April 2026) sets a digital age of majority of 16 and requires parental consent for under-16 social media access. Platforms must verify users with more than an age or ID check alone — name, address and Personal Identification Number (NIP) — ending online anonymity. Operators have a 12-month transition period, with full compliance expected by February 2027.",
-      "source": "https://www.biometricupdate.com/202604/gabon-institutes-social-media-age-verification-for-under-16s",
+      "notes": "Gabon's Ordinance No. 0011/PR/2026, ratified and amended by Law No. 003/2026 of 5 October 2026, sets a digital age of majority of 16. The text bars under-16s from creating social media accounts, although another article allows restricted features with formal parental consent, and users must identify themselves with their name, address, phone number and, where applicable, Personal Identification Number. Platforms have 12 months from publication to introduce age checks at sign-up, which points to April 2027 on the ordinance's publication date.",
+      "source": "https://journal-officiel.ga/22686-003-2026/",
       "status": "scheduled",
-      "evidence": "dedicated"
-    },
-    {
-      "platform": "Reddit",
-      "country": "Indonesia",
-      "iso": "ID",
-      "subnational": false,
-      "since": "2014",
-      "since_iso": "2014-01-01",
-      "type": "complete",
-      "notes": "Blocked by Kominfo in 2014 over pornographic content the site would not moderate to comply with Indonesia's antipornography law, alongside Vimeo. OONI recorded confirmed blockpages in 83 of 184 measurements from Indonesia.",
-      "source": "https://coconuts.co/jakarta/news/indonesias-it-ministry-may-lift-bans-on-reddit-vimeo-if-they-register-as-pses/",
-      "status": "reported",
       "evidence": "dedicated"
     },
     {
@@ -2708,7 +2643,7 @@
       "since": "01/11/2026",
       "since_iso": "2026-11-01",
       "type": "age",
-      "notes": "Türkiye's parliament passed a law in April 2026 banning social media services for children under 15. The implementing regulation, published in the Official Gazette in October 2026, took effect on 1 November 2026: platforms must use age verification to block under-15 sign-ups, verify existing accounts and close confirmed under-15 ones by 31 March 2027, and give 15–17-year-olds private-by-default accounts, no livestreaming or personalised ads, and parental control tools. A separate e-government (e-Devlet) real-ID login scheme for all users was still a draft as of April 2026.",
+      "notes": "Türkiye's parliament passed a law in April 2026 banning social media services for children under 15, and the implementing regulation took effect on 1 November 2026. Platforms must use age verification to block under-15 sign-ups and verify existing accounts by 31 March 2027, using a token obtained through e-Devlet that shows only the age band. 15–17-year-olds get private-by-default accounts, no livestreaming or personalised ads, and parental control tools.",
       "source": "https://www.dailysabah.com/turkiye/turkiye-sets-nov-1-start-for-child-focused-social-media-ban/news",
       "status": "reported",
       "evidence": "dedicated"
@@ -2735,7 +2670,7 @@
       "since_iso": "2025-07-14",
       "type": "age",
       "notes": "Under the United Kingdom Online Safety Act, Reddit has required age verification for mature content since 14 July 2025, using selfie or ID checks run by a third-party provider.",
-      "source": "https://www.eff.org/deeplinks/2025/08/americans-be-warned-lessons-reddits-chaotic-uk-age-verification-rollout",
+      "source": "https://www.biometricupdate.com/202507/reddit-deploys-selfie-and-document-age-verification-from-persona",
       "status": "reported",
       "evidence": "dedicated"
     },
@@ -2744,11 +2679,11 @@
       "country": "People's Republic of China",
       "iso": "CN",
       "subnational": false,
-      "since": "Ongoing",
-      "since_iso": "",
+      "since": "March 2015",
+      "since_iso": "2015-03-01",
       "type": "complete",
-      "notes": "Both English and Chinese versions of the Reuters website have been blocked in mainland People's Republic of China for years via the Great Firewall.",
-      "source": "https://freedomhouse.org/country/china/freedom-net/2024",
+      "notes": "Reuters' English- and Chinese-language news websites became inaccessible in mainland China in March 2015 and remain blocked by the Great Firewall.",
+      "source": "https://phys.org/news/2015-03-reuters-websites-blocked-china.amp",
       "status": "reported",
       "evidence": "dedicated"
     },
@@ -2760,34 +2695,8 @@
       "since": "Ongoing",
       "since_iso": "",
       "type": "complete",
-      "notes": "Consistently ranked as one of the most censored countries, the state blocks almost all independent and foreign news sites.",
-      "source": "",
-      "status": "reported",
-      "evidence": "country-default"
-    },
-    {
-      "platform": "Reuters",
-      "country": "Islamic Republic of Iran",
-      "iso": "IR",
-      "subnational": false,
-      "since": "Ongoing",
-      "since_iso": "",
-      "type": "complete",
-      "notes": "Islamic Republic of Iran frequently blocks access to a wide array of foreign news outlets including Reuters to control information.",
-      "source": "https://en.wikipedia.org/wiki/Internet_censorship_in_Iran",
-      "status": "reported",
-      "evidence": "country-default"
-    },
-    {
-      "platform": "Reuters",
-      "country": "Myanmar",
-      "iso": "MM",
-      "subnational": false,
-      "since": "February 2021",
-      "since_iso": "2021-02-01",
-      "type": "complete",
-      "notes": "Following the military coup, the junta ordered telecommunications operators to block thousands of websites, including international news outlets like Reuters.",
-      "source": "https://freedomhouse.org/country/myanmar/freedom-net/2024",
+      "notes": "Eritrea has no independent media and online access to news is very limited, according to Reporters Without Borders. A network-level block of this particular news site has not been established.",
+      "source": "https://rsf.org/en/country/eritrea",
       "status": "reported",
       "evidence": "dedicated"
     },
@@ -2813,20 +2722,7 @@
       "since_iso": "",
       "type": "complete",
       "notes": "General internet censorship blocks most independent foreign news platforms.",
-      "source": "https://en.wikipedia.org/wiki/Internet_in_Turkmenistan",
-      "status": "reported",
-      "evidence": "country-default"
-    },
-    {
-      "platform": "Reuters",
-      "country": "Vietnam",
-      "iso": "VN",
-      "subnational": false,
-      "since": "Ongoing",
-      "since_iso": "",
-      "type": "partial",
-      "notes": "Access to independent, foreign-hosted news platforms like Reuters is frequently restricted as part of broader state efforts to control the media landscape.",
-      "source": "https://freedomhouse.org/country/vietnam/freedom-net/2024",
+      "source": "https://en.turkmen.news/news/dozens-of-foreign-websites-social-networks-blocked-in-turkmenistan/",
       "status": "reported",
       "evidence": "dedicated"
     },
@@ -2837,10 +2733,10 @@
       "subnational": false,
       "since": "September 2025",
       "since_iso": "2025-09-01",
-      "type": "complete",
-      "notes": "Banned due to lack of tools to protect children and risks of exploitation.",
-      "source": "https://protonvpn.com/blog/algeria-blocks-roblox",
-      "status": "in_force",
+      "type": "partial",
+      "notes": "Algeria blocked Roblox in September 2025 over child-safety concerns. The platform was reported to have returned in October 2026 under a preliminary partnership with the government, but in-game chat remains disabled for Algerian users until Arabic-language moderation and other safeguards are in place.",
+      "source": "https://www.pocketgamer.biz/algeria-lifts-ban-on-roblox-as-it-pens-new-partnership-to-train-local-game-developers/",
+      "status": "reported",
       "evidence": "dedicated"
     },
     {
@@ -2902,9 +2798,9 @@
       "subnational": false,
       "since": "October 2025",
       "since_iso": "2025-10-01",
-      "type": "complete",
-      "notes": "Blocked by the Iraqi government citing moral values and protection of minors.",
-      "source": "https://www.arabnews.com/node/2631762/middle-east",
+      "type": "partial",
+      "notes": "Iraq banned Roblox in October 2025, citing child safety, and lifted the ban for the summer of 2026. On 4 October 2026 the communications minister announced a new ban under a court ruling, said to last one week. The website loaded in OONI tests from October to December 2026, and we have not confirmed whether the game itself is still restricted.",
+      "source": "https://ultrairaq.ultrasawt.com/%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D8%B3%D9%86%D8%AF-%D9%8A%D8%B9%D9%84%D9%86-%D8%AD%D8%B8%D8%B1-%D8%B1%D9%88%D8%A8%D9%84%D9%88%D9%83%D8%B3-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%85%D8%A4%D9%82%D8%AA%D9%8B%D8%A7/%D9%81%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1",
       "status": "reported",
       "evidence": "dedicated"
     },
@@ -2930,9 +2826,9 @@
       "since_iso": "2020-01-01",
       "type": "complete",
       "notes": "Banned due to concerns regarding explicit language, violence, and inappropriate themes.",
-      "source": "",
+      "source": "https://www.thenationalnews.com/lifestyle/2025/08/27/is-roblox-safe-as-gulf-countries-ban-platform",
       "status": "reported",
-      "evidence": "uncorroborated"
+      "evidence": "dedicated"
     },
     {
       "platform": "Roblox",
@@ -2965,13 +2861,13 @@
       "country": "United Arab Emirates",
       "iso": "AE",
       "subnational": false,
-      "since": "2018",
-      "since_iso": "2018-01-01",
+      "since": "September 2025",
+      "since_iso": "2025-09-01",
       "type": "partial",
-      "notes": "Previously blocked over child safety concerns, though access was later restored.",
-      "source": "",
+      "notes": "In September 2025 Roblox switched off in-game chat and chat-based experiences for users in the UAE, following discussions with the telecoms regulator over child safety. The platform itself remains accessible. No restoration of chat has been announced as far as we could find.",
+      "source": "https://www.khaleejtimes.com/uae/roblox-chat-disabled-temporarily-safety-concerns",
       "status": "reported",
-      "evidence": "uncorroborated"
+      "evidence": "dedicated"
     },
     {
       "platform": "Rumble",
@@ -2982,22 +2878,22 @@
       "since_iso": "2025-02-01",
       "type": "complete",
       "notes": "In February 2025, Brazilian Supreme Court ordered the nationwide suspension of the platform after the company failed to comply with multiple court orders to remove specific content and appoint a legal representative.",
-      "source": "",
+      "source": "https://en.mercopress.com/2025/03/15/brazil-s-stf-upholds-ban-on-rumble",
       "status": "reported",
-      "evidence": "uncorroborated"
+      "evidence": "dedicated"
     },
     {
       "platform": "Rumble",
       "country": "People's Republic of China",
       "iso": "CN",
       "subnational": false,
-      "since": "Never allowed to operate",
+      "since": "Unknown",
       "since_iso": "",
       "type": "complete",
       "notes": "",
-      "source": "https://en.wikipedia.org/wiki/Internet_censorship_in_China",
+      "source": "https://en.greatfire.org/rumble.com",
       "status": "reported",
-      "evidence": "country-default"
+      "evidence": "dedicated"
     },
     {
       "platform": "Rumble",
@@ -3072,10 +2968,10 @@
       "since": "2022",
       "since_iso": "2022-01-01",
       "type": "complete",
-      "notes": "As countries closely aligning their foreign policy with the European Union, they have implemented restrictions matching the EU's comprehensive ban on RT broadcasting and distribution.",
-      "source": "",
+      "notes": "Albania, which aligns its foreign policy with the European Union, blocked Kremlin-controlled outlets including RT after Russia's 2022 invasion of Ukraine, covering online and audiovisual transmission. The legal instrument has not been identified, and the few recent OONI tests show no clear network-level block of rt.com.",
+      "source": "https://prishtinainsight.com/?p=33183",
       "status": "reported",
-      "evidence": "uncorroborated"
+      "evidence": "dedicated"
     },
     {
       "platform": "Russia Today",
@@ -3137,7 +3033,7 @@
       "since": "March 2022",
       "since_iso": "2022-03-01",
       "type": "partial",
-      "notes": "Broadcasting Decision CRTC 2022-68 removed RT and RT France from the list of non-Canadian services authorised for distribution, so Canadian television providers may no longer carry them. The measure covers broadcast carriage only; rt.com itself is not blocked and OONI measurements from Canada record no interference.",
+      "notes": "Broadcasting Decision CRTC 2022-68 removed RT and RT France from the list of non-Canadian services authorised for distribution, so Canadian television providers may no longer carry them. The measure covers broadcast carriage only; rt.com is not blocked, and OONI measurements from Canada show no pattern of network interference.",
       "source": "https://crtc.gc.ca/eng/archive/2022/2022-68.htm",
       "status": "in_force",
       "evidence": "dedicated"
@@ -3368,13 +3264,13 @@
       "country": "Montenegro",
       "iso": "ME",
       "subnational": false,
-      "since": "2022",
-      "since_iso": "2022-01-01",
+      "since": "April 2022",
+      "since_iso": "2022-04-01",
       "type": "complete",
-      "notes": "As countries closely aligning their foreign policy with the European Union, they have implemented restrictions matching the EU's comprehensive ban on RT broadcasting and distribution.",
-      "source": "",
+      "notes": "Montenegro's Agency for Electronic Media told service providers in April 2022 to remove RT and Sputnik content, and suspended licences, permits and distribution arrangements for them. It did so in line with the European Union's measures.",
+      "source": "https://www.epra.org/news_items/the-latest-reactions-by-media-regulatory-authorities-to-the-situation-in-ukraine",
       "status": "reported",
-      "evidence": "uncorroborated"
+      "evidence": "dedicated"
     },
     {
       "platform": "Russia Today",
@@ -3409,11 +3305,11 @@
       "subnational": false,
       "since": "2022",
       "since_iso": "2022-01-01",
-      "type": "complete",
-      "notes": "As countries closely aligning their foreign policy with the European Union, they have implemented restrictions matching the EU's comprehensive ban on RT broadcasting and distribution.",
-      "source": "",
+      "type": "partial",
+      "notes": "In 2022 North Macedonia's government applied its Law on Restrictive Measures to RT and Sputnik, and the media regulator told operators to stop retransmitting them. The measure covers rebroadcasting; OONI tests show no network-level block of rt.com.",
+      "source": "https://samoprasaj.mk/en/out-in-the-open/hundreds-of-foreign-channels-little-oversight-who-shapes-macedonias-tv-landscape/",
       "status": "reported",
-      "evidence": "uncorroborated"
+      "evidence": "dedicated"
     },
     {
       "platform": "Russia Today",
@@ -3514,7 +3410,7 @@
       "since": "August 2014",
       "since_iso": "2014-08-01",
       "type": "complete",
-      "notes": "Banned alongside other Russian state media after the annexation of Crimea and blocked at ISP level under sanctions decrees renewed since 2017. OONI recorded anomalies or confirmed blockpages in roughly 85% of Ukrainian measurements of rt.com.",
+      "notes": "Banned alongside other Russian state media after the annexation of Crimea and blocked at ISP level under sanctions decrees renewed since 2017. Freedom House describes implementation of website blocking as inconsistent. OONI measurements from late November to December 2026 recorded interference in about half of Ukrainian tests of rt.com.",
       "source": "https://freedomhouse.org/country/ukraine/freedom-net/2023",
       "status": "reported",
       "evidence": "dedicated"
@@ -3547,6 +3443,32 @@
     },
     {
       "platform": "Signal",
+      "country": "Myanmar",
+      "iso": "MM",
+      "subnational": false,
+      "since": "June 2024",
+      "since_iso": "2024-06-01",
+      "type": "complete",
+      "notes": "The authorities blocked Signal in June and July 2024, along with major VPNs, according to Freedom House. OONI measurements show most connection tests still failing in December 2026.",
+      "source": "https://freedomhouse.org/country/myanmar/freedom-net/2025",
+      "status": "reported",
+      "evidence": "dedicated"
+    },
+    {
+      "platform": "Signal",
+      "country": "Pakistan",
+      "iso": "PK",
+      "subnational": false,
+      "since": "2024",
+      "since_iso": "2024-01-01",
+      "type": "complete",
+      "notes": "Pakistani users reported Signal failing on mobile networks from mid-2024, and OONI reported in 2025 that it remained blocked. In tests from late November to December 2026, about 97% of connections failed. The Pakistan Telecommunication Authority has not acknowledged a block, and signal.org remains reachable.",
+      "source": "https://ooni.org/post/2025-media-censorship-in-india-and-pakistan/",
+      "status": "enforced",
+      "evidence": "dedicated"
+    },
+    {
+      "platform": "Signal",
       "country": "People's Republic of China",
       "iso": "CN",
       "subnational": false,
@@ -3555,19 +3477,6 @@
       "type": "complete",
       "notes": "",
       "source": "https://freedomhouse.org/country/china/freedom-net/2024",
-      "status": "reported",
-      "evidence": "dedicated"
-    },
-    {
-      "platform": "Signal",
-      "country": "Egypt",
-      "iso": "EG",
-      "subnational": false,
-      "since": "December 2016",
-      "since_iso": "2016-12-01",
-      "type": "complete",
-      "notes": "Egyptian ISPs blocked Signal in December 2016; Open Whisper Systems initially bypassed this using domain-fronting. While domain-fronting is no longer viable globally after major cloud providers disabled it, the block remains and users in Egypt must now rely on Signal's built-in TLS proxies or VPNs to connect.",
-      "source": "https://techcrunch.com/2016/12/26/1431709/",
       "status": "reported",
       "evidence": "dedicated"
     },
@@ -3593,7 +3502,7 @@
       "since_iso": "2021-01-01",
       "type": "complete",
       "notes": "Islamic Republic of Iran blocked Signal in January 2021 after millions of users migrated from WhatsApp over privacy-policy concerns. Authorities had labelled encrypted chat apps as criminal content and ordered them removed from local app stores; Signal reported that Iranian censors began dropping all Signal traffic and later added proxy support so users could reconnect.",
-      "source": "https://web.archive.org/web/20210204080512/https://www.washingtonpost.com/business/iranian-users-of-signal-messaging-service-say-app-blocked/2021/01/25/262b9a68-5f4b-11eb-a177-7765f29a9524_story.html",
+      "source": "https://freedomhouse.org/country/iran/freedom-net/2024",
       "status": "reported",
       "evidence": "dedicated"
     },
@@ -3632,9 +3541,9 @@
       "since_iso": "",
       "type": "complete",
       "notes": "",
-      "source": "https://en.wikipedia.org/wiki/Internet_in_Turkmenistan",
+      "source": "https://blog.torproject.org/Corruption-Control-Turkmenistan-internet-censorship-business",
       "status": "reported",
-      "evidence": "country-default"
+      "evidence": "dedicated"
     },
     {
       "platform": "Snapchat",
@@ -3644,7 +3553,7 @@
       "since": "10/12/2025",
       "since_iso": "2025-12-10",
       "type": "age",
-      "notes": "Australia's under-16 social media ban took effect on 10 December 2025, requiring covered platforms to prevent under-16s from holding accounts. In June 2026 the government moved to double fines amid evidence children were bypassing the ban.",
+      "notes": "Australia's under-16 social media minimum age took effect on 10 December 2025, requiring age-restricted platforms to take reasonable steps to stop under-16s holding accounts; eSafety names Snapchat among the ten platforms it treats as age-restricted. After eSafety found that most children with accounts had kept them, Parliament in September 2026 doubled the maximum court penalty to A$109.2 million and gave eSafety wider evidence-gathering powers. eSafety is investigating whether Snapchat is taking reasonable steps (along with Facebook, Instagram, TikTok and YouTube); no finding had been announced as of mid-December 2026.",
       "source": "https://web.archive.org/web/20260702020444/https://www.esafety.gov.au/about-us/industry-regulation/social-media-age-restrictions",
       "status": "in_force",
       "evidence": "dedicated"
@@ -3657,7 +3566,7 @@
       "since": "17/03/2026",
       "since_iso": "2026-03-17",
       "type": "age",
-      "notes": "Brazil's Digital Statute of Children and Adolescents (ECA Digital, Law 15,211/2025) took effect on 17 March 2026. Social media accounts for users under 16 must be linked to a legal guardian, and platforms must use reliable age verification — self-declaration alone is not allowed.",
+      "notes": "Brazil's Digital Statute of Children and Adolescents (ECA Digital, Law 15,211/2025) took effect on 17 March 2026. Social media accounts of users aged 16 or under must be linked to a legal guardian, and self-declaration alone is not accepted as age verification. The data protection authority (ANPD) published its final age-assurance guidance in December 2026 and says enforcement inspections under that stage begin on 18 March 2027.",
       "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15211.htm",
       "status": "in_force",
       "evidence": "dedicated"
@@ -3693,11 +3602,11 @@
       "country": "Gabon",
       "iso": "GA",
       "subnational": false,
-      "since": "February 2027",
-      "since_iso": "2027-02-01",
+      "since": "April 2027",
+      "since_iso": "2027-04-01",
       "type": "age",
-      "notes": "Gabon's Ordinance No. 0011/PR/2026 (signed 26 February 2026; published 8 April 2026) sets a digital age of majority of 16 and requires parental consent for under-16 social media access. Platforms must verify users with more than an age or ID check alone — name, address and Personal Identification Number (NIP) — ending online anonymity. Operators have a 12-month transition period, with full compliance expected by February 2027.",
-      "source": "https://www.biometricupdate.com/202604/gabon-institutes-social-media-age-verification-for-under-16s",
+      "notes": "Gabon's Ordinance No. 0011/PR/2026, ratified and amended by Law No. 003/2026 of 5 October 2026, sets a digital age of majority of 16. The text bars under-16s from creating social media accounts, although another article allows restricted features with formal parental consent, and users must identify themselves with their name, address, phone number and, where applicable, Personal Identification Number. Platforms have 12 months from publication to introduce age checks at sign-up, which points to April 2027 on the ordinance's publication date.",
+      "source": "https://journal-officiel.ga/22686-003-2026/",
       "status": "scheduled",
       "evidence": "dedicated"
     },
@@ -3748,7 +3657,7 @@
       "since": "01/11/2026",
       "since_iso": "2026-11-01",
       "type": "age",
-      "notes": "Türkiye's parliament passed a law in April 2026 banning social media services for children under 15. The implementing regulation, published in the Official Gazette in October 2026, took effect on 1 November 2026: platforms must use age verification to block under-15 sign-ups, verify existing accounts and close confirmed under-15 ones by 31 March 2027, and give 15–17-year-olds private-by-default accounts, no livestreaming or personalised ads, and parental control tools. A separate e-government (e-Devlet) real-ID login scheme for all users was still a draft as of April 2026.",
+      "notes": "Türkiye's parliament passed a law in April 2026 banning social media services for children under 15, and the implementing regulation took effect on 1 November 2026. Platforms must use age verification to block under-15 sign-ups and verify existing accounts by 31 March 2027, using a token obtained through e-Devlet that shows only the age band. 15–17-year-olds get private-by-default accounts, no livestreaming or personalised ads, and parental control tools.",
       "source": "https://www.dailysabah.com/turkiye/turkiye-sets-nov-1-start-for-child-focused-social-media-ban/news",
       "status": "reported",
       "evidence": "dedicated"
@@ -3775,7 +3684,7 @@
       "since_iso": "2027-06-01",
       "type": "age",
       "notes": "United Arab Emirates Cabinet resolution (announced 18 June 2026) bars children under 15 from creating, using or operating personal social media accounts. Platforms must use robust age-verification — including digital identity and AI-supported checks; self-declaration alone is not accepted — with enhanced safeguards for users aged 15 to under 16. Phase one covers X, Facebook, Instagram, Snapchat and TikTok. Platforms have a 12-month transition, with full compliance expected by June 2027.",
-      "source": "https://www.alusra.gov.ae/en/news/cabinet-children-social-media-access/",
+      "source": "https://www.thenationalnews.com/news/uae/2026/06/19/uae-names-online-platforms-included-in-under-15s-social-media-restrictions/",
       "status": "scheduled",
       "evidence": "dedicated"
     },
@@ -3787,7 +3696,7 @@
       "since": "Never launched",
       "since_iso": "",
       "type": "complete",
-      "notes": "Spotify has never opened a mainland People's Republic of China service and does not list the territory among its supported markets. The site is also unreachable from Chinese networks rather than merely absent: OONI recorded anomalies in about 96% of measurements of spotify.com from People's Republic of China.",
+      "notes": "Spotify has never opened a service in mainland China and does not list it among its supported markets. The site is also unreachable from Chinese networks: most OONI measurements of spotify.com from China in late 2026 showed interference.",
       "source": "https://support.spotify.com/us/article/full-list-of-territories-where-spotify-is-available/",
       "status": "in_force",
       "evidence": "dedicated"
@@ -3813,10 +3722,10 @@
       "since": "Longstanding",
       "since_iso": "",
       "type": "complete",
-      "notes": "Unavailable due to a combination of Spotify's compliance with US sanctions and local internet censorship.",
-      "source": "https://en.wikipedia.org/wiki/Internet_censorship_in_Iran",
-      "status": "reported",
-      "evidence": "country-default"
+      "notes": "Iran is not among the countries where Spotify offers its service. OONI tests in late 2026 showed spotify.com reachable at network level.",
+      "source": "https://support.spotify.com/us/article/where-spotify-is-available/",
+      "status": "in_force",
+      "evidence": "dedicated"
     },
     {
       "platform": "Spotify",
@@ -3862,11 +3771,11 @@
       "country": "United Kingdom",
       "iso": "GB",
       "subnational": false,
-      "since": "August 2025",
-      "since_iso": "2025-08-01",
+      "since": "July 2025",
+      "since_iso": "2025-07-01",
       "type": "age",
-      "notes": "Spotify introduced facial age checks (via Yoti) for United Kingdom users in August 2025 to comply with the Online Safety Act, gating 18+ content such as explicit music videos.",
-      "source": "https://www.computing.co.uk/news/2025/legislation-regulation/spotify-introduces-facial-age-checks-in-uk",
+      "notes": "Spotify introduced facial age checks (via Yoti) for United Kingdom users in July 2025 under the Online Safety Act, with ID as a fallback, to gate 18+ content such as explicit music videos.",
+      "source": "https://www.engadget.com/entertainment/streaming/spotify-now-requires-face-scans-to-access-age-restricted-content-in-the-uk-210738192.html",
       "status": "reported",
       "evidence": "dedicated"
     },
@@ -3875,10 +3784,10 @@
       "country": "Australia",
       "iso": "AU",
       "subnational": false,
-      "since": "2024",
-      "since_iso": "2024-01-01",
+      "since": "10/12/2025",
+      "since_iso": "2025-12-10",
       "type": "age",
-      "notes": "Age verification required to access specific content in compliance with Australian online safety legislation.",
+      "notes": "Substack says Australia's Online Safety Act has required it to verify the age of users in Australia since 10 December 2025, the day the under-16 social media minimum age took effect. Australian users are asked to pass an age check (facial age estimation or ID through a third-party provider) and report being locked out of their accounts until they show they are over 16. Substack is not among the ten platforms eSafety names as age-restricted, so the check rests on Substack's own reading of the law.",
       "source": "https://on.substack.com/p/our-position-on-the-online-safety",
       "status": "in_force",
       "evidence": "dedicated"
@@ -3888,13 +3797,13 @@
       "country": "People's Republic of China",
       "iso": "CN",
       "subnational": false,
-      "since": "Forever",
-      "since_iso": "",
+      "since": "April 2022",
+      "since_iso": "2022-04-01",
       "type": "complete",
-      "notes": "Substack is blocked by the Great Firewall in mainland People's Republic of China.",
-      "source": "https://en.wikipedia.org/wiki/Internet_censorship_in_China",
+      "notes": "Substack is blocked by the Great Firewall in mainland China. GreatFire has recorded interference with substack.com since April 2022.",
+      "source": "https://en.greatfire.org/substack.com",
       "status": "reported",
-      "evidence": "country-default"
+      "evidence": "dedicated"
     },
     {
       "platform": "Substack",
@@ -3906,19 +3815,6 @@
       "type": "complete",
       "notes": "",
       "source": "",
-      "status": "reported",
-      "evidence": "country-default"
-    },
-    {
-      "platform": "Substack",
-      "country": "Islamic Republic of Iran",
-      "iso": "IR",
-      "subnational": false,
-      "since": "Forever",
-      "since_iso": "",
-      "type": "complete",
-      "notes": "Substack is blocked in Islamic Republic of Iran under the country's stringent internet censorship policies.",
-      "source": "https://en.wikipedia.org/wiki/Internet_censorship_in_Iran",
       "status": "reported",
       "evidence": "country-default"
     },
@@ -3953,10 +3849,10 @@
       "country": "United Kingdom",
       "iso": "GB",
       "subnational": false,
-      "since": "2024",
-      "since_iso": "2024-01-01",
+      "since": "2025",
+      "since_iso": "2025-01-01",
       "type": "age",
-      "notes": "Age verification required to access certain material due to the United Kingdom Online Safety Act.",
+      "notes": "Under the United Kingdom Online Safety Act, Substack asks viewers to confirm their age before seeing content labelled as falling in restricted categories, on the web and in the app.",
       "source": "https://on.substack.com/p/our-position-on-the-online-safety",
       "status": "in_force",
       "evidence": "dedicated"
@@ -3984,19 +3880,6 @@
       "type": "complete",
       "notes": "",
       "source": "https://freedomhouse.org/country/china/freedom-net/2024",
-      "status": "reported",
-      "evidence": "dedicated"
-    },
-    {
-      "platform": "Telegram",
-      "country": "Cuba",
-      "iso": "CU",
-      "subnational": false,
-      "since": "13/07/2021",
-      "since_iso": "2021-07-13",
-      "type": "complete",
-      "notes": "The Cuban Government has decided to shut off access to Telegram ever since the 2021 anti-government protests.",
-      "source": "https://freedomhouse.org/country/cuba/freedom-net/2022",
       "status": "reported",
       "evidence": "dedicated"
     },
@@ -4070,25 +3953,25 @@
       "country": "Pakistan",
       "iso": "PK",
       "subnational": false,
-      "since": "18/11/2017",
-      "since_iso": "2017-11-18",
+      "since": "16/12/2023",
+      "since_iso": "2023-12-16",
       "type": "complete",
-      "notes": "",
-      "source": "",
-      "status": "reported",
-      "evidence": "uncorroborated"
+      "notes": "Pakistan has blocked Telegram since 16 December 2023, according to OONI measurements, without a public announcement. Telegram was also blocked temporarily during the November 2017 protests and later restored. Some providers block only the web versions, while others block the app as well.",
+      "source": "https://explorer.ooni.org/findings/2025-pakistan-blocked-telegram",
+      "status": "enforced",
+      "evidence": "dedicated"
     },
     {
       "platform": "Telegram",
       "country": "Russia",
       "iso": "RU",
       "subnational": false,
-      "since": "10/02/2026",
-      "since_iso": "2026-02-10",
+      "since": "March 2026",
+      "since_iso": "2026-03-01",
       "type": "complete",
-      "notes": "After regional blocks in Chechnya and Dagestan and nationwide call restrictions from August 2025, Roskomnadzor moved to block Telegram outright on 10 February 2026, citing non-compliance with Russian law.",
-      "source": "https://en.zona.media/article/2026/04/07/russian_internet_censorship_2026",
-      "status": "reported",
+      "notes": "After restricting calls from August 2025, Roskomnadzor announced new restrictions on Telegram on 10 February 2026, citing non-compliance with Russian law. OONI measurements show many providers blocking the app from around 20 March 2026, and it remains largely inaccessible without circumvention tools.",
+      "source": "https://explorer.ooni.org/findings/2026-russia-blocked-telegram",
+      "status": "enforced",
       "evidence": "dedicated"
     },
     {
@@ -4098,9 +3981,22 @@
       "subnational": false,
       "since": "20/08/2023",
       "since_iso": "2023-08-20",
-      "type": "complete",
-      "notes": "Somalia's communications ministry ordered ISPs to block Telegram on 20 August 2023, citing use by terrorists and other groups to spread propaganda, misinformation and graphic content.",
+      "type": "partial",
+      "notes": "Somalia's communications ministry ordered internet providers to block Telegram in August 2023, citing its use to spread militant propaganda and graphic content. The order has not been reported as withdrawn, but network measurements during 2026 show Telegram reachable, so enforcement appears weak or absent.",
       "source": "https://www.reuters.com/world/africa/somalia-bans-tiktok-telegram-1xbet-over-horrific-content-misinformation-2023-08-21/",
+      "status": "reported",
+      "evidence": "dedicated"
+    },
+    {
+      "platform": "Telegram",
+      "country": "Tanzania",
+      "iso": "TZ",
+      "subnational": false,
+      "since": "2025",
+      "since_iso": "2025-01-01",
+      "type": "partial",
+      "notes": "Telegram has failed on many Tanzanian networks since at least 2025, and users often need a VPN. About six in ten OONI tests failed from late November to December 2026, while some networks still reached it. The government has not published a blocking order.",
+      "source": "https://www.heise.de/en/news/Tanzania-Internet-blockade-ended-after-five-days-WhatsApp-Co-still-blocked-11040170.html",
       "status": "reported",
       "evidence": "dedicated"
     },
@@ -4113,9 +4009,9 @@
       "since_iso": "",
       "type": "complete",
       "notes": "",
-      "source": "https://en.wikipedia.org/wiki/Internet_in_Turkmenistan",
+      "source": "https://en.turkmen.news/news/dozens-of-foreign-websites-social-networks-blocked-in-turkmenistan/",
       "status": "reported",
-      "evidence": "country-default"
+      "evidence": "dedicated"
     },
     {
       "platform": "Telegram",
@@ -4124,10 +4020,10 @@
       "subnational": false,
       "since": "21/05/2025",
       "since_iso": "2025-05-21",
-      "type": "complete",
-      "notes": "Vietnam ordered telecom providers to block Telegram in May 2025 over non-compliance and widespread illegal content on the platform.",
-      "source": "https://vietnamnet.vn/en/vietnam-to-block-telegram-telecom-firms-must-report-by-june-2-2404153.html",
-      "status": "reported",
+      "type": "partial",
+      "notes": "Vietnam ordered telecoms providers to block Telegram in May 2025 over non-compliance and illegal content. OONI measurements show the block was in place from 25 May and lifted on 10 July 2025, and Telegram has generally been reachable since. We found no official announcement withdrawing the order.",
+      "source": "https://explorer.ooni.org/findings/2025-vietnam-blocked-telegram",
+      "status": "enforced",
       "evidence": "dedicated"
     },
     {
@@ -4138,7 +4034,7 @@
       "since": "10/12/2025",
       "since_iso": "2025-12-10",
       "type": "age",
-      "notes": "Australia's under-16 social media ban took effect on 10 December 2025, requiring covered platforms to prevent under-16s from holding accounts. eSafety lists Threads among the age-restricted platforms alongside Facebook, Instagram, TikTok, X and others. In June 2026 the government moved to double fines amid evidence children were bypassing the ban.",
+      "notes": "Australia's under-16 social media minimum age took effect on 10 December 2025, requiring age-restricted platforms to take reasonable steps to stop under-16s holding accounts. eSafety lists Threads among the age-restricted platforms alongside Facebook, Instagram, TikTok, X and others. After eSafety found that most children with accounts had kept them, Parliament in September 2026 doubled the maximum court penalty to A$109.2 million and gave eSafety wider evidence-gathering powers. A High Court challenge to the law was heard on 3-4 November 2026 and had not been decided as of mid-December 2026.",
       "source": "https://web.archive.org/web/20260702020444/https://www.esafety.gov.au/about-us/industry-regulation/social-media-age-restrictions",
       "status": "in_force",
       "evidence": "dedicated"
@@ -4151,7 +4047,7 @@
       "since": "17/03/2026",
       "since_iso": "2026-03-17",
       "type": "age",
-      "notes": "Brazil's Digital Statute of Children and Adolescents (ECA Digital, Law 15,211/2025) took effect on 17 March 2026. Social media accounts for users under 16 must be linked to a legal guardian, and platforms must use reliable age verification — self-declaration alone is not allowed.",
+      "notes": "Brazil's Digital Statute of Children and Adolescents (ECA Digital, Law 15,211/2025) took effect on 17 March 2026. Social media accounts of users aged 16 or under must be linked to a legal guardian, and self-declaration alone is not accepted as age verification. The data protection authority (ANPD) published its final age-assurance guidance in December 2026 and says enforcement inspections under that stage begin on 18 March 2027.",
       "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15211.htm",
       "status": "in_force",
       "evidence": "dedicated"
@@ -4200,11 +4096,11 @@
       "country": "Gabon",
       "iso": "GA",
       "subnational": false,
-      "since": "February 2027",
-      "since_iso": "2027-02-01",
+      "since": "April 2027",
+      "since_iso": "2027-04-01",
       "type": "age",
-      "notes": "Gabon's Ordinance No. 0011/PR/2026 (signed 26 February 2026; published 8 April 2026) sets a digital age of majority of 16 and requires parental consent for under-16 social media access. Platforms must verify users with more than an age or ID check alone — name, address and Personal Identification Number (NIP) — ending online anonymity. Operators have a 12-month transition period, with full compliance expected by February 2027.",
-      "source": "https://www.biometricupdate.com/202604/gabon-institutes-social-media-age-verification-for-under-16s",
+      "notes": "Gabon's Ordinance No. 0011/PR/2026, ratified and amended by Law No. 003/2026 of 5 October 2026, sets a digital age of majority of 16. The text bars under-16s from creating social media accounts, although another article allows restricted features with formal parental consent, and users must identify themselves with their name, address, phone number and, where applicable, Personal Identification Number. Platforms have 12 months from publication to introduce age checks at sign-up, which points to April 2027 on the ordinance's publication date.",
+      "source": "https://journal-officiel.ga/22686-003-2026/",
       "status": "scheduled",
       "evidence": "dedicated"
     },
@@ -4255,7 +4151,7 @@
       "since": "July 2023",
       "since_iso": "2023-07-01",
       "type": "complete",
-      "notes": "Russia blocked Threads the day after its July 2023 launch. Meta is designated an extremist organisation and its other social products (Facebook, Instagram) have been banned since 2022, so Threads is inaccessible without a VPN.",
+      "notes": "A senior State Duma member said in July 2023, a day after its launch, that Threads was de facto blocked in Russia because it relies on Instagram's infrastructure. Meta is designated an extremist organisation and Instagram and Facebook have been blocked since 2022.",
       "source": "https://www.themoscowtimes.com/2023/07/07/russia-blocks-metas-twitter-competitor-app-lawmaker-a81773",
       "status": "reported",
       "evidence": "dedicated"
@@ -4268,8 +4164,8 @@
       "since": "01/11/2026",
       "since_iso": "2026-11-01",
       "type": "age",
-      "notes": "Türkiye's parliament passed a law in April 2026 banning social media services for children under 15. The implementing regulation, published in the Official Gazette in October 2026, took effect on 1 November 2026: platforms must use age verification to block under-15 sign-ups, verify existing accounts and close confirmed under-15 ones by 31 March 2027, and give 15–17-year-olds private-by-default accounts, no livestreaming or personalised ads, and parental control tools. A separate e-government (e-Devlet) real-ID login scheme for all users was still a draft as of April 2026.",
-      "source": "https://www.aljazeera.com/news/2026/4/23/turkiye-mps-pass-bill-to-restrict-social-media-use-for-children-under-15",
+      "notes": "Türkiye's parliament passed a law in April 2026 banning social media services for children under 15, and the implementing regulation took effect on 1 November 2026. Platforms must use age verification to block under-15 sign-ups, through an e-Devlet government portal token that passes on only an age band, and complete checks on existing accounts by 31 March 2027. 15–17-year-olds get private-by-default accounts and no livestreaming or personalised ads. Published lists of covered services do not name Threads; its inclusion rests on it being a social network.",
+      "source": "https://www.techtimes.com/articles/329876/20261102/turkey-activates-social-media-ban-under-15s-requiring-state-age-token-every-new-account.htm",
       "status": "reported",
       "evidence": "dedicated"
     },
@@ -4307,7 +4203,7 @@
       "since": "10/12/2025",
       "since_iso": "2025-12-10",
       "type": "age",
-      "notes": "Australia's under-16 social media ban took effect on 10 December 2025, requiring covered platforms to prevent under-16s from holding accounts. In June 2026 the government moved to double fines amid evidence children were bypassing the ban.",
+      "notes": "Australia's under-16 social media minimum age took effect on 10 December 2025, requiring age-restricted platforms to take reasonable steps to stop under-16s holding accounts; eSafety names TikTok among the ten platforms it treats as age-restricted. Parliament doubled the maximum court penalty to A$109.2 million and widened eSafety's evidence-gathering powers in September 2026. On 9 December 2026 eSafety issued TikTok a A$364,000 infringement notice, its first under the law, for allegedly failing to hand over documents for its investigation into TikTok's compliance; the notice is not a finding that TikTok breached the age rule itself.",
       "source": "https://web.archive.org/web/20260702020444/https://www.esafety.gov.au/about-us/industry-regulation/social-media-age-restrictions",
       "status": "in_force",
       "evidence": "dedicated"
@@ -4320,7 +4216,7 @@
       "since": "17/03/2026",
       "since_iso": "2026-03-17",
       "type": "age",
-      "notes": "Brazil's Digital Statute of Children and Adolescents (ECA Digital, Law 15,211/2025) took effect on 17 March 2026. Social media accounts for users under 16 must be linked to a legal guardian, and platforms must use reliable age verification — self-declaration alone is not allowed.",
+      "notes": "Brazil's Digital Statute of Children and Adolescents (ECA Digital, Law 15,211/2025) took effect on 17 March 2026. Social media accounts of users aged 16 or under must be linked to a legal guardian, and self-declaration alone is not accepted as age verification. The data protection authority (ANPD) published its final age-assurance guidance in December 2026 and says enforcement inspections under that stage begin on 18 March 2027.",
       "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15211.htm",
       "status": "in_force",
       "evidence": "dedicated"
@@ -4369,11 +4265,11 @@
       "country": "Gabon",
       "iso": "GA",
       "subnational": false,
-      "since": "February 2027",
-      "since_iso": "2027-02-01",
+      "since": "April 2027",
+      "since_iso": "2027-04-01",
       "type": "age",
-      "notes": "Gabon's Ordinance No. 0011/PR/2026 (signed 26 February 2026; published 8 April 2026) sets a digital age of majority of 16 and requires parental consent for under-16 social media access. Platforms must verify users with more than an age or ID check alone — name, address and Personal Identification Number (NIP) — ending online anonymity. Operators have a 12-month transition period, with full compliance expected by February 2027.",
-      "source": "https://www.biometricupdate.com/202604/gabon-institutes-social-media-age-verification-for-under-16s",
+      "notes": "Gabon's Ordinance No. 0011/PR/2026, ratified and amended by Law No. 003/2026 of 5 October 2026, sets a digital age of majority of 16. The text bars under-16s from creating social media accounts, although another article allows restricted features with formal parental consent, and users must identify themselves with their name, address, phone number and, where applicable, Personal Identification Number. Platforms have 12 months from publication to introduce age checks at sign-up, which points to April 2027 on the ordinance's publication date.",
+      "source": "https://journal-officiel.ga/22686-003-2026/",
       "status": "scheduled",
       "evidence": "dedicated"
     },
@@ -4434,11 +4330,11 @@
       "country": "Kyrgyzstan",
       "iso": "KG",
       "subnational": false,
-      "since": "2024",
-      "since_iso": "2024-01-01",
-      "type": "complete",
-      "notes": "Kyrgyzstan blocked TikTok over content-moderation concerns; a February 2026 government proposal to lift the ban remains unresolved.",
-      "source": "https://freedomhouse.org/country/kyrgyzstan/freedom-net/2024",
+      "since": "April 2024",
+      "since_iso": "2024-04-01",
+      "type": "partial",
+      "notes": "Kyrgyzstan blocked TikTok in April 2024 under its child-protection law. In June 2026 the security service said it would reopen fully only once equipment to filter specific content is in place. Network tests since October 2026 show TikTok loading on most tested connections, but we found no official announcement lifting the block.",
+      "source": "https://24.kg/vlast/376524_vgknb_rasskazali_pri_kakom_uslovii_otkroyut_TikTok_vkyirgyizstane/",
       "status": "reported",
       "evidence": "dedicated"
     },
@@ -4450,8 +4346,8 @@
       "since": "01/06/2026",
       "since_iso": "2026-06-01",
       "type": "age",
-      "notes": "Malaysia's under-16 social media rule took effect on 1 June 2026 under the Child Protection Code, with a grace period for platforms to complete age checks. Platforms must verify users' ages and stop under-16s registering accounts, or face penalties of up to RM10 million. Communications Minister Fahmi Fadzil said on 19 December 2026 that under-16s would be barred from opening accounts from 1 January 2027.",
-      "source": "https://www.malaymail.com/news/malaysia/2026/06/01/malaysias-under-16-social-media-rule-starts-today-what-parents-need-to-know/221674",
+      "notes": "Malaysia's under-16 social media rule took effect on 1 June 2026 under the Child Protection Code, barring under-16s from registering accounts, with a grace period for platforms to complete age checks. It applies to licensed services with at least eight million users in Malaysia, with Facebook, Instagram, TikTok and YouTube named, and penalties of up to RM10 million. The Malaysian Communications and Multimedia Commission (MCMC) is due to start auditing age checks in January 2027 and has yet to set out how existing accounts will be handled after that.",
+      "source": "https://newswav.com/article/under-16-social-media-ban-malaysia-what-starts-1-january-2027-A2612_AirDjN",
       "status": "reported",
       "evidence": "dedicated"
     },
@@ -4476,9 +4372,9 @@
       "since": "13/08/2026",
       "since_iso": "2026-08-13",
       "type": "partial",
-      "notes": "TikTok has been inaccessible in Oman since 13 August 2026 — the second disruption in about 18 months — with no official announcement. When users reported the same problem in April 2025, the telecom regulator blamed 'technical reasons' rather than acknowledge a ban. Proton VPN's Observatory recorded a 350% spike in Omani sign-ups as access failed; locals speculate the block followed a one-year prison sentence handed to a creator over a livestream deemed to violate public morals.",
-      "source": "https://protonvpn.com/blog/is-tiktok-banned-oman",
-      "status": "in_force",
+      "notes": "TikTok became unreachable for many users in Oman from 13 August 2026 with no official announcement. A local outlet reported on 13 September 2026 that access had been restored, but OONI measurements from October to December 2026 still showed about a quarter to a third of tests failing. Whether any deliberate restriction remains is unconfirmed.",
+      "source": "https://techoman.om/tiktok-access-fully-restored-sultanate-of-oman/",
+      "status": "reported",
       "evidence": "dedicated"
     },
     {
@@ -4489,7 +4385,7 @@
       "since": "August 2023",
       "since_iso": "2023-08-01",
       "type": "partial",
-      "notes": "Somalia ordered TikTok blocked in August 2023 over explicit content and extremism, but enforcement has been inconsistent.",
+      "notes": "Somalia ordered internet providers to block TikTok in August 2023, citing explicit content and extremism. The order has not been reported as withdrawn, but enforcement has been weak and recent network measurements, though limited, show TikTok loading.",
       "source": "https://www.reuters.com/world/africa/somalia-bans-tiktok-telegram-1xbet-over-horrific-content-misinformation-2023-08-21/",
       "status": "reported",
       "evidence": "dedicated"
@@ -4502,7 +4398,7 @@
       "since": "01/11/2026",
       "since_iso": "2026-11-01",
       "type": "age",
-      "notes": "Türkiye's parliament passed a law in April 2026 banning social media services for children under 15. The implementing regulation, published in the Official Gazette in October 2026, took effect on 1 November 2026: platforms must use age verification to block under-15 sign-ups, verify existing accounts and close confirmed under-15 ones by 31 March 2027, and give 15–17-year-olds private-by-default accounts, no livestreaming or personalised ads, and parental control tools. A separate e-government (e-Devlet) real-ID login scheme for all users was still a draft as of April 2026.",
+      "notes": "Türkiye's parliament passed a law in April 2026 banning social media services for children under 15, and the implementing regulation took effect on 1 November 2026. Platforms must use age verification to block under-15 sign-ups and verify existing accounts by 31 March 2027, using a token obtained through e-Devlet that shows only the age band. 15–17-year-olds get private-by-default accounts, no livestreaming or personalised ads, and parental control tools.",
       "source": "https://www.dailysabah.com/turkiye/turkiye-sets-nov-1-start-for-child-focused-social-media-ban/news",
       "status": "reported",
       "evidence": "dedicated"
@@ -4516,9 +4412,9 @@
       "since_iso": "",
       "type": "complete",
       "notes": "",
-      "source": "https://en.wikipedia.org/wiki/Internet_in_Turkmenistan",
+      "source": "https://blog.torproject.org/Corruption-Control-Turkmenistan-internet-censorship-business",
       "status": "reported",
-      "evidence": "country-default"
+      "evidence": "dedicated"
     },
     {
       "platform": "TikTok",
@@ -4529,7 +4425,7 @@
       "since_iso": "2027-06-01",
       "type": "age",
       "notes": "United Arab Emirates Cabinet resolution (announced 18 June 2026) bars children under 15 from creating, using or operating personal social media accounts. Platforms must use robust age-verification — including digital identity and AI-supported checks; self-declaration alone is not accepted — with enhanced safeguards for users aged 15 to under 16. Phase one covers X, Facebook, Instagram, Snapchat and TikTok. Platforms have a 12-month transition, with full compliance expected by June 2027.",
-      "source": "https://www.alusra.gov.ae/en/news/cabinet-children-social-media-access/",
+      "source": "https://www.thenationalnews.com/news/uae/2026/06/19/uae-names-online-platforms-included-in-under-15s-social-media-restrictions/",
       "status": "scheduled",
       "evidence": "dedicated"
     },
@@ -4541,8 +4437,21 @@
       "since": "July 2021",
       "since_iso": "2021-07-01",
       "type": "complete",
-      "notes": "Uzbekistan has blocked TikTok since July 2021 for violating personal-data localisation rules (Uzbek users' data must be stored on servers in the country). As of late 2025 it remained officially blocked and was still listed on the personal-data violators register — even while registering as a major e-service taxpayer.",
+      "notes": "Uzbekistan has blocked TikTok since July 2021 for violating personal-data localisation rules, which require Uzbek users' data to be stored on servers in the country. The block was still officially in place in late 2025, and OONI measurements in November and December 2026 show TikTok still unreachable.",
       "source": "https://kun.uz/en/news/2025/10/31/banned-but-paying-taxes-tiktok-listed-among-uzbekistans-major-e-service-taxpayers",
+      "status": "reported",
+      "evidence": "dedicated"
+    },
+    {
+      "platform": "Tinder",
+      "country": "Belarus",
+      "iso": "BY",
+      "subnational": false,
+      "since": "15/02/2024",
+      "since_iso": "2024-02-15",
+      "type": "complete",
+      "notes": "Match Group ended Tinder's service in Belarus on 15 February 2024. The company gave no immediate reason; security forces had reportedly used the app to identify protesters.",
+      "source": "https://www.rferl.org/a/belarus-tinder-ending-valentines/32776400.html",
       "status": "reported",
       "evidence": "dedicated"
     },
@@ -4594,9 +4503,35 @@
       "since_iso": "2020-09-01",
       "type": "complete",
       "notes": "Blocked by the Pakistan Telecommunication Authority (PTA) alongside other dating apps for 'immoral and indecent' content.",
-      "source": "",
+      "source": "https://www.aljazeera.com/news/2020/09/pakistan-blocks-tinder-dating-apps-immoral-content-200902103201902.html",
       "status": "reported",
-      "evidence": "uncorroborated"
+      "evidence": "dedicated"
+    },
+    {
+      "platform": "Tinder",
+      "country": "Russia",
+      "iso": "RU",
+      "subnational": false,
+      "since": "30/06/2023",
+      "since_iso": "2023-06-30",
+      "type": "complete",
+      "notes": "Match Group withdrew Tinder and its other dating apps from Russia on 30 June 2023, citing the protection of human rights. This is the company's own withdrawal, not a state block.",
+      "source": "https://www.russianlife.com/the-russia-file/tinder-breaks-up-with-belarus/",
+      "status": "reported",
+      "evidence": "dedicated"
+    },
+    {
+      "platform": "Tinder",
+      "country": "Saudi Arabia",
+      "iso": "SA",
+      "subnational": false,
+      "since": "29/07/2026",
+      "since_iso": "2026-07-29",
+      "type": "complete",
+      "notes": "Saudi networks began blocking tinder.com on 29 July 2026, according to OONI, which first saw the block on Mobily. Measurements from August to December 2026 show more than nine in ten tests failing. No official order has been published.",
+      "source": "https://explorer.ooni.org/findings/305408501600",
+      "status": "enforced",
+      "evidence": "dedicated"
     },
     {
       "platform": "Tinder",
@@ -4619,9 +4554,9 @@
       "since": "10/12/2025",
       "since_iso": "2025-12-10",
       "type": "age",
-      "notes": "Australia's under-16 social media ban took effect on 10 December 2025, requiring covered platforms to prevent under-16s from holding accounts. In June 2026 the government moved to double fines amid evidence children were bypassing the ban.",
-      "source": "https://web.archive.org/web/20260702020444/https://www.esafety.gov.au/about-us/industry-regulation/social-media-age-restrictions",
-      "status": "in_force",
+      "notes": "Tumblr's terms of service set a minimum age of 16 for users in Australia, against 13 in most other countries, in line with the under-16 social media minimum age that took effect on 10 December 2025. Tumblr is not among the ten platforms eSafety has named as age-restricted and eSafety has not said publicly whether it considers Tumblr covered, so the rule is Tumblr's own. The terms were last modified on 16 January 2026 and the September 2024 version did not mention Australia, so the exact date Tumblr introduced the rule is not confirmed; Tumblr has not announced age checks for Australian users.",
+      "source": "https://www.tumblr.com/policy/en/terms-of-service",
+      "status": "reported",
       "evidence": "dedicated"
     },
     {
@@ -4632,9 +4567,22 @@
       "since": "17/03/2026",
       "since_iso": "2026-03-17",
       "type": "age",
-      "notes": "Brazil's Digital Statute of Children and Adolescents (ECA Digital, Law 15,211/2025) took effect on 17 March 2026. Social media accounts for users under 16 must be linked to a legal guardian, and platforms must use reliable age verification — self-declaration alone is not allowed.",
+      "notes": "Brazil's Digital Statute of Children and Adolescents (ECA Digital, Law 15,211/2025) took effect on 17 March 2026. Social media accounts of users aged 16 or under must be linked to a legal guardian, and self-declaration alone is not accepted as age verification. The data protection authority (ANPD) published its final age-assurance guidance in December 2026 and says enforcement inspections under that stage begin on 18 March 2027.",
       "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15211.htm",
       "status": "in_force",
+      "evidence": "dedicated"
+    },
+    {
+      "platform": "Tumblr",
+      "country": "Pakistan",
+      "iso": "PK",
+      "subnational": false,
+      "since": "Unknown",
+      "since_iso": "",
+      "type": "complete",
+      "notes": "Tumblr appeared on a list of sites to be blocked in Pakistan that Dawn reported in 2016. OONI measurements show its website failing on almost every test from July 2025 to December 2026. No current order has been published, and we have not established when the present block began.",
+      "source": "https://www.dawn.com/news/1260172",
+      "status": "reported",
       "evidence": "dedicated"
     },
     {
@@ -4642,13 +4590,13 @@
       "country": "People's Republic of China",
       "iso": "CN",
       "subnational": false,
-      "since": "2016",
-      "since_iso": "2016-01-01",
+      "since": "May 2016",
+      "since_iso": "2016-05-01",
       "type": "complete",
-      "notes": "Blocked by the Great Firewall due to censorship and adult content.",
-      "source": "https://en.wikipedia.org/wiki/Internet_censorship_in_China",
+      "notes": "Tumblr became largely inaccessible in mainland China in late May 2016 and remains blocked. The authorities have not given a reason.",
+      "source": "https://techcrunch.com/2016/06/01/tumblr-blocked-in-china-before-tiananmen-square-massacre-anniversary/",
       "status": "reported",
-      "evidence": "country-default"
+      "evidence": "dedicated"
     },
     {
       "platform": "Tumblr",
@@ -4678,19 +4626,6 @@
     },
     {
       "platform": "Tumblr",
-      "country": "Kazakhstan",
-      "iso": "KZ",
-      "subnational": false,
-      "since": "2016",
-      "since_iso": "2016-01-01",
-      "type": "complete",
-      "notes": "Blocked over concerns of religious extremism and sensitive material.",
-      "source": "https://freedomhouse.org/country/kazakhstan/freedom-net/2016",
-      "status": "reported",
-      "evidence": "dedicated"
-    },
-    {
-      "platform": "Tumblr",
       "country": "North Korea",
       "iso": "KP",
       "subnational": false,
@@ -4701,19 +4636,6 @@
       "source": "https://en.wikipedia.org/wiki/Internet_in_North_Korea",
       "status": "reported",
       "evidence": "country-default"
-    },
-    {
-      "platform": "Tumblr",
-      "country": "Philippines",
-      "iso": "PH",
-      "subnational": false,
-      "since": "March 2026",
-      "since_iso": "2026-03-01",
-      "type": "partial",
-      "notes": "Flagged and blocked by the Cybercrime Investigation and Coordinating Center over alleged illegal online gambling links.",
-      "source": "",
-      "status": "reported",
-      "evidence": "uncorroborated"
     },
     {
       "platform": "Tumblr",
@@ -4733,12 +4655,12 @@
       "country": "United Kingdom",
       "iso": "GB",
       "subnational": false,
-      "since": "2025",
-      "since_iso": "2025-01-01",
+      "since": "May 2026",
+      "since_iso": "2026-05-01",
       "type": "age",
-      "notes": "Tumblr implemented mandatory age verification to comply with the Online Safety Act.",
-      "source": "https://www.legislation.gov.uk/ukpga/2023/50/contents",
-      "status": "in_force",
+      "notes": "Since May 2026 Tumblr has required adults in the United Kingdom to verify their age (through k-ID) before they can change content label settings or view mature-labelled content.",
+      "source": "https://piunikaweb.com/2026/05/08/tumblr-mandatory-age-verification-uk-brazil/",
+      "status": "reported",
       "evidence": "dedicated"
     },
     {
@@ -4749,7 +4671,7 @@
       "since": "10/12/2025",
       "since_iso": "2025-12-10",
       "type": "age",
-      "notes": "Australia's under-16 social media ban took effect on 10 December 2025, requiring covered platforms to prevent under-16s from holding accounts. In June 2026 the government moved to double fines amid evidence children were bypassing the ban.",
+      "notes": "Australia's under-16 social media minimum age took effect on 10 December 2025, requiring age-restricted platforms to take reasonable steps to stop under-16s holding accounts. eSafety assessed Twitch as age-restricted in November 2025; Twitch barred new under-16 accounts from 10 December 2025 and said it would deactivate existing ones on 9 January 2026. After eSafety found that most children with accounts on the big platforms had kept them, Parliament in September 2026 doubled the maximum court penalty to A$109.2 million and gave eSafety wider evidence-gathering powers.",
       "source": "https://web.archive.org/web/20260702020444/https://www.esafety.gov.au/about-us/industry-regulation/social-media-age-restrictions",
       "status": "in_force",
       "evidence": "dedicated"
@@ -4762,7 +4684,7 @@
       "since": "17/03/2026",
       "since_iso": "2026-03-17",
       "type": "age",
-      "notes": "Brazil's Digital Statute of Children and Adolescents (ECA Digital, Law 15,211/2025) took effect on 17 March 2026. Social media accounts for users under 16 must be linked to a legal guardian, and platforms must use reliable age verification — self-declaration alone is not allowed.",
+      "notes": "Brazil's Digital Statute of Children and Adolescents (ECA Digital, Law 15,211/2025) took effect on 17 March 2026. Social media accounts of users aged 16 or under must be linked to a legal guardian, and self-declaration alone is not accepted as age verification. The data protection authority (ANPD) published its final age-assurance guidance in December 2026 and says enforcement inspections under that stage begin on 18 March 2027.",
       "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15211.htm",
       "status": "in_force",
       "evidence": "dedicated"
@@ -4776,9 +4698,9 @@
       "since_iso": "2018-09-01",
       "type": "complete",
       "notes": "",
-      "source": "https://en.wikipedia.org/wiki/Internet_censorship_in_China",
+      "source": "https://www.engadget.com/2018-09-20-twitch-blocked-china.html",
       "status": "reported",
-      "evidence": "country-default"
+      "evidence": "dedicated"
     },
     {
       "platform": "Twitch",
@@ -4798,11 +4720,11 @@
       "country": "Gabon",
       "iso": "GA",
       "subnational": false,
-      "since": "February 2027",
-      "since_iso": "2027-02-01",
+      "since": "April 2027",
+      "since_iso": "2027-04-01",
       "type": "age",
-      "notes": "Gabon's Ordinance No. 0011/PR/2026 (signed 26 February 2026; published 8 April 2026) sets a digital age of majority of 16 and requires parental consent for under-16 social media access. Platforms must verify users with more than an age or ID check alone — name, address and Personal Identification Number (NIP) — ending online anonymity. Operators have a 12-month transition period, with full compliance expected by February 2027.",
-      "source": "https://www.biometricupdate.com/202604/gabon-institutes-social-media-age-verification-for-under-16s",
+      "notes": "Gabon's Ordinance No. 0011/PR/2026, ratified and amended by Law No. 003/2026 of 5 October 2026, sets a digital age of majority of 16. The text bars under-16s from creating social media accounts, although another article allows restricted features with formal parental consent, and users must identify themselves with their name, address, phone number and, where applicable, Personal Identification Number. Platforms have 12 months from publication to introduce age checks at sign-up, which points to April 2027 on the ordinance's publication date.",
+      "source": "https://journal-officiel.ga/22686-003-2026/",
       "status": "scheduled",
       "evidence": "dedicated"
     },
@@ -4837,11 +4759,11 @@
       "country": "Russia",
       "iso": "RU",
       "subnational": false,
-      "since": "2024",
-      "since_iso": "2024-01-01",
+      "since": "June 2025",
+      "since_iso": "2025-06-01",
       "type": "partial",
-      "notes": "Russia's regulator Roskomnadzor told TASS in June 2025 that fines against Twitch had reached 69.7 million rubles, for failing to remove prohibited content and to meet the obligations Russian law places on social network owners; Twitch had itself deleted around 1,700 pages of content the regulator counts as illegal. Izvestia reported the same month that Twitch had capped streams for viewers in Russia at 720p and restricted monetisation, and that it might leave the market.",
-      "source": "https://tass.com/economy/1980911",
+      "notes": "Since June 2025 Twitch has limited most streams for viewers in Russia to 720p, a restriction of the company's own that support staff reportedly attributed to cost. Roskomnadzor has fined Twitch over content it deems illegal, but said in June 2026, after widespread disruption, that it was not blocking the service.",
+      "source": "https://kod.ru/twitch-low-quality",
       "status": "reported",
       "evidence": "dedicated"
     },
@@ -4853,8 +4775,8 @@
       "since": "01/11/2026",
       "since_iso": "2026-11-01",
       "type": "age",
-      "notes": "Türkiye's parliament passed a law in April 2026 banning social media services for children under 15. The implementing regulation, published in the Official Gazette in October 2026, took effect on 1 November 2026: platforms must use age verification to block under-15 sign-ups, verify existing accounts and close confirmed under-15 ones by 31 March 2027, and give 15–17-year-olds private-by-default accounts, no livestreaming or personalised ads, and parental control tools. A separate e-government (e-Devlet) real-ID login scheme for all users was still a draft as of April 2026.",
-      "source": "https://www.aljazeera.com/news/2026/4/23/turkiye-mps-pass-bill-to-restrict-social-media-use-for-children-under-15",
+      "notes": "Türkiye's parliament passed a law in April 2026 banning social media services for children under 15, and the implementing regulation took effect on 1 November 2026. Platforms must use age verification to block under-15 sign-ups, through an e-Devlet government portal token that passes on only an age band, and complete checks on existing accounts by 31 March 2027. 15–17-year-olds get private-by-default accounts and no livestreaming or personalised ads. Published lists of covered services do not name Twitch, and whether the rules reach it is unconfirmed.",
+      "source": "https://www.techtimes.com/articles/329876/20261102/turkey-activates-social-media-ban-under-15s-requiring-state-age-token-every-new-account.htm",
       "status": "reported",
       "evidence": "dedicated"
     },
@@ -4879,8 +4801,8 @@
       "since": "Longstanding",
       "since_iso": "",
       "type": "partial",
-      "notes": "Egypt does not impose a blanket ban on Viber, but authorities have repeatedly throttled or interfered with VoIP features on messaging apps including Viber and WhatsApp; text messaging generally works. Making international calls over unlicensed VoIP is technically illegal under Article 72 of Egypt's Telecommunication Regulation Law.",
-      "source": "https://freedomhouse.org/country/egypt/freedom-net/2023",
+      "notes": "Viber messaging works in Egypt, but voice and video calling is restricted under a long-standing block on internet calling services. The telecom regulator announced plans to lift the restriction, but it was still in place at the end of Freedom House's 2025 coverage period. No confirmed lifting has been found since.",
+      "source": "https://freedomhouse.org/country/egypt/freedom-net/2025",
       "status": "reported",
       "evidence": "dedicated"
     },
@@ -4964,6 +4886,19 @@
     },
     {
       "platform": "Viber",
+      "country": "Saudi Arabia",
+      "iso": "SA",
+      "subnational": false,
+      "since": "June 2013",
+      "since_iso": "2013-06-01",
+      "type": "partial",
+      "notes": "Saudi Arabia's telecoms regulator banned Viber in June 2013, and it was not among the calling apps unblocked in September 2017. Its website still failed in almost every OONI test in 2026. Freedom House reported in 2024 that most internet calling services other than WhatsApp were available, so the app itself may work.",
+      "source": "https://advox.globalvoices.org/2017/09/22/saudi-arabia-eases-restrictions-on-messaging-apps-but-whatsapp-and-viber-are-still-blocked/",
+      "status": "reported",
+      "evidence": "dedicated"
+    },
+    {
+      "platform": "Viber",
       "country": "Turkmenistan",
       "iso": "TM",
       "subnational": false,
@@ -4993,13 +4928,13 @@
       "country": "People's Republic of China",
       "iso": "CN",
       "subnational": false,
-      "since": "Forever",
+      "since": "Unknown",
       "since_iso": "",
       "type": "complete",
       "notes": "",
-      "source": "https://en.wikipedia.org/wiki/Internet_censorship_in_China",
+      "source": "https://en.greatfire.org/vimeo.com",
       "status": "reported",
-      "evidence": "country-default"
+      "evidence": "dedicated"
     },
     {
       "platform": "Vimeo",
@@ -5019,13 +4954,13 @@
       "country": "Indonesia",
       "iso": "ID",
       "subnational": false,
-      "since": "2014",
-      "since_iso": "2014-01-01",
+      "since": "May 2014",
+      "since_iso": "2014-05-01",
       "type": "complete",
-      "notes": "Blocked by the government due to concerns over hosted nudity and adult content.",
-      "source": "",
-      "status": "reported",
-      "evidence": "uncorroborated"
+      "notes": "Indonesia's communications ministry ordered internet providers to block Vimeo in May 2014, citing pornographic content. OONI measurements show the block still being enforced in late 2026.",
+      "source": "https://citizenlab.ca/2014/05/blocking-vimeo-indonesia/",
+      "status": "enforced",
+      "evidence": "dedicated"
     },
     {
       "platform": "Vimeo",
@@ -5062,9 +4997,9 @@
       "since_iso": "",
       "type": "complete",
       "notes": "",
-      "source": "https://en.wikipedia.org/wiki/Internet_in_Turkmenistan",
+      "source": "https://en.turkmen.news/news/dozens-of-foreign-websites-social-networks-blocked-in-turkmenistan/",
       "status": "reported",
-      "evidence": "country-default"
+      "evidence": "dedicated"
     },
     {
       "platform": "VKontakte",
@@ -5185,6 +5120,19 @@
     },
     {
       "platform": "WhatsApp",
+      "country": "Myanmar",
+      "iso": "MM",
+      "subnational": false,
+      "since": "June 2024",
+      "since_iso": "2024-06-01",
+      "type": "complete",
+      "notes": "Myanmar's Transport and Communications Ministry blocked WhatsApp, according to media reports; OONI measurements show near-total failure from June 2024. About nine in ten tests still failed in December 2026. The junta has not published the order.",
+      "source": "https://www.voanews.com/a/myanmar-junta-s-vpn-block-poses-major-threat-say-analysts/7686783.html",
+      "status": "reported",
+      "evidence": "dedicated"
+    },
+    {
+      "platform": "WhatsApp",
       "country": "People's Republic of China",
       "iso": "CN",
       "subnational": false,
@@ -5204,8 +5152,8 @@
       "since": "Longstanding",
       "since_iso": "",
       "type": "partial",
-      "notes": "Egypt does not impose a blanket ban on WhatsApp calling, but authorities have repeatedly throttled or interfered with VoIP features; messaging generally works.",
-      "source": "https://www.reuters.com/sustainability/society-equity/which-countries-have-blocked-whatsapp-2025-08-14/",
+      "notes": "WhatsApp messaging works in Egypt, but voice and video calling is restricted under a long-standing block on internet calling services. The telecom regulator announced plans to lift the restriction, but it was still in place at the end of Freedom House's 2025 coverage period. No confirmed lifting has been found since.",
+      "source": "https://freedomhouse.org/country/egypt/freedom-net/2025",
       "status": "reported",
       "evidence": "dedicated"
     },
@@ -5227,10 +5175,10 @@
       "country": "Islamic Republic of Iran",
       "iso": "IR",
       "subnational": false,
-      "since": "June 2025",
-      "since_iso": "2025-06-01",
+      "since": "January 2026",
+      "since_iso": "2026-01-01",
       "type": "complete",
-      "notes": "Islamic Republic of Iran briefly lifted its WhatsApp ban in December 2024, then cut access again amid the June 2025 conflict with Israel; as of May 2026 authorities say reinstatement is not under consideration.",
+      "notes": "Iran blocked WhatsApp in September 2022 and lifted the ban in December 2024, then disrupted it again for some weeks around the June 2025 conflict with Israel. OONI measurements show it working from August to December 2025 and blocked again from the January 2026 shutdown; most tests still failed in December 2026.",
       "source": "https://www.aljazeera.com/news/2026/5/31/iran-reinstates-some-internet-access-but-restrictions-remain-for-most",
       "status": "reported",
       "evidence": "dedicated"
@@ -5283,7 +5231,7 @@
       "since_iso": "2026-02-11",
       "type": "complete",
       "notes": "Russia blocked WhatsApp voice and video calls in August 2025, throttled the app nationwide from November, then fully blocked it on 11 February 2026 — pushing its roughly 100 million Russian users towards the state-run Max messenger.",
-      "source": "https://www.cnn.com/2026/02/12/tech/russia-whatsapp-social-media-clampdown-intl",
+      "source": "https://www.aljazeera.com/news/2026/2/12/russia-bans-whatsapp-pushes-state-backed-alternative-max",
       "status": "reported",
       "evidence": "dedicated"
     },
@@ -5309,21 +5257,8 @@
       "since_iso": "",
       "type": "complete",
       "notes": "",
-      "source": "https://en.wikipedia.org/wiki/Internet_in_Turkmenistan",
+      "source": "https://blog.torproject.org/Corruption-Control-Turkmenistan-internet-censorship-business",
       "status": "reported",
-      "evidence": "country-default"
-    },
-    {
-      "platform": "WhatsApp",
-      "country": "Uganda",
-      "iso": "UG",
-      "subnational": false,
-      "since": "18/01/2026",
-      "since_iso": "2026-01-18",
-      "type": "partial",
-      "notes": "Following the 15 January 2026 general election — held during a five-day total internet shutdown — attempted WhatsApp connections were refused on major networks including MTN from 18 January 2026 onward. The Uganda Communications Commission confirmed social media restrictions remain in place.",
-      "source": "https://explorer.ooni.org/findings/2026-uganda-blocked-social-media-following-2026-general-election",
-      "status": "enforced",
       "evidence": "dedicated"
     },
     {
@@ -5412,8 +5347,8 @@
       "since": "2022",
       "since_iso": "2022-01-01",
       "type": "partial",
-      "notes": "Wikipedia remains accessible in Russia but faces repeated fines and state pressure over war-related articles.",
-      "source": "https://www.voanews.com/a/russian-court-fines-wikipedia-for-article-about-ukraine-war/7049589.html",
+      "notes": "Wikipedia remains accessible in Russia, but the Wikimedia Foundation has been fined repeatedly for refusing to remove articles about the war in Ukraine. On 19 November 2026 the Prosecutor General's Office warned that the foundation could be declared an \"undesirable\" organisation, which would expose Russian editors to fines and prosecution.",
+      "source": "https://meduza.io/en/news/2026/11/19/wikipedia-editors-in-russia-could-face-prosecution-if-authorities-declare-the-foundation-behind-the-site-undesirable",
       "status": "reported",
       "evidence": "dedicated"
     },
@@ -5425,7 +5360,7 @@
       "since": "10/12/2025",
       "since_iso": "2025-12-10",
       "type": "age",
-      "notes": "Australia's under-16 social media ban took effect on 10 December 2025, requiring covered platforms to prevent under-16s from holding accounts. In June 2026 the government moved to double fines amid evidence children were bypassing the ban.",
+      "notes": "Australia's under-16 social media minimum age took effect on 10 December 2025, requiring age-restricted platforms to take reasonable steps to stop under-16s holding accounts; eSafety names X among the ten platforms it treats as age-restricted. After eSafety found that most children with accounts on the big platforms had kept them, Parliament in September 2026 doubled the maximum court penalty to A$109.2 million and gave eSafety wider evidence-gathering powers. A High Court challenge to the law was heard on 3-4 November 2026 and had not been decided as of mid-December 2026.",
       "source": "https://web.archive.org/web/20260702020444/https://www.esafety.gov.au/about-us/industry-regulation/social-media-age-restrictions",
       "status": "in_force",
       "evidence": "dedicated"
@@ -5438,7 +5373,7 @@
       "since": "17/03/2026",
       "since_iso": "2026-03-17",
       "type": "age",
-      "notes": "Brazil's Digital Statute of Children and Adolescents (ECA Digital, Law 15,211/2025) took effect on 17 March 2026. Social media accounts for users under 16 must be linked to a legal guardian, and platforms must use reliable age verification — self-declaration alone is not allowed.",
+      "notes": "Brazil's Digital Statute of Children and Adolescents (ECA Digital, Law 15,211/2025) took effect on 17 March 2026. Social media accounts of users aged 16 or under must be linked to a legal guardian, and self-declaration alone is not accepted as age verification. The data protection authority (ANPD) published its final age-assurance guidance in December 2026 and says enforcement inspections under that stage begin on 18 March 2027.",
       "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15211.htm",
       "status": "in_force",
       "evidence": "dedicated"
@@ -5474,11 +5409,11 @@
       "country": "Gabon",
       "iso": "GA",
       "subnational": false,
-      "since": "February 2027",
-      "since_iso": "2027-02-01",
+      "since": "April 2027",
+      "since_iso": "2027-04-01",
       "type": "age",
-      "notes": "Gabon's Ordinance No. 0011/PR/2026 (signed 26 February 2026; published 8 April 2026) sets a digital age of majority of 16 and requires parental consent for under-16 social media access. Platforms must verify users with more than an age or ID check alone — name, address and Personal Identification Number (NIP) — ending online anonymity. Operators have a 12-month transition period, with full compliance expected by February 2027.",
-      "source": "https://www.biometricupdate.com/202604/gabon-institutes-social-media-age-verification-for-under-16s",
+      "notes": "Gabon's Ordinance No. 0011/PR/2026, ratified and amended by Law No. 003/2026 of 5 October 2026, sets a digital age of majority of 16. The text bars under-16s from creating social media accounts, although another article allows restricted features with formal parental consent, and users must identify themselves with their name, address, phone number and, where applicable, Personal Identification Number. Platforms have 12 months from publication to introduce age checks at sign-up, which points to April 2027 on the ordinance's publication date.",
+      "source": "https://journal-officiel.ga/22686-003-2026/",
       "status": "scheduled",
       "evidence": "dedicated"
     },
@@ -5526,10 +5461,10 @@
       "country": "North Korea",
       "iso": "KP",
       "subnational": false,
-      "since": "Forever",
+      "since": "Longstanding",
       "since_iso": "",
       "type": "complete",
-      "notes": "",
+      "notes": "Ordinary North Koreans have no access to the global internet and use a domestic intranet. In April 2016 the authorities also formally blocked X (then Twitter) for the limited group, including foreigners, who could otherwise get online.",
       "source": "https://en.wikipedia.org/wiki/Internet_in_North_Korea",
       "status": "reported",
       "evidence": "country-default"
@@ -5555,9 +5490,9 @@
       "since": "May 2025",
       "since_iso": "2025-05-01",
       "type": "complete",
-      "notes": "Access to X has been blocked since 20 May 2025, days after the police force's account was hacked to post pornographic material and false claims about the president's death. Information Minister Jerry Silaa confirmed the government ordered the block, citing prohibited content. OONI data shows ISP-level IP blocking on major networks — though not all — and a constitutional challenge filed in January 2026 is pending before the High Court.",
-      "source": "https://explorer.ooni.org/findings/2025-tanzania-blocked-twitterx-again",
-      "status": "enforced",
+      "notes": "Tanzania blocked X on 20 May 2025. On 24 November 2026 the High Court ruled the block unconstitutional and ordered it lifted immediately; the government filed notice of appeal on 30 November. OONI measurements in December 2026 still showed X failing in more than half of tests, although less often than in November.",
+      "source": "https://thechanzo.com/2026/11/27/high-court-of-tanzania-orders-immediate-lifting-of-x-restrictions",
+      "status": "reported",
       "evidence": "dedicated"
     },
     {
@@ -5568,7 +5503,7 @@
       "since": "01/11/2026",
       "since_iso": "2026-11-01",
       "type": "age",
-      "notes": "Türkiye's parliament passed a law in April 2026 banning social media services for children under 15. The implementing regulation, published in the Official Gazette in October 2026, took effect on 1 November 2026: platforms must use age verification to block under-15 sign-ups, verify existing accounts and close confirmed under-15 ones by 31 March 2027, and give 15–17-year-olds private-by-default accounts, no livestreaming or personalised ads, and parental control tools. A separate e-government (e-Devlet) real-ID login scheme for all users was still a draft as of April 2026.",
+      "notes": "Türkiye's parliament passed a law in April 2026 banning social media services for children under 15, and the implementing regulation took effect on 1 November 2026. Platforms must use age verification to block under-15 sign-ups and verify existing accounts by 31 March 2027, using a token obtained through e-Devlet that shows only the age band. 15–17-year-olds get private-by-default accounts, no livestreaming or personalised ads, and parental control tools.",
       "source": "https://www.dailysabah.com/turkiye/turkiye-sets-nov-1-start-for-child-focused-social-media-ban/news",
       "status": "reported",
       "evidence": "dedicated"
@@ -5591,25 +5526,12 @@
       "country": "Turkmenistan",
       "iso": "TM",
       "subnational": false,
-      "since": "2008",
-      "since_iso": "2008-01-01",
+      "since": "Longstanding",
+      "since_iso": "",
       "type": "complete",
       "notes": "",
-      "source": "https://en.wikipedia.org/wiki/Internet_in_Turkmenistan",
+      "source": "https://en.turkmen.news/news/dozens-of-foreign-websites-social-networks-blocked-in-turkmenistan/",
       "status": "reported",
-      "evidence": "country-default"
-    },
-    {
-      "platform": "X",
-      "country": "Uganda",
-      "iso": "UG",
-      "subnational": false,
-      "since": "18/01/2026",
-      "since_iso": "2026-01-18",
-      "type": "partial",
-      "notes": "Twitter/X was re-blocked as connectivity returned after the January 2026 election shutdown. OONI measurements from 18 January 2026 onwards show sustained anomalies consistent with IP blocking on major networks, and the communications regulator has confirmed the social media restrictions.",
-      "source": "https://explorer.ooni.org/findings/2026-uganda-blocked-social-media-following-2026-general-election",
-      "status": "enforced",
       "evidence": "dedicated"
     },
     {
@@ -5621,7 +5543,7 @@
       "since_iso": "2027-06-01",
       "type": "age",
       "notes": "United Arab Emirates Cabinet resolution (announced 18 June 2026) bars children under 15 from creating, using or operating personal social media accounts. Platforms must use robust age-verification — including digital identity and AI-supported checks; self-declaration alone is not accepted — with enhanced safeguards for users aged 15 to under 16. Phase one covers X, Facebook, Instagram, Snapchat and TikTok. Platforms have a 12-month transition, with full compliance expected by June 2027.",
-      "source": "https://www.alusra.gov.ae/en/news/cabinet-children-social-media-access/",
+      "source": "https://www.thenationalnews.com/news/uae/2026/06/19/uae-names-online-platforms-included-in-under-15s-social-media-restrictions/",
       "status": "scheduled",
       "evidence": "dedicated"
     },
@@ -5648,19 +5570,6 @@
       "type": "complete",
       "notes": "",
       "source": "",
-      "status": "reported",
-      "evidence": "country-default"
-    },
-    {
-      "platform": "Yandex",
-      "country": "Islamic Republic of Iran",
-      "iso": "IR",
-      "subnational": false,
-      "since": "Longstanding",
-      "since_iso": "",
-      "type": "partial",
-      "notes": "Subject to broad censorship and internet disruptions, though not explicitly targeted like Western platforms.",
-      "source": "https://en.wikipedia.org/wiki/Internet_censorship_in_Iran",
       "status": "reported",
       "evidence": "country-default"
     },
@@ -5711,7 +5620,7 @@
       "since": "10/12/2025",
       "since_iso": "2025-12-10",
       "type": "age",
-      "notes": "Australia's under-16 social media ban took effect on 10 December 2025, requiring covered platforms to prevent under-16s from holding accounts. In June 2026 the government moved to double fines amid evidence children were bypassing the ban.",
+      "notes": "Australia's under-16 social media minimum age took effect on 10 December 2025, requiring age-restricted platforms to take reasonable steps to stop under-16s holding accounts; eSafety names YouTube among the ten platforms it treats as age-restricted (YouTube Kids is not covered). After eSafety found that most children with accounts on the big platforms had kept them, Parliament in September 2026 doubled the maximum court penalty to A$109.2 million and gave eSafety wider evidence-gathering powers. eSafety is investigating whether YouTube is taking reasonable steps (along with Facebook, Instagram, Snapchat and TikTok); no finding had been announced as of mid-December 2026.",
       "source": "https://web.archive.org/web/20260702020444/https://www.esafety.gov.au/about-us/industry-regulation/social-media-age-restrictions",
       "status": "in_force",
       "evidence": "dedicated"
@@ -5724,7 +5633,7 @@
       "since": "17/03/2026",
       "since_iso": "2026-03-17",
       "type": "age",
-      "notes": "Brazil's Digital Statute of Children and Adolescents (ECA Digital, Law 15,211/2025) took effect on 17 March 2026. Social media accounts for users under 16 must be linked to a legal guardian, and platforms must use reliable age verification — self-declaration alone is not allowed.",
+      "notes": "Brazil's Digital Statute of Children and Adolescents (ECA Digital, Law 15,211/2025) took effect on 17 March 2026. Social media accounts of users aged 16 or under must be linked to a legal guardian, and self-declaration alone is not accepted as age verification. The data protection authority (ANPD) published its final age-assurance guidance in December 2026 and says enforcement inspections under that stage begin on 18 March 2027.",
       "source": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15211.htm",
       "status": "in_force",
       "evidence": "dedicated"
@@ -5747,10 +5656,10 @@
       "country": "Eritrea",
       "iso": "ER",
       "subnational": false,
-      "since": "2017",
-      "since_iso": "2017-01-01",
+      "since": "2011",
+      "since_iso": "2011-01-01",
       "type": "complete",
-      "notes": "",
+      "notes": "YouTube has been reported as blocked, at times intermittently, by Eritrean internet providers since 2011. OONI tests from Eritrea between July 2025 and January 2026 all failed to load it normally.",
       "source": "https://en.wikipedia.org/wiki/Censorship_of_YouTube",
       "status": "reported",
       "evidence": "country-default"
@@ -5760,11 +5669,11 @@
       "country": "Gabon",
       "iso": "GA",
       "subnational": false,
-      "since": "February 2027",
-      "since_iso": "2027-02-01",
+      "since": "April 2027",
+      "since_iso": "2027-04-01",
       "type": "age",
-      "notes": "Gabon's Ordinance No. 0011/PR/2026 (signed 26 February 2026; published 8 April 2026) sets a digital age of majority of 16 and requires parental consent for under-16 social media access. Platforms must verify users with more than an age or ID check alone — name, address and Personal Identification Number (NIP) — ending online anonymity. Operators have a 12-month transition period, with full compliance expected by February 2027.",
-      "source": "https://www.biometricupdate.com/202604/gabon-institutes-social-media-age-verification-for-under-16s",
+      "notes": "Gabon's Ordinance No. 0011/PR/2026, ratified and amended by Law No. 003/2026 of 5 October 2026, sets a digital age of majority of 16. The text bars under-16s from creating social media accounts, although another article allows restricted features with formal parental consent, and users must identify themselves with their name, address, phone number and, where applicable, Personal Identification Number. Platforms have 12 months from publication to introduce age checks at sign-up, which points to April 2027 on the ordinance's publication date.",
+      "source": "https://journal-officiel.ga/22686-003-2026/",
       "status": "scheduled",
       "evidence": "dedicated"
     },
@@ -5802,8 +5711,8 @@
       "since": "01/06/2026",
       "since_iso": "2026-06-01",
       "type": "age",
-      "notes": "Malaysia's under-16 social media rule took effect on 1 June 2026 under the Child Protection Code, with a grace period for platforms to complete age checks. Platforms must verify users' ages and stop under-16s registering accounts, or face penalties of up to RM10 million. Communications Minister Fahmi Fadzil said on 19 December 2026 that under-16s would be barred from opening accounts from 1 January 2027.",
-      "source": "https://www.malaymail.com/news/malaysia/2026/06/01/malaysias-under-16-social-media-rule-starts-today-what-parents-need-to-know/221674",
+      "notes": "Malaysia's under-16 social media rule took effect on 1 June 2026 under the Child Protection Code, barring under-16s from registering accounts, with a grace period for platforms to complete age checks. It applies to licensed services with at least eight million users in Malaysia, with Facebook, Instagram, TikTok and YouTube named, and penalties of up to RM10 million. The Malaysian Communications and Multimedia Commission (MCMC) is due to start auditing age checks in January 2027 and has yet to set out how existing accounts will be handled after that.",
+      "source": "https://newswav.com/article/under-16-social-media-ban-malaysia-what-starts-1-january-2027-A2612_AirDjN",
       "status": "reported",
       "evidence": "dedicated"
     },
@@ -5812,10 +5721,10 @@
       "country": "North Korea",
       "iso": "KP",
       "subnational": false,
-      "since": "Forever",
+      "since": "Longstanding",
       "since_iso": "",
       "type": "complete",
-      "notes": "",
+      "notes": "Ordinary North Koreans have no access to the global internet and use a domestic intranet. In April 2016 the authorities also formally blocked YouTube for the limited group, including foreigners, who could otherwise get online.",
       "source": "https://en.wikipedia.org/wiki/Internet_in_North_Korea",
       "status": "reported",
       "evidence": "country-default"
@@ -5825,11 +5734,11 @@
       "country": "Russia",
       "iso": "RU",
       "subnational": false,
-      "since": "12/02/2026",
-      "since_iso": "2026-02-12",
+      "since": "February 2026",
+      "since_iso": "2026-02-01",
       "type": "complete",
-      "notes": "After throttling YouTube to near-unusable speeds since July 2024, Russia fully blocked it on 12 February 2026, removing it from the national DNS alongside WhatsApp as users are pushed to state-approved alternatives.",
-      "source": "https://www.techradar.com/vpn/vpn-privacy-security/russia-is-using-dns-and-dpi-to-block-youtube-telegram-and-whatsapp-while-pushing-state-controlled-max-as-alternative",
+      "notes": "Russia throttled YouTube heavily from July 2024. In February 2026 its domain was removed from the national DNS system, cutting it off for users of providers that rely on that system unless they use another DNS service or a VPN.",
+      "source": "https://theins.press/en/news/289338",
       "status": "reported",
       "evidence": "dedicated"
     },
@@ -5841,7 +5750,7 @@
       "since": "01/11/2026",
       "since_iso": "2026-11-01",
       "type": "age",
-      "notes": "Türkiye's parliament passed a law in April 2026 banning social media services for children under 15. The implementing regulation, published in the Official Gazette in October 2026, took effect on 1 November 2026: platforms must use age verification to block under-15 sign-ups, verify existing accounts and close confirmed under-15 ones by 31 March 2027, and give 15–17-year-olds private-by-default accounts, no livestreaming or personalised ads, and parental control tools. A separate e-government (e-Devlet) real-ID login scheme for all users was still a draft as of April 2026.",
+      "notes": "Türkiye's parliament passed a law in April 2026 banning social media services for children under 15, and the implementing regulation took effect on 1 November 2026. Platforms must use age verification to block under-15 sign-ups and verify existing accounts by 31 March 2027, using a token obtained through e-Devlet that shows only the age band. 15–17-year-olds get private-by-default accounts, no livestreaming or personalised ads, and parental control tools.",
       "source": "https://www.dailysabah.com/turkiye/turkiye-sets-nov-1-start-for-child-focused-social-media-ban/news",
       "status": "reported",
       "evidence": "dedicated"
@@ -5855,9 +5764,9 @@
       "since_iso": "2009-01-01",
       "type": "complete",
       "notes": "",
-      "source": "https://en.wikipedia.org/wiki/Internet_in_Turkmenistan",
+      "source": "https://rsf.org/en/turkmenistan-0",
       "status": "reported",
-      "evidence": "country-default"
+      "evidence": "dedicated"
     },
     {
       "platform": "Zoom",
@@ -5867,10 +5776,10 @@
       "since": "2020",
       "since_iso": "2020-01-01",
       "type": "partial",
-      "notes": "Not officially banned but heavily restricted by the Great Firewall; joining meetings is possible but hosting is often unreliable, connections frequently drop, and most users rely on a VPN for consistent access. Zoom suspended direct sales and new individual signups in mainland People's Republic of China in August 2020 but still operates in the country through licensed local partners — Bizconf, Suirui Zhumu and Systec Umeet — which handle sales, support and compliance on its behalf.",
-      "source": "https://en.wikipedia.org/wiki/Internet_censorship_in_China",
+      "notes": "Zoom stopped selling directly to customers in mainland China on 23 August 2020 and now serves them only through local partners, including Bizconf, Suirui Zhumu and Systec Umeet. Mainland users can still join Zoom meetings. Network tests in late 2026 show zoom.us is not blocked.",
+      "source": "https://www.itpro.com/software/video-conferencing/356644/zoom-to-suspend-direct-sales-to-customers-in-mainland-china",
       "status": "reported",
-      "evidence": "country-default"
+      "evidence": "dedicated"
     },
     {
       "platform": "Zoom",
@@ -5893,10 +5802,10 @@
       "since": "Longstanding",
       "since_iso": "",
       "type": "complete",
-      "notes": "Zoom is inaccessible in Islamic Republic of Iran due to both US sanctions compliance and Islamic Republic of Iran's domestic internet censorship. Islamic Republic of Iran is on Zoom's official restricted-countries list under OFAC regulations, and Islamic Republic of Iran's own filtering infrastructure independently blocks the service.",
-      "source": "https://en.wikipedia.org/wiki/Internet_censorship_in_Iran",
+      "notes": "Zoom lists Iran among its restricted countries and regions, where its service cannot be accessed for regulatory reasons. OONI tests in late 2026 showed zoom.us reachable at network level.",
+      "source": "https://support.zoom.com/hc/fr/article?id=zm_kb&sysparm_article=KB0065073",
       "status": "reported",
-      "evidence": "country-default"
+      "evidence": "dedicated"
     },
     {
       "platform": "Zoom",
@@ -5916,13 +5825,13 @@
       "country": "Turkmenistan",
       "iso": "TM",
       "subnational": false,
-      "since": "Forever",
-      "since_iso": "",
+      "since": "March 2021",
+      "since_iso": "2021-03-01",
       "type": "complete",
-      "notes": "Zoom is blocked in Turkmenistan under the state-monopoly ISP's blanket filtering of foreign communication and internet services.",
-      "source": "https://en.wikipedia.org/wiki/Internet_in_Turkmenistan",
+      "notes": "Access Now reported that the Turkmen authorities blocked Zoom in March 2021, along with PayPal. No newer report of the block being lifted was found.",
+      "source": "https://www.accessnow.org/turkmenistan-internet-shutdowns/",
       "status": "reported",
-      "evidence": "country-default"
+      "evidence": "dedicated"
     }
   ]
 }
