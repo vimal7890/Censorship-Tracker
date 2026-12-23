@@ -5,8 +5,15 @@
     <link>https://censorship.my/country/vietnam/</link>
     <description>Every addition, removal and revision to the tracked restrictions in Vietnam, straight from the dataset's history.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 26 Jul 2026 13:47:53 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 16:38:15 +0000</lastBuildDate>
     <atom:link href="https://censorship.my/feed/vietnam.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Correct stale listings and add nine blocks found by the December audit</title>
+      <link>https://censorship.my/changes#16511bf9b7</link>
+      <guid isPermaLink="false">16511bf9b74ebc911d3703db5de2faccebc403fb</guid>
+      <pubDate>Wed, 23 Dec 2026 16:38:15 +0000</pubDate>
+      <description>&lt;p&gt;2 added, 3 removed, 1 changed.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Added&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Medium — Vietnam (partial)&lt;/li&gt;&lt;li&gt;Telegram — Vietnam (partial)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Removed&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Medium — Vietnam (complete)&lt;/li&gt;&lt;li&gt;Reuters — Vietnam (partial)&lt;/li&gt;&lt;li&gt;Telegram — Vietnam (complete)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Revised&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;BBC News — Vietnam (partial): date, notes, source&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Track Vietnam's draft under-16 age-verification decree</title>
       <link>https://censorship.my/changes#6787ecbcdc</link>

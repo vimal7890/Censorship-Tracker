@@ -5,8 +5,15 @@
     <link>https://censorship.my/country/uganda/</link>
     <description>Every addition, removal and revision to the tracked restrictions in Uganda, straight from the dataset's history.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 23 Aug 2026 13:14:49 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 16:38:15 +0000</lastBuildDate>
     <atom:link href="https://censorship.my/feed/uganda.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Correct stale listings and add nine blocks found by the December audit</title>
+      <link>https://censorship.my/changes#16511bf9b7</link>
+      <guid isPermaLink="false">16511bf9b74ebc911d3703db5de2faccebc403fb</guid>
+      <pubDate>Wed, 23 Dec 2026 16:38:15 +0000</pubDate>
+      <description>&lt;p&gt;1 added, 4 removed.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Added&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Facebook — Uganda (partial)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Removed&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Facebook — Uganda (complete)&lt;/li&gt;&lt;li&gt;Instagram — Uganda (partial)&lt;/li&gt;&lt;li&gt;WhatsApp — Uganda (partial)&lt;/li&gt;&lt;li&gt;X — Uganda (partial)&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Add standing platform bans in Tanzania, Uganda and Gabon</title>
       <link>https://censorship.my/changes#d5e3760f58</link>

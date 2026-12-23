@@ -1,8 +1,439 @@
 {
-  "generated_utc": "2026-12-21T02:04:08+00:00",
-  "count": 155,
-  "latest": "2026-12-21",
+  "generated_utc": "2026-12-23T16:38:17+00:00",
+  "count": 156,
+  "latest": "2026-12-23",
   "events": [
+    {
+      "id": "16511bf9b7",
+      "sha": "16511bf9b74ebc911d3703db5de2faccebc403fb",
+      "date": "2026-12-23",
+      "iso": "2026-12-23T16:38:15+00:00",
+      "subject": "Correct stale listings and add nine blocks found by the December audit",
+      "author": "Claude",
+      "total": 55,
+      "added": [
+        {
+          "platform": "Tinder",
+          "country": "Belarus",
+          "type": "complete",
+          "since": "15/02/2024"
+        },
+        {
+          "platform": "TikTok",
+          "country": "Kyrgyzstan",
+          "type": "partial",
+          "since": "April 2024"
+        },
+        {
+          "platform": "Instagram",
+          "country": "Myanmar",
+          "type": "complete",
+          "since": "June 2024"
+        },
+        {
+          "platform": "Signal",
+          "country": "Myanmar",
+          "type": "complete",
+          "since": "June 2024"
+        },
+        {
+          "platform": "WhatsApp",
+          "country": "Myanmar",
+          "type": "complete",
+          "since": "June 2024"
+        },
+        {
+          "platform": "Bluesky",
+          "country": "Russia",
+          "type": "complete",
+          "since": "April 2026"
+        },
+        {
+          "platform": "Medium",
+          "country": "Russia",
+          "type": "complete",
+          "since": "June 2023"
+        },
+        {
+          "platform": "Quora",
+          "country": "Russia",
+          "type": "complete",
+          "since": "11/08/2022"
+        },
+        {
+          "platform": "Tinder",
+          "country": "Russia",
+          "type": "complete",
+          "since": "30/06/2023"
+        },
+        {
+          "platform": "Tinder",
+          "country": "Saudi Arabia",
+          "type": "complete",
+          "since": "29/07/2026"
+        },
+        {
+          "platform": "Telegram",
+          "country": "Somalia",
+          "type": "partial",
+          "since": "20/08/2023"
+        },
+        {
+          "platform": "Facebook",
+          "country": "Uganda",
+          "type": "partial",
+          "since": "January 2021"
+        },
+        {
+          "platform": "Medium",
+          "country": "Vietnam",
+          "type": "partial",
+          "since": "2020"
+        },
+        {
+          "platform": "Telegram",
+          "country": "Vietnam",
+          "type": "partial",
+          "since": "21/05/2025"
+        }
+      ],
+      "removed": [
+        {
+          "platform": "Telegram",
+          "country": "Cuba",
+          "type": "complete",
+          "since": "13/07/2021"
+        },
+        {
+          "platform": "Discord",
+          "country": "Egypt",
+          "type": "partial",
+          "since": "2022"
+        },
+        {
+          "platform": "Reddit",
+          "country": "Indonesia",
+          "type": "complete",
+          "since": "2014"
+        },
+        {
+          "platform": "ChatGPT",
+          "country": "Italy",
+          "type": "partial",
+          "since": "March 2023"
+        },
+        {
+          "platform": "TikTok",
+          "country": "Kyrgyzstan",
+          "type": "complete",
+          "since": "2024"
+        },
+        {
+          "platform": "Tumblr",
+          "country": "Philippines",
+          "type": "partial",
+          "since": "March 2026"
+        },
+        {
+          "platform": "New York Times",
+          "country": "Saudi Arabia",
+          "type": "partial",
+          "since": "Late 2018"
+        },
+        {
+          "platform": "Telegram",
+          "country": "Somalia",
+          "type": "complete",
+          "since": "20/08/2023"
+        },
+        {
+          "platform": "GitHub",
+          "country": "Syria",
+          "type": "partial",
+          "since": "2019"
+        },
+        {
+          "platform": "Deutsche Welle",
+          "country": "Türkiye",
+          "type": "complete",
+          "since": "June 2022"
+        },
+        {
+          "platform": "Facebook",
+          "country": "Uganda",
+          "type": "complete",
+          "since": "January 2021"
+        },
+        {
+          "platform": "Instagram",
+          "country": "Uganda",
+          "type": "partial",
+          "since": "18/01/2026"
+        },
+        {
+          "platform": "WhatsApp",
+          "country": "Uganda",
+          "type": "partial",
+          "since": "18/01/2026"
+        },
+        {
+          "platform": "X",
+          "country": "Uganda",
+          "type": "partial",
+          "since": "18/01/2026"
+        },
+        {
+          "platform": "New York Times",
+          "country": "United Arab Emirates",
+          "type": "partial",
+          "since": "May 2014"
+        },
+        {
+          "platform": "Medium",
+          "country": "Vietnam",
+          "type": "complete",
+          "since": "2020"
+        },
+        {
+          "platform": "Reuters",
+          "country": "Vietnam",
+          "type": "partial",
+          "since": "Ongoing"
+        },
+        {
+          "platform": "Telegram",
+          "country": "Vietnam",
+          "type": "complete",
+          "since": "21/05/2025"
+        }
+      ],
+      "changed": [
+        {
+          "platform": "Age verification",
+          "country": "Australia",
+          "type": "Under-16 social media ban",
+          "since": "2025-12-10",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Facebook",
+          "country": "Australia",
+          "type": "age",
+          "since": "10/12/2025",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Instagram",
+          "country": "Australia",
+          "type": "age",
+          "since": "10/12/2025",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Reddit",
+          "country": "Australia",
+          "type": "age",
+          "since": "10/12/2025",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Snapchat",
+          "country": "Australia",
+          "type": "age",
+          "since": "10/12/2025",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Substack",
+          "country": "Australia",
+          "type": "age",
+          "since": "10/12/2025",
+          "fields": [
+            "date",
+            "notes"
+          ],
+          "since_was": "2024"
+        },
+        {
+          "platform": "Threads",
+          "country": "Australia",
+          "type": "age",
+          "since": "10/12/2025",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "TikTok",
+          "country": "Australia",
+          "type": "age",
+          "since": "10/12/2025",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Tumblr",
+          "country": "Australia",
+          "type": "age",
+          "since": "10/12/2025",
+          "fields": [
+            "notes",
+            "source"
+          ]
+        },
+        {
+          "platform": "Twitch",
+          "country": "Australia",
+          "type": "age",
+          "since": "10/12/2025",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "X",
+          "country": "Australia",
+          "type": "age",
+          "since": "10/12/2025",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "YouTube",
+          "country": "Australia",
+          "type": "age",
+          "since": "10/12/2025",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Viber",
+          "country": "Egypt",
+          "type": "partial",
+          "since": "Longstanding",
+          "fields": [
+            "notes",
+            "source"
+          ]
+        },
+        {
+          "platform": "WhatsApp",
+          "country": "Egypt",
+          "type": "partial",
+          "since": "Longstanding",
+          "fields": [
+            "notes",
+            "source"
+          ]
+        },
+        {
+          "platform": "Al Jazeera",
+          "country": "Israel",
+          "type": "complete",
+          "since": "May 2024",
+          "fields": [
+            "notes",
+            "source"
+          ]
+        },
+        {
+          "platform": "LinkedIn",
+          "country": "People's Republic of China",
+          "type": "complete",
+          "since": "October 2021",
+          "fields": [
+            "notes",
+            "source"
+          ]
+        },
+        {
+          "platform": "Zoom",
+          "country": "People's Republic of China",
+          "type": "partial",
+          "since": "2020",
+          "fields": [
+            "notes",
+            "source"
+          ]
+        },
+        {
+          "platform": "TikTok",
+          "country": "Somalia",
+          "type": "partial",
+          "since": "August 2023",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "ChatGPT",
+          "country": "Syria",
+          "type": "complete",
+          "since": "2023",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "Netflix",
+          "country": "Syria",
+          "type": "complete",
+          "since": "January 2016",
+          "fields": [
+            "date",
+            "notes"
+          ],
+          "since_was": "2016 (U.S. sanctions)"
+        },
+        {
+          "platform": "Roblox",
+          "country": "United Arab Emirates",
+          "type": "partial",
+          "since": "September 2025",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "2018"
+        },
+        {
+          "platform": "Deutsche Welle",
+          "country": "Venezuela",
+          "type": "partial",
+          "since": "March 2024",
+          "fields": [
+            "notes"
+          ]
+        },
+        {
+          "platform": "BBC News",
+          "country": "Vietnam",
+          "type": "partial",
+          "since": "Longstanding",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "Ongoing"
+        }
+      ],
+      "renamed": []
+    },
     {
       "id": "afecc7fa6c",
       "sha": "afecc7fa6c653369404fc04c3b3ad76533bbc5ab",
