@@ -72,6 +72,8 @@ REGISTRY: dict[str, tuple[str, str]] = {
     # -- Platforms' own notices (first-party, so also primary) ---------------
     "about.fb.com": ("Meta newsroom", "primary"),
     "help.grindr.com": ("Grindr support", "primary"),
+    "linkedin.com": ("LinkedIn help", "primary"),
+    "tumblr.com": ("Tumblr", "primary"),
     "help.netflix.com": ("Netflix help centre", "primary"),
     "help.openai.com": ("OpenAI help centre", "primary"),
     "support.spotify.com": ("Spotify support", "primary"),
@@ -90,6 +92,7 @@ REGISTRY: dict[str, tuple[str, str]] = {
     "citizenlab.ca": ("Citizen Lab", "measurement"),
 
     # -- Sustained monitoring and legal research -----------------------------
+    "imap.sinarproject.org": ("Sinar Project (iMAP)", "measurement"),
     "freedomhouse.org": ("Freedom House", "research"),
     "hrw.org": ("Human Rights Watch", "research"),
     "cpj.org": ("Committee to Protect Journalists", "research"),
@@ -174,6 +177,13 @@ REGISTRY: dict[str, tuple[str, str]] = {
     "xinhuanet.com": ("Xinhua (Chinese state media)", "reporting"),
     "tass.com": ("TASS (Russian state media)", "reporting"),
     "observer.ug": ("The Observer (Uganda)", "reporting"),
+    "24.kg": ("24.kg", "reporting"),
+    "dtf.ru": ("DTF", "reporting"),
+    "interfax.com": ("Interfax", "reporting"),
+    "itpro.com": ("ITPro", "reporting"),
+    "khaleejtimes.com": ("Khaleej Times", "reporting"),
+    "pulse.ug": ("Pulse Uganda", "reporting"),
+    "russianlife.com": ("Russian Life", "reporting"),
 
     # -- Encyclopedic --------------------------------------------------------
     "en.wikipedia.org": ("Wikipedia", "reference"),

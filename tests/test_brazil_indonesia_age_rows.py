@@ -125,7 +125,8 @@ def main() -> int:
         )
 
     assert has("DuckDuckGo", "Indonesia", "complete"), "DuckDuckGo Indonesia ban missing"
-    assert has("Reddit", "Indonesia", "complete"), "Reddit Indonesia ban missing"
+    # Komdigi restored access to Reddit in early July 2026 — must not reappear
+    assert not has("Reddit", "Indonesia", "complete"), "stale Reddit Indonesia ban"
     # Grok partial ban (Jan 2026) was lifted in early 2026 — must not reappear
     assert not has("X", "Indonesia", "partial"), "stale X Grok Indonesia partial"
     assert has("X", "Indonesia", "age"), "X Indonesia age missing"

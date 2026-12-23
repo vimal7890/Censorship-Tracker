@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-21T02:03:39+00:00",
-  "count": 186,
+  "generated_utc": "2026-12-23T16:38:03+00:00",
+  "count": 191,
   "by_kind": {
-    "primary": 36,
-    "measurement": 7,
-    "research": 50,
-    "reporting": 87,
+    "primary": 38,
+    "measurement": 10,
+    "research": 45,
+    "reporting": 92,
     "reference": 6
   },
   "kind_labels": {
@@ -33,6 +33,15 @@
       "title": "Rules on children's use of social media are being tightened worldwide: what is envisaged in Azerbaijan? | 1news.az",
       "snapshot": "https://web.archive.org/web/20261221011103/https://1news.az/en/news/20261218105514957-Rules-on-children-s-use-of-social-media-are-being-tightened-worldwide-what-is-envisaged-in-Azerbaijan",
       "snapshot_date": "2026-12-21"
+    },
+    "https://24.kg/vlast/376524_vgknb_rasskazali_pri_kakom_uslovii_otkroyut_TikTok_vkyirgyizstane/": {
+      "url": "https://24.kg/vlast/376524_vgknb_rasskazali_pri_kakom_uslovii_otkroyut_TikTok_vkyirgyizstane/",
+      "domain": "24.kg",
+      "publisher": "24.kg",
+      "kind": "reporting",
+      "date": "",
+      "archived": false,
+      "title": ""
     },
     "https://about.fb.com/news/2023/06/changes-to-news-availability-on-our-platforms-in-canada/": {
       "url": "https://about.fb.com/news/2023/06/changes-to-news-availability-on-our-platforms-in-canada/",
@@ -142,17 +151,6 @@
       "snapshot": "https://web.archive.org/web/20261221110643/https://cms.law/en/gbr/legal-updates/under-16s-to-be-banned-from-social-media-from-may-2027",
       "snapshot_date": "2026-12-21"
     },
-    "https://coconuts.co/jakarta/news/indonesias-it-ministry-may-lift-bans-on-reddit-vimeo-if-they-register-as-pses/": {
-      "url": "https://coconuts.co/jakarta/news/indonesias-it-ministry-may-lift-bans-on-reddit-vimeo-if-they-register-as-pses/",
-      "domain": "coconuts.co",
-      "publisher": "Coconuts",
-      "kind": "reporting",
-      "date": "",
-      "archived": false,
-      "title": "Indonesia’s IT Ministry may lift bans on Reddit, Vimeo… if they register as PSEs | Coconuts",
-      "snapshot": "https://web.archive.org/web/20260416172912/https://coconuts.co/jakarta/news/indonesias-it-ministry-may-lift-bans-on-reddit-vimeo-if-they-register-as-pses/",
-      "snapshot_date": "2026-04-16"
-    },
     "https://commission.europa.eu/news-and-media/news/eu-kids-act-helping-children-navigate-safer-online-world-2026-09-17_en": {
       "url": "https://commission.europa.eu/news-and-media/news/eu-kids-act-helping-children-navigate-safer-online-world-2026-09-17_en",
       "domain": "commission.europa.eu",
@@ -196,17 +194,6 @@
       "title": "Taliban detain and release at least 7 journalists and media workers; ban broadcasts from BBC, VOA, DW - Committee to Protect Journalists",
       "snapshot": "https://web.archive.org/web/20260822233656/https://cpj.org/2022/03/taliban-detain-and-release-at-least-7-journalists-and-media-workers-ban-broadcasts-from-bbc-voa-dw/",
       "snapshot_date": "2026-08-22"
-    },
-    "https://cpj.org/2022/07/turkey-blocks-websites-of-voice-of-america-and-deutsche-welle/": {
-      "url": "https://cpj.org/2022/07/turkey-blocks-websites-of-voice-of-america-and-deutsche-welle/",
-      "domain": "cpj.org",
-      "publisher": "Committee to Protect Journalists",
-      "kind": "research",
-      "date": "",
-      "archived": false,
-      "title": "Turkey blocks websites of Voice of America and Deutsche Welle - Committee to Protect Journalists",
-      "snapshot": "https://web.archive.org/web/20260307143405/https://cpj.org/2022/07/turkey-blocks-websites-of-voice-of-america-and-deutsche-welle/",
-      "snapshot_date": "2026-03-07"
     },
     "https://cpj.org/2024/03/venezuela-pulls-german-tv-station-deutsche-welle-off-the-air-after-critical-report/": {
       "url": "https://cpj.org/2024/03/venezuela-pulls-german-tv-station-deutsche-welle-off-the-air-after-critical-report/",
@@ -271,6 +258,15 @@
       "title": "GitHub and Trade Controls - GitHub Docs",
       "snapshot": "https://web.archive.org/web/20260822011843/https://docs.github.com/en/site-policy/other-site-policies/github-and-trade-controls",
       "snapshot_date": "2026-08-22"
+    },
+    "https://dtf.ru/life/1307225-sait-voprosov-i-otvetov-quora-zablokirovan-v-rossii": {
+      "url": "https://dtf.ru/life/1307225-sait-voprosov-i-otvetov-quora-zablokirovan-v-rossii",
+      "domain": "dtf.ru",
+      "publisher": "DTF",
+      "kind": "reporting",
+      "date": "",
+      "archived": false,
+      "title": ""
     },
     "https://en.964media.com/57364/": {
       "url": "https://en.964media.com/57364/",
@@ -415,16 +411,32 @@
       "snapshot": "https://web.archive.org/web/20261221011434/https://explorer.ooni.org/findings/2025-tanzania-blocked-twitterx-again",
       "snapshot_date": "2026-12-21"
     },
-    "https://explorer.ooni.org/findings/2026-uganda-blocked-social-media-following-2026-general-election": {
-      "url": "https://explorer.ooni.org/findings/2026-uganda-blocked-social-media-following-2026-general-election",
+    "https://explorer.ooni.org/findings/2025-vietnam-blocked-telegram": {
+      "url": "https://explorer.ooni.org/findings/2025-vietnam-blocked-telegram",
       "domain": "explorer.ooni.org",
       "publisher": "OONI Explorer",
       "kind": "measurement",
       "date": "",
       "archived": false,
-      "title": "Uganda blocked social media following 2026 general election | OONI Explorer",
-      "snapshot": "https://web.archive.org/web/20261217183649/https://explorer.ooni.org/findings/2026-uganda-blocked-social-media-following-2026-general-election",
-      "snapshot_date": "2026-12-17"
+      "title": ""
+    },
+    "https://explorer.ooni.org/findings/2026-russia-blocked-bluesky": {
+      "url": "https://explorer.ooni.org/findings/2026-russia-blocked-bluesky",
+      "domain": "explorer.ooni.org",
+      "publisher": "OONI Explorer",
+      "kind": "measurement",
+      "date": "",
+      "archived": false,
+      "title": ""
+    },
+    "https://explorer.ooni.org/findings/305408501600": {
+      "url": "https://explorer.ooni.org/findings/305408501600",
+      "domain": "explorer.ooni.org",
+      "publisher": "OONI Explorer",
+      "kind": "measurement",
+      "date": "",
+      "archived": false,
+      "title": ""
     },
     "https://explorer.ooni.org/m/20240406122250.018354_RU_webconnectivity_171d76e7f399ff4f": {
       "url": "https://explorer.ooni.org/m/20240406122250.018354_RU_webconnectivity_171d76e7f399ff4f",
@@ -446,17 +458,6 @@
       "snapshot": "https://web.archive.org/web/20261221111141/https://freedomhouse.org/country/belarus/freedom-net/2024",
       "snapshot_date": "2026-12-21"
     },
-    "https://freedomhouse.org/country/china/freedom-net/2022": {
-      "url": "https://freedomhouse.org/country/china/freedom-net/2022",
-      "domain": "freedomhouse.org",
-      "publisher": "Freedom House",
-      "kind": "research",
-      "date": "",
-      "archived": false,
-      "title": "China: Freedom on the Net 2022 Country Report | Freedom House",
-      "snapshot": "https://web.archive.org/web/20261213122416/https://freedomhouse.org/country/china/freedom-net/2022",
-      "snapshot_date": "2026-12-13"
-    },
     "https://freedomhouse.org/country/china/freedom-net/2024": {
       "url": "https://freedomhouse.org/country/china/freedom-net/2024",
       "domain": "freedomhouse.org",
@@ -467,17 +468,6 @@
       "title": "China: Freedom on the Net 2024 Country Report | Freedom House",
       "snapshot": "https://web.archive.org/web/20261221111241/https://freedomhouse.org/country/china/freedom-net/2024",
       "snapshot_date": "2026-12-21"
-    },
-    "https://freedomhouse.org/country/cuba/freedom-net/2022": {
-      "url": "https://freedomhouse.org/country/cuba/freedom-net/2022",
-      "domain": "freedomhouse.org",
-      "publisher": "Freedom House",
-      "kind": "research",
-      "date": "",
-      "archived": false,
-      "title": "Cuba: Freedom on the Net 2022 Country Report | Freedom House",
-      "snapshot": "https://web.archive.org/web/20261217161541/https://freedomhouse.org/country/cuba/freedom-net/2022",
-      "snapshot_date": "2026-12-17"
     },
     "https://freedomhouse.org/country/egypt/freedom-net/2021": {
       "url": "https://freedomhouse.org/country/egypt/freedom-net/2021",
@@ -490,16 +480,14 @@
       "snapshot": "https://web.archive.org/web/20260929154753/https://freedomhouse.org/country/egypt/freedom-net/2021",
       "snapshot_date": "2026-09-29"
     },
-    "https://freedomhouse.org/country/egypt/freedom-net/2023": {
-      "url": "https://freedomhouse.org/country/egypt/freedom-net/2023",
+    "https://freedomhouse.org/country/egypt/freedom-net/2025": {
+      "url": "https://freedomhouse.org/country/egypt/freedom-net/2025",
       "domain": "freedomhouse.org",
       "publisher": "Freedom House",
       "kind": "research",
       "date": "",
       "archived": false,
-      "title": "Egypt: Freedom on the Net 2023 Country Report | Freedom House",
-      "snapshot": "https://web.archive.org/web/20260927025109/https://freedomhouse.org/country/egypt/freedom-net/2023",
-      "snapshot_date": "2026-09-27"
+      "title": ""
     },
     "https://freedomhouse.org/country/iran/freedom-net/2024": {
       "url": "https://freedomhouse.org/country/iran/freedom-net/2024",
@@ -523,17 +511,6 @@
       "snapshot": "https://web.archive.org/web/20260822234631/https://freedomhouse.org/country/kazakhstan/freedom-net/2016",
       "snapshot_date": "2026-08-22"
     },
-    "https://freedomhouse.org/country/kyrgyzstan/freedom-net/2024": {
-      "url": "https://freedomhouse.org/country/kyrgyzstan/freedom-net/2024",
-      "domain": "freedomhouse.org",
-      "publisher": "Freedom House",
-      "kind": "research",
-      "date": "",
-      "archived": false,
-      "title": "Kyrgyzstan: Freedom on the Net 2024 Country Report | Freedom House",
-      "snapshot": "https://web.archive.org/web/20260731195945/https://freedomhouse.org/country/kyrgyzstan/freedom-net/2024",
-      "snapshot_date": "2026-07-31"
-    },
     "https://freedomhouse.org/country/myanmar/freedom-net/2021": {
       "url": "https://freedomhouse.org/country/myanmar/freedom-net/2021",
       "domain": "freedomhouse.org",
@@ -556,16 +533,14 @@
       "snapshot": "https://web.archive.org/web/20260822234814/https://freedomhouse.org/country/myanmar/freedom-net/2024",
       "snapshot_date": "2026-08-22"
     },
-    "https://freedomhouse.org/country/saudi-arabia/freedom-net/2019": {
-      "url": "https://freedomhouse.org/country/saudi-arabia/freedom-net/2019",
+    "https://freedomhouse.org/country/myanmar/freedom-net/2025": {
+      "url": "https://freedomhouse.org/country/myanmar/freedom-net/2025",
       "domain": "freedomhouse.org",
       "publisher": "Freedom House",
       "kind": "research",
       "date": "",
       "archived": false,
-      "title": "Saudi Arabia: Freedom on the Net 2019 Country Report | Freedom House",
-      "snapshot": "https://web.archive.org/web/20260731200614/https://freedomhouse.org/country/saudi-arabia/freedom-net/2019",
-      "snapshot_date": "2026-07-31"
+      "title": ""
     },
     "https://freedomhouse.org/country/ukraine/freedom-net/2023": {
       "url": "https://freedomhouse.org/country/ukraine/freedom-net/2023",
@@ -598,17 +573,6 @@
       "archived": false,
       "title": "United Arab Emirates: Freedom on the Net 2024 Country Report | Freedom House",
       "snapshot": "https://web.archive.org/web/20260822234910/https://freedomhouse.org/country/united-arab-emirates/freedom-net/2024",
-      "snapshot_date": "2026-08-22"
-    },
-    "https://freedomhouse.org/country/vietnam/freedom-net/2024": {
-      "url": "https://freedomhouse.org/country/vietnam/freedom-net/2024",
-      "domain": "freedomhouse.org",
-      "publisher": "Freedom House",
-      "kind": "research",
-      "date": "",
-      "archived": false,
-      "title": "Vietnam: Freedom on the Net 2024 Country Report | Freedom House",
-      "snapshot": "https://web.archive.org/web/20260822234956/https://freedomhouse.org/country/vietnam/freedom-net/2024",
       "snapshot_date": "2026-08-22"
     },
     "https://freedomhouse.org/report/freedom-net": {
@@ -677,6 +641,24 @@
       "snapshot": "https://web.archive.org/web/20260822235214/https://iapp.org/news/a/why-linkedin-was-banned-in-russia",
       "snapshot_date": "2026-08-22"
     },
+    "https://imap.sinarproject.org/reports/2024/imap-vietnam-2024-internet-censorship-report/imap-vietnam-2024-internet-censorship-report.pdf/@@download/file/iMAP%20Vietnam%202024%20Internet%20Censorship%20Report.pdf": {
+      "url": "https://imap.sinarproject.org/reports/2024/imap-vietnam-2024-internet-censorship-report/imap-vietnam-2024-internet-censorship-report.pdf/@@download/file/iMAP%20Vietnam%202024%20Internet%20Censorship%20Report.pdf",
+      "domain": "imap.sinarproject.org",
+      "publisher": "Sinar Project (iMAP)",
+      "kind": "measurement",
+      "date": "",
+      "archived": false,
+      "title": ""
+    },
+    "https://interfax.com/newsroom/top-stories/91087/": {
+      "url": "https://interfax.com/newsroom/top-stories/91087/",
+      "domain": "interfax.com",
+      "publisher": "Interfax",
+      "kind": "reporting",
+      "date": "",
+      "archived": false,
+      "title": ""
+    },
     "https://kathmandupost.com/science-technology/2025/08/27/telegram-moves-to-register-in-nepal-after-government-ban": {
       "url": "https://kathmandupost.com/science-technology/2025/08/27/telegram-moves-to-register-in-nepal-after-government-ban",
       "domain": "kathmandupost.com",
@@ -740,17 +722,6 @@
       "title": "SB854 - 2025 Regular Session | LIS",
       "snapshot": "https://web.archive.org/web/20260707205216/https://lis.virginia.gov/bill-details/20251/SB854",
       "snapshot_date": "2026-07-07"
-    },
-    "https://manassa.news/en/stories/29786": {
-      "url": "https://manassa.news/en/stories/29786",
-      "domain": "manassa.news",
-      "publisher": "Al-Manassa",
-      "kind": "reporting",
-      "date": "",
-      "archived": false,
-      "title": "Behind the padlock: How Egypt quietly blocked Discord | Al Manassa",
-      "snapshot": "https://web.archive.org/web/20260916194337/https://manassa.news/en/stories/29786",
-      "snapshot_date": "2026-09-16"
     },
     "https://meduza.io/en/news/2021/09/03/roskomnadzor-blocks-six-vpn-services-including-top-rated-providers": {
       "url": "https://meduza.io/en/news/2021/09/03/roskomnadzor-blocks-six-vpn-services-including-top-rated-providers",
@@ -828,17 +799,6 @@
       "title": "Protecting Our Kids from Social Media Addiction Act (SB 976) | State of California - Department of Justice - Office of the Attorney General",
       "snapshot": "https://web.archive.org/web/20260811155055/https://oag.ca.gov/sb976",
       "snapshot_date": "2026-08-11"
-    },
-    "https://observer.ug/news/uganda-to-maintain-facebook-ban-ict-minister/": {
-      "url": "https://observer.ug/news/uganda-to-maintain-facebook-ban-ict-minister/",
-      "domain": "observer.ug",
-      "publisher": "The Observer (Uganda)",
-      "kind": "reporting",
-      "date": "",
-      "archived": false,
-      "title": "Uganda to maintain Facebook ban — ICT minister - The Observer Media Ltd",
-      "snapshot": "https://web.archive.org/web/20260501000532/https://observer.ug/news/uganda-to-maintain-facebook-ban-ict-minister/",
-      "snapshot_date": "2026-05-01"
     },
     "https://on.substack.com/p/our-position-on-the-online-safety": {
       "url": "https://on.substack.com/p/our-position-on-the-online-safety",
@@ -1080,17 +1040,6 @@
       "snapshot": "https://web.archive.org/web/20261221012205/https://variety.com/2022/tv/news/taliban-bans-bbc-dw-voa-afghanistan-news-ban-1235216796/",
       "snapshot_date": "2026-12-21"
     },
-    "https://vietnamnet.vn/en/vietnam-to-block-telegram-telecom-firms-must-report-by-june-2-2404153.html": {
-      "url": "https://vietnamnet.vn/en/vietnam-to-block-telegram-telecom-firms-must-report-by-june-2-2404153.html",
-      "domain": "vietnamnet.vn",
-      "publisher": "VietNamNet",
-      "kind": "reporting",
-      "date": "",
-      "archived": false,
-      "title": "Vietnam to block Telegram: Telecom firms must report by June 2",
-      "snapshot": "https://web.archive.org/web/20261216101454/https://vietnamnet.vn/en/vietnam-to-block-telegram-telecom-firms-must-report-by-june-2-2404153.html",
-      "snapshot_date": "2026-12-16"
-    },
     "https://web.archive.org/web/20210204080512/https://www.washingtonpost.com/business/iranian-users-of-signal-messaging-service-say-app-blocked/2021/01/25/262b9a68-5f4b-11eb-a177-7765f29a9524_story.html": {
       "url": "https://web.archive.org/web/20210204080512/https://www.washingtonpost.com/business/iranian-users-of-signal-messaging-service-say-app-blocked/2021/01/25/262b9a68-5f4b-11eb-a177-7765f29a9524_story.html",
       "domain": "washingtonpost.com",
@@ -1204,6 +1153,15 @@
       "snapshot": "https://web.archive.org/web/20250318165513/https://www.aclund.org/en/legislation/senate-bill-2380",
       "snapshot_date": "2025-03-18"
     },
+    "https://www.aljazeera.com/news/2026/11/2/al-jazeera-condemns-israeli-ban-extension-calls-for-its-immediate-lifting": {
+      "url": "https://www.aljazeera.com/news/2026/11/2/al-jazeera-condemns-israeli-ban-extension-calls-for-its-immediate-lifting",
+      "domain": "aljazeera.com",
+      "publisher": "Al Jazeera",
+      "kind": "reporting",
+      "date": "",
+      "archived": false,
+      "title": ""
+    },
     "https://www.aljazeera.com/news/2026/4/23/turkiye-mps-pass-bill-to-restrict-social-media-use-for-children-under-15": {
       "url": "https://www.aljazeera.com/news/2026/4/23/turkiye-mps-pass-bill-to-restrict-social-media-use-for-children-under-15",
       "domain": "aljazeera.com",
@@ -1280,17 +1238,6 @@
       "title": "Indonesia to ban social media and other online platforms for under 16s",
       "snapshot": "https://web.archive.org/web/20260819135402/https://www.bbc.com/news/articles/cvg50168ddgo",
       "snapshot_date": "2026-08-19"
-    },
-    "https://www.bbc.com/news/technology-65431914": {
-      "url": "https://www.bbc.com/news/technology-65431914",
-      "domain": "bbc.com",
-      "publisher": "BBC News",
-      "kind": "reporting",
-      "date": "",
-      "archived": false,
-      "title": "ChatGPT accessible again in Italy",
-      "snapshot": "https://web.archive.org/web/20260803082854/https://www.bbc.com/news/technology-65431914",
-      "snapshot_date": "2026-08-03"
     },
     "https://www.bbc.com/news/world-asia-55929654": {
       "url": "https://www.bbc.com/news/world-asia-55929654",
@@ -1537,6 +1484,15 @@
       "snapshot": "https://web.archive.org/web/20261216094710/https://www.hrw.org/world-report/2024/country-chapters/north-korea",
       "snapshot_date": "2026-12-16"
     },
+    "https://www.itpro.com/software/video-conferencing/356644/zoom-to-suspend-direct-sales-to-customers-in-mainland-china": {
+      "url": "https://www.itpro.com/software/video-conferencing/356644/zoom-to-suspend-direct-sales-to-customers-in-mainland-china",
+      "domain": "itpro.com",
+      "publisher": "ITPro",
+      "kind": "reporting",
+      "date": "",
+      "archived": false,
+      "title": ""
+    },
     "https://www.journalismpakistan.com/al-jazeera-website-becomes-inaccessible-in-pakistan": {
       "url": "https://www.journalismpakistan.com/al-jazeera-website-becomes-inaccessible-in-pakistan",
       "domain": "journalismpakistan.com",
@@ -1548,6 +1504,15 @@
       "snapshot": "https://web.archive.org/web/20261221105251/https://www.journalismpakistan.com/al-jazeera-website-becomes-inaccessible-in-pakistan",
       "snapshot_date": "2026-12-21"
     },
+    "https://www.khaleejtimes.com/uae/roblox-chat-disabled-temporarily-safety-concerns": {
+      "url": "https://www.khaleejtimes.com/uae/roblox-chat-disabled-temporarily-safety-concerns",
+      "domain": "khaleejtimes.com",
+      "publisher": "Khaleej Times",
+      "kind": "reporting",
+      "date": "",
+      "archived": false,
+      "title": ""
+    },
     "https://www.legislation.gov.uk/ukpga/2023/50/contents": {
       "url": "https://www.legislation.gov.uk/ukpga/2023/50/contents",
       "domain": "legislation.gov.uk",
@@ -1558,6 +1523,15 @@
       "title": "Online Safety Act 2023",
       "snapshot": "https://web.archive.org/web/20261221105350/https://www.legislation.gov.uk/ukpga/2023/50/contents",
       "snapshot_date": "2026-12-21"
+    },
+    "https://www.linkedin.com/help/linkedin/answer/a538068": {
+      "url": "https://www.linkedin.com/help/linkedin/answer/a538068",
+      "domain": "linkedin.com",
+      "publisher": "LinkedIn help",
+      "kind": "primary",
+      "date": "",
+      "archived": false,
+      "title": ""
     },
     "https://www.loeb.com/en/insights/publications/2026/06/childrens-online-privacy-2026-state-app-store-design-code-and-social-media-laws": {
       "url": "https://www.loeb.com/en/insights/publications/2026/06/childrens-online-privacy-2026-state-app-store-design-code-and-social-media-laws",
@@ -1643,6 +1617,15 @@
       "snapshot": "https://web.archive.org/web/20261220061155/https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm",
       "snapshot_date": "2026-12-20"
     },
+    "https://www.pulse.ug/story/uganda-finally-unblocks-facebook-after-6-years-2026061306180735122": {
+      "url": "https://www.pulse.ug/story/uganda-finally-unblocks-facebook-after-6-years-2026061306180735122",
+      "domain": "pulse.ug",
+      "publisher": "Pulse Uganda",
+      "kind": "reporting",
+      "date": "",
+      "archived": false,
+      "title": ""
+    },
     "https://www.reuters.com/business/media-telecom/netflix-suspends-service-russia-report-2022-03-06/": {
       "url": "https://www.reuters.com/business/media-telecom/netflix-suspends-service-russia-report-2022-03-06/",
       "domain": "reuters.com",
@@ -1717,6 +1700,15 @@
       "snapshot": "https://web.archive.org/web/20261218114936/https://www.rfa.org/english/myanmar/2025/01/02/cybersecurity-law-vpn/",
       "snapshot_date": "2026-12-18"
     },
+    "https://www.rferl.org/a/belarus-tinder-ending-valentines/32776400.html": {
+      "url": "https://www.rferl.org/a/belarus-tinder-ending-valentines/32776400.html",
+      "domain": "rferl.org",
+      "publisher": "Radio Free Europe / Radio Liberty",
+      "kind": "reporting",
+      "date": "",
+      "archived": false,
+      "title": ""
+    },
     "https://www.rferl.org/a/russia-bans-deutsche-welle-rt/31685084.html": {
       "url": "https://www.rferl.org/a/russia-bans-deutsche-welle-rt/31685084.html",
       "domain": "rferl.org",
@@ -1749,6 +1741,15 @@
       "title": "Last Messaging App 'Disappears' From Turkmenistan Amid World's Slowest Internet Speed",
       "snapshot": "https://web.archive.org/web/20261216101455/https://www.rferl.org/a/turkmenistan-last-messaging-app-internet/32535618.html",
       "snapshot_date": "2026-12-16"
+    },
+    "https://www.russianlife.com/the-russia-file/tinder-breaks-up-with-belarus/": {
+      "url": "https://www.russianlife.com/the-russia-file/tinder-breaks-up-with-belarus/",
+      "domain": "russianlife.com",
+      "publisher": "Russian Life",
+      "kind": "reporting",
+      "date": "",
+      "archived": false,
+      "title": ""
     },
     "https://www.scotusblog.com/2025/08/supreme-court-allows-mississippi-restrictions-on-childrens-social-media-access-to-remain-in-place/": {
       "url": "https://www.scotusblog.com/2025/08/supreme-court-allows-mississippi-restrictions-on-childrens-social-media-access-to-remain-in-place/",
@@ -1946,6 +1947,15 @@
       "archived": false,
       "title": "Alabama Enacts App Store Law | Privacy + Cyber + AI"
     },
+    "https://www.tumblr.com/policy/en/terms-of-service": {
+      "url": "https://www.tumblr.com/policy/en/terms-of-service",
+      "domain": "tumblr.com",
+      "publisher": "Tumblr",
+      "kind": "primary",
+      "date": "",
+      "archived": false,
+      "title": ""
+    },
     "https://www.turkiyetoday.com/business/turkiye-to-restore-discord-access-soon-minister-says-3221382": {
       "url": "https://www.turkiyetoday.com/business/turkiye-to-restore-discord-access-soon-minister-says-3221382",
       "domain": "turkiyetoday.com",
@@ -1963,6 +1973,15 @@
       "date": "",
       "archived": false,
       "title": "Iran Blocks Public Access to Threads App; Raisi’s Account Created"
+    },
+    "https://www.voanews.com/a/myanmar-junta-s-vpn-block-poses-major-threat-say-analysts/7686783.html": {
+      "url": "https://www.voanews.com/a/myanmar-junta-s-vpn-block-poses-major-threat-say-analysts/7686783.html",
+      "domain": "voanews.com",
+      "publisher": "Voice of America",
+      "kind": "reporting",
+      "date": "",
+      "archived": false,
+      "title": ""
     },
     "https://www.voanews.com/a/russian-court-fines-wikipedia-for-article-about-ukraine-war/7049589.html": {
       "url": "https://www.voanews.com/a/russian-court-fines-wikipedia-for-article-about-ukraine-war/7049589.html",
