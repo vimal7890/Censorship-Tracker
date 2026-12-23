@@ -1,8 +1,212 @@
 {
-  "generated_utc": "2026-12-23T18:04:34+00:00",
-  "count": 157,
+  "generated_utc": "2026-12-23T18:15:03+00:00",
+  "count": 158,
   "latest": "2026-12-23",
   "events": [
+    {
+      "id": "305422952a",
+      "sha": "305422952a1785940a834725d1bd0f25ea67b694",
+      "date": "2026-12-23",
+      "iso": "2026-12-23T18:15:00+00:00",
+      "subject": "Resolve held audit items after a second review",
+      "author": "Claude",
+      "total": 29,
+      "added": [
+        {
+          "platform": "BBC News",
+          "country": "Belarus",
+          "type": "partial",
+          "since": "April 2026"
+        },
+        {
+          "platform": "Facebook",
+          "country": "Eritrea",
+          "type": "partial",
+          "since": "Ongoing"
+        },
+        {
+          "platform": "Instagram",
+          "country": "Eritrea",
+          "type": "partial",
+          "since": "Ongoing"
+        },
+        {
+          "platform": "Pinterest",
+          "country": "Indonesia",
+          "type": "age",
+          "since": "September 2026"
+        },
+        {
+          "platform": "Roblox",
+          "country": "Iraq",
+          "type": "partial",
+          "since": "October 2025"
+        },
+        {
+          "platform": "VPNs",
+          "country": "Iraq",
+          "type": "restricted",
+          "since": "2014"
+        },
+        {
+          "platform": "Grindr",
+          "country": "Oman",
+          "type": "complete",
+          "since": "Longstanding"
+        },
+        {
+          "platform": "Signal",
+          "country": "Pakistan",
+          "type": "complete",
+          "since": "2024"
+        },
+        {
+          "platform": "Tumblr",
+          "country": "Pakistan",
+          "type": "complete",
+          "since": "Unknown"
+        },
+        {
+          "platform": "Grindr",
+          "country": "Russia",
+          "type": "complete",
+          "since": "Longstanding"
+        },
+        {
+          "platform": "Al Jazeera",
+          "country": "Saudi Arabia",
+          "type": "partial",
+          "since": "May 2017"
+        },
+        {
+          "platform": "Viber",
+          "country": "Saudi Arabia",
+          "type": "partial",
+          "since": "June 2013"
+        },
+        {
+          "platform": "Telegram",
+          "country": "Tanzania",
+          "type": "partial",
+          "since": "2025"
+        }
+      ],
+      "removed": [
+        {
+          "platform": "Medium",
+          "country": "Egypt",
+          "type": "complete",
+          "since": "2017"
+        },
+        {
+          "platform": "Signal",
+          "country": "Egypt",
+          "type": "complete",
+          "since": "December 2016"
+        },
+        {
+          "platform": "Facebook",
+          "country": "Eritrea",
+          "type": "complete",
+          "since": "Ongoing"
+        },
+        {
+          "platform": "Instagram",
+          "country": "Eritrea",
+          "type": "complete",
+          "since": "Ongoing"
+        },
+        {
+          "platform": "Roblox",
+          "country": "Iraq",
+          "type": "complete",
+          "since": "October 2025"
+        },
+        {
+          "platform": "VPNs",
+          "country": "Iraq",
+          "type": "complete",
+          "since": "2014+"
+        },
+        {
+          "platform": "DuckDuckGo",
+          "country": "Islamic Republic of Iran",
+          "type": "complete",
+          "since": "Unknown"
+        },
+        {
+          "platform": "Reuters",
+          "country": "Islamic Republic of Iran",
+          "type": "complete",
+          "since": "Ongoing"
+        },
+        {
+          "platform": "Yandex",
+          "country": "Islamic Republic of Iran",
+          "type": "partial",
+          "since": "Longstanding"
+        },
+        {
+          "platform": "Tumblr",
+          "country": "Kazakhstan",
+          "type": "complete",
+          "since": "2016"
+        },
+        {
+          "platform": "Reuters",
+          "country": "Myanmar",
+          "type": "complete",
+          "since": "February 2021"
+        },
+        {
+          "platform": "Associated Press",
+          "country": "Russia",
+          "type": "complete",
+          "since": "Ongoing"
+        },
+        {
+          "platform": "Al Jazeera",
+          "country": "Saudi Arabia",
+          "type": "complete",
+          "since": "May 2017"
+        }
+      ],
+      "changed": [
+        {
+          "platform": "Threads",
+          "country": "Türkiye",
+          "type": "age",
+          "since": "01/11/2026",
+          "fields": [
+            "notes",
+            "source"
+          ]
+        },
+        {
+          "platform": "Twitch",
+          "country": "Türkiye",
+          "type": "age",
+          "since": "01/11/2026",
+          "fields": [
+            "notes",
+            "source"
+          ]
+        },
+        {
+          "platform": "Age verification",
+          "country": "United States of America",
+          "type": "Protect Tennessee Minors Act (SB 1792) · Protecting Children from Social Media Act (HB 1891)",
+          "since": "Implemented (both) — social-media challenge back in district court",
+          "fields": [
+            "date",
+            "notes",
+            "source"
+          ],
+          "since_was": "Implemented (both) — Sixth Circuit appeal pending"
+        }
+      ],
+      "renamed": []
+    },
     {
       "id": "51d6a5c2a1",
       "sha": "51d6a5c2a1cce7894f46163d7124935bbb9a0a1a",
